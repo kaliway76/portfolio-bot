@@ -62,7 +62,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:25:00-05:00"
+    "last_checked_bar": "2026-12-08 07:30:00-05:00"
   },
   "t_d4db71eecc1a": {
     "news": [
@@ -77,7 +77,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:25:53-05:00"
+    "last_checked_bar": "2026-12-08 07:25:00-05:00"
   },
   "t_c8cda4296ffb": {
     "news": [
@@ -169,7 +169,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:25:00-05:00"
+    "last_checked_bar": "2026-12-08 07:30:00-05:00"
   },
   "t_f67c2069ed36": {
     "news": [
@@ -184,7 +184,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:25:00-05:00"
+    "last_checked_bar": "2026-12-08 07:30:00-05:00"
   },
   "t_c95abd93dc8c": {
     "news": [
@@ -220,7 +220,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:25:17-05:00"
+    "last_checked_bar": "2026-12-08 07:30:00-05:00"
   },
   "t_71ed90c9c15c": {
     "news": [
@@ -289,7 +289,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:25:00-05:00"
+    "last_checked_bar": "2026-12-08 07:30:00-05:00"
   },
   "t_a1d2c920462d": {
     "news": [
@@ -328,7 +328,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:25:00-05:00"
+    "last_checked_bar": "2026-12-08 07:30:00-05:00"
   },
   "t_a732f0cadcc0": {
     "news": [
@@ -350,7 +350,8 @@
       "fh-144406816",
       "fh-144412118",
       "fh-144412327",
-      "fh-144414261"
+      "fh-144414261",
+      "fh-144415305"
     ],
     "insider": [],
     "last_spike_bar": null,
@@ -387,6 +388,6 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:25:00-05:00"
+    "last_checked_bar": "2026-12-08 07:30:00-05:00"
   }
 }
