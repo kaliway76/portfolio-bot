@@ -39,7 +39,9 @@ DEFAULTS = {
         "enabled": True,
         "interval": "5m",
         "spike_multiple": 3.0,
-        "min_bar_volume": 0,
+        "min_bar_volume": 50000,
+        "extended_hours": True,           # also watch pre-market & after-hours (US)
+        "min_bar_volume_extended": 20000, # floor for thin pre/after-hours bars
         "min_move_pct": 0.0,
         "cooldown_minutes": 30,
     },
@@ -310,13 +312,19 @@ def _bar_spike(done, i, vc, minutes):
         return None
     ratio = bar["Volume"] / baseline
 
+    session = session_of(bar_time)
+    min_vol = vc["min_bar_volume"] if session == "regular" else vc["min_bar_volume_extended"]
     bar_chg = (bar["Close"] / bar["Open"] - 1) * 100 if bar["Open"] else 0.0
     if (ratio < vc["spike_multiple"]
-            or bar["Volume"] < vc["min_bar_volume"]
+            or bar["Volume"] < min_vol
             or abs(bar_chg) < vc["min_move_pct"]):
         return None
 
-    prev_close = earlier["Close"].iloc[-1]
+    # change vs the previous REGULAR-session close (not yesterday's after-hours price)
+    # pre-market -> yesterday's close; after-hours -> today's close; regular -> yesterday's close
+    ref = earlier if session == "regular" else done[done.index < bar_time]
+    regular_earlier = ref[[session_of(t) == "regular" for t in ref.index]]
+    prev_close = (regular_earlier if not regular_earlier.empty else earlier)["Close"].iloc[-1]
     today = done[(done["date"] == bar["date"]) & (done.index <= bar_time)]
     day_vol = today["Volume"].sum()
     prev_cum = (earlier[earlier["slot"] <= bar["slot"]]
@@ -334,14 +342,29 @@ def _bar_spike(done, i, vc, minutes):
         "day_vol": float(day_vol),
         "pace": pace,
         "minutes": minutes,
+        "session": session,
     }
+
+
+def session_of(ts):
+    """US session for a bar timestamp in exchange time. Non-US markets fall inside 9:30–16:00
+    or are never extended, so they always read as 'regular'."""
+    m = ts.hour * 60 + ts.minute
+    if m < 9 * 60 + 30:
+        return "pre"
+    if m >= 16 * 60:
+        return "post"
+    return "regular"
+
+
+SESSION_LABEL = {"pre": "🌅 PRE-MARKET · ", "post": "🌙 AFTER-HOURS · ", "regular": ""}
 
 
 def check_volume(ticker, cfg, after=None):
     vc = cfg["volume"]
     period = "5d" if vc["interval"] == "1m" else "1mo"
     try:
-        df = yf.Ticker(ticker).history(period=period, interval=vc["interval"], prepost=False)
+        df = yf.Ticker(ticker).history(period=period, interval=vc["interval"], prepost=vc["extended_hours"])
     except Exception as e:
         log.warning("Price data failed for %s: %s", ticker, e)
         return None, None
@@ -360,8 +383,10 @@ def msg_news(ticker, n):
 
 def msg_volume(ticker, v):
     pace = f"\nDay volume so far: {v['pace']:.1f}× the usual pace" if v["pace"] else ""
-    return (f"📊 <b>{esc(ticker)}</b> volume spike — <b>{v['ratio']:.1f}×</b> normal for this time\n"
-            f"Price: {v['price']:,.2f} ({arrow(v['bar_chg'])} in {v['minutes']}m · {arrow(v['day_chg'])} today)\n"
+    since = {"pre": "vs yesterday's close", "post": "vs today's close"}.get(v.get("session"), "today")
+    return (f"📊 {SESSION_LABEL.get(v.get('session'), '')}<b>{esc(ticker)}</b> volume spike — "
+            f"<b>{v['ratio']:.1f}×</b> normal for this time\n"
+            f"Price: {v['price']:,.2f} ({arrow(v['bar_chg'])} in {v['minutes']}m · {arrow(v['day_chg'])} {since})\n"
             f"{v['minutes']}m volume: {fmt_num(v['bar_vol'])} vs ~{fmt_num(v['baseline'])} usual"
             f"{pace}\n"
             f"<i>Bar: {v['bar_time'].strftime('%b %d %H:%M %Z')}</i>")
