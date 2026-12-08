@@ -35,6 +35,7 @@ SEEN_LIMIT = 500  # remembered ids per ticker per category
 
 DEFAULTS = {
     "poll_minutes": 5,
+    "status_every_minutes": 90,   # automatic status check (0 = only on manual runs)
     "news": {"enabled": True, "max_age_hours": 24, "max_per_ticker_per_check": 3},
     "volume": {
         "enabled": True,
@@ -45,6 +46,14 @@ DEFAULTS = {
         "min_bar_volume_extended": 20000, # floor for thin pre/after-hours bars
         "min_move_pct": 0.0,
         "cooldown_minutes": 30,
+    },
+    # Pre-market / after-hours price-move alerts (Yahoo has no extended-hours volume)
+    "extended_moves": {
+        "enabled": True,
+        "window_minutes": 15,     # alert on a move of...
+        "move_pct": 2.0,          # ...at least this % within the window
+        "levels_pct": [3, 5],     # alert once per session when crossing ±3% / ±5% vs last close
+        "cooldown_minutes": 30,   # max one 15-min-move alert per stock per 30 min
     },
     "insiders": {
         "enabled": True,
@@ -323,11 +332,7 @@ def _bar_spike(done, i, vc, minutes):
             or abs(bar_chg) < vc["min_move_pct"]):
         return None
 
-    # change vs the previous REGULAR-session close (not yesterday's after-hours price)
-    # pre-market -> yesterday's close; after-hours -> today's close; regular -> yesterday's close
-    ref = earlier if session == "regular" else done[done.index < bar_time]
-    regular_earlier = ref[[session_of(t) == "regular" for t in ref.index]]
-    prev_close = (regular_earlier if not regular_earlier.empty else earlier)["Close"].iloc[-1]
+    prev_close = ref_close(done, bar_time, session)
     today = done[(done["date"] == bar["date"]) & (done.index <= bar_time)]
     day_vol = today["Volume"].sum()
     prev_cum = (earlier[earlier["slot"] <= bar["slot"]]
@@ -347,6 +352,77 @@ def _bar_spike(done, i, vc, minutes):
         "minutes": minutes,
         "session": session,
     }
+
+
+def ref_close(done, bar_time, session):
+    """Previous REGULAR-session close: pre-market & regular -> yesterday's close,
+    after-hours -> today's close."""
+    if session == "regular":
+        ref = done[done.index.date < bar_time.date()]
+    else:
+        ref = done[done.index < bar_time]
+    reg = ref[[session_of(t) == "regular" for t in ref.index]]
+    ref = reg if not reg.empty else ref
+    return float(ref["Close"].iloc[-1]) if not ref.empty else None
+
+
+def analyze_ext_moves(df, cfg, now, after=None):
+    """For pre-market / after-hours: biggest move within the window among bars newer than
+    `after`, plus the latest price vs the last regular close. None outside extended hours."""
+    ec = cfg["extended_moves"]
+    minutes = int(cfg["volume"]["interval"].rstrip("m"))
+    done = df[(df.index + pd.Timedelta(minutes=minutes) <= now) & df["Close"].notna()]
+    if done.empty:
+        return None
+    t_last = done.index[-1]
+    session = session_of(t_last)
+    if session == "regular" or (now - t_last) > pd.Timedelta(minutes=60):
+        return None
+    base = ref_close(done, t_last, session)
+    if not base:
+        return None
+    today = done[done.index.date == t_last.date()]
+    new = today[[session_of(t) == session for t in today.index]]
+    if after is not None:
+        new = new[new.index > pd.Timestamp(after)]
+    best = None
+    win = pd.Timedelta(minutes=ec["window_minutes"])
+    for t in new.index:
+        start = today[today.index <= t - win]
+        if start.empty:
+            continue
+        p0, p1 = float(start["Close"].iloc[-1]), float(today.loc[t, "Close"])
+        chg = (p1 / p0 - 1) * 100
+        if best is None or abs(chg) > abs(best["chg"]):
+            best = {"chg": chg, "bar_time": t, "from": p0, "price": p1}
+    price = float(done["Close"].iloc[-1])
+    return {
+        "session": session,
+        "session_key": f"{t_last.date()}-{session}",
+        "bar_time": t_last,
+        "price": price,
+        "ref_close": base,
+        "vs_close": (price / base - 1) * 100,
+        "window": ec["window_minutes"],
+        "best": best,
+    }
+
+
+REF_LABEL = {"pre": "yesterday's close", "post": "today's close"}
+
+
+def msg_ext_move(ticker, m):
+    b = m["best"]
+    return (f"⚡ {SESSION_LABEL[m['session']]}<b>{esc(ticker)}</b> moved <b>{arrow(b['chg'])}</b> in {m['window']} min\n"
+            f"Price: {b['from']:,.2f} → {b['price']:,.2f} ({arrow(m['vs_close'])} vs {REF_LABEL[m['session']]})\n"
+            f"<i>Bar: {b['bar_time'].strftime('%b %d %H:%M %Z')} · volume n/a outside market hours</i>")
+
+
+def msg_ext_level(ticker, m, level):
+    return (f"🚨 {SESSION_LABEL[m['session']]}<b>{esc(ticker)}</b> is {arrow(m['vs_close'])} vs "
+            f"{REF_LABEL[m['session']]} (crossed {'+' if level > 0 else '−'}{abs(level):g}%)\n"
+            f"Price: {m['price']:,.2f} · last close {m['ref_close']:,.2f}\n"
+            f"<i>Bar: {m['bar_time'].strftime('%b %d %H:%M %Z')}</i>")
 
 
 def session_of(ts):
@@ -394,8 +470,14 @@ def snapshot_line(ticker, df, cfg):
     t, bar = done.index[-1], done.iloc[-1]
     prior = done[(done.index.date < t.date()) & (done.index.time == t.time()) & (done["Volume"] > 0)]["Volume"]
     ratio = f"{bar['Volume'] / prior.median():.1f}× normal" if len(prior) >= 3 and prior.median() > 0 else "no baseline yet"
-    label = {"pre": "🌅 pre-market", "post": "🌙 after-hours", "regular": "🔔 regular"}[session_of(t)]
+    sess = session_of(t)
+    label = {"pre": "🌅 pre-market", "post": "🌙 after-hours", "regular": "🔔 regular"}[sess]
     age = int((now - t).total_seconds() // 60)
+    if sess != "regular" and bar["Volume"] <= 0:
+        base = ref_close(done, t, sess)
+        vs = f"{arrow((bar['Close'] / base - 1) * 100)} vs {REF_LABEL[sess]}" if base else ""
+        return (f"• <b>{esc(ticker)}</b>: {label} · {t.strftime('%H:%M %Z')} ({age}m ago) · "
+                f"${bar['Close']:,.2f} · {vs} (price alerts active)")
     return (f"• <b>{esc(ticker)}</b>: {label} · {t.strftime('%H:%M %Z')} ({age}m ago) · "
             f"${bar['Close']:,.2f} · vol {fmt_num(bar['Volume'])} ({ratio})")
 
@@ -441,7 +523,9 @@ def run_cycle(cfg, state, tg):
 
     hide = os.environ.get("GITHUB_ACTIONS") == "true"
     # A manual "Run workflow" click on GitHub (or --status locally) also posts a status snapshot
-    want_status = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or "--status" in sys.argv
+    every = cfg.get("status_every_minutes", 0) * 60
+    want_status = (os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or "--status" in sys.argv
+                   or (every > 0 and now - meta.get("last_status_at", 0) >= every - 120))
     status_lines = []
     for ticker in cfg["tickers"]:
         # In public GitHub repos, store state under a hashed name so state.json doesn't reveal tickers
@@ -479,6 +563,24 @@ def run_cycle(cfg, state, tg):
                 tg.send(msg_volume(ticker, v))
                 st["last_spike_bar"] = str(v["bar_time"])
                 st["last_spike_at"] = now
+            ec = cfg["extended_moves"]
+            if ec["enabled"] and df is not None:
+                m = analyze_ext_moves(df, cfg, pd.Timestamp.now(tz=df.index.tz), st["last_checked_bar"])
+                if m:
+                    b = m["best"]
+                    if (b and abs(b["chg"]) >= ec["move_pct"]
+                            and now - st.get("ext_move_at", 0) >= ec["cooldown_minutes"] * 60):
+                        tg.send(msg_ext_move(ticker, m))
+                        st["ext_move_at"] = now
+                    lv = st.get("ext_levels") or {}
+                    if lv.get("key") != m["session_key"]:
+                        lv = {"key": m["session_key"], "hit": []}
+                    crossed = [s * L for L in sorted(ec["levels_pct"]) for s in (1, -1)
+                               if s * m["vs_close"] >= L and str(s * L) not in lv["hit"]]
+                    if crossed:
+                        tg.send(msg_ext_level(ticker, m, max(crossed, key=abs)))
+                        lv["hit"] += [str(c) for c in crossed]
+                    st["ext_levels"] = lv
             if latest is not None:
                 st["last_checked_bar"] = str(latest)
 
@@ -491,8 +593,12 @@ def run_cycle(cfg, state, tg):
         tg.send("✅ <b>Portfolio bot is live</b>\nWatching: " + ", ".join(esc(t) for t in cfg["tickers"])
                 + "\nYou'll get new news, volume spikes and insider buys/sells here.")
     if want_status and status_lines:
+        meta["last_status_at"] = now
         tg.send("🔎 <b>Status check</b> (latest 5-min bar per stock)\n" + "\n".join(status_lines)
-                + f"\n<i>Volume alert fires at ≥{cfg['volume']['spike_multiple']:g}× normal.</i>")
+                + f"\n<i>Market hours: volume alert at ≥{cfg['volume']['spike_multiple']:g}× normal. "
+                f"Pre/after-hours: alert on ±{cfg['extended_moves']['move_pct']:g}% in "
+                f"{cfg['extended_moves']['window_minutes']} min or crossing "
+                + "/".join(f"±{x:g}%" for x in cfg['extended_moves']['levels_pct']) + " vs close.</i>")
     save_json(STATE_PATH, state)
 
 
