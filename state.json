@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_insider_check": 1796732197.252678,
+    "last_insider_check": 1796738326.4898558,
     "initialized": true,
     "last_status_at": 1796733927.316617
   },
@@ -20,7 +20,8 @@
       "fh-144407561",
       "fh-144405075",
       "fh-144407548",
-      "fh-144412468"
+      "fh-144412468",
+      "fh-144416550"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -63,7 +64,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:40:00-05:00",
+    "last_checked_bar": "2026-12-08 08:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-08-pre",
       "hit": []
@@ -82,7 +83,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:40:13-05:00",
+    "last_checked_bar": "2026-12-08 08:50:05-05:00",
     "ext_levels": {
       "key": "2026-12-08-pre",
       "hit": []
@@ -179,7 +180,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:40:00-05:00",
+    "last_checked_bar": "2026-12-08 08:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-08-pre",
       "hit": []
@@ -198,7 +199,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:40:00-05:00",
+    "last_checked_bar": "2026-12-08 08:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-08-pre",
       "hit": []
@@ -238,7 +239,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:40:00-05:00",
+    "last_checked_bar": "2026-12-08 08:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-08-pre",
       "hit": []
@@ -307,12 +308,21 @@
       "fh-144410012",
       "fh-144414909",
       "fh-144414989",
-      "fh-144415457"
+      "fh-144415457",
+      "fh-144415231",
+      "fh-144416328",
+      "fh-144415405",
+      "fh-144416336",
+      "fh-144416327",
+      "fh-144416326",
+      "fh-144416332",
+      "fh-144416331",
+      "fh-144416176"
     ],
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:40:00-05:00",
+    "last_checked_bar": "2026-12-08 08:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-08-pre",
       "hit": []
@@ -350,12 +360,14 @@
       "fh-144406043",
       "fh-144406100",
       "fh-144407153",
-      "fh-144414633"
+      "fh-144414633",
+      "fh-144415754",
+      "fh-144416908"
     ],
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:40:00-05:00",
+    "last_checked_bar": "2026-12-08 08:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-08-pre",
       "hit": []
@@ -388,7 +400,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 06:25:00-05:00"
+    "last_checked_bar": "2026-12-08 07:30:00-05:00"
   },
   "t_7d94cbbbb37e": {
     "news": [
@@ -415,12 +427,13 @@
       "fh-144414420",
       "fh-144412367",
       "fh-144414894",
-      "fh-144415095"
+      "fh-144415095",
+      "fh-144416176"
     ],
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:40:00-05:00",
+    "last_checked_bar": "2026-12-08 08:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-08-pre",
       "hit": []
