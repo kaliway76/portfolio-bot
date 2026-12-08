@@ -62,21 +62,22 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-07 15:55:00-05:00"
+    "last_checked_bar": "2026-12-08 07:20:00-05:00"
   },
   "t_d4db71eecc1a": {
     "news": [
       "fh-144399620",
       "fh-144402377",
       "fh-144404039",
-      "fh-144408906"
+      "fh-144408906",
+      "fh-144414914"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-07 15:55:00-05:00"
+    "last_checked_bar": "2026-12-08 07:20:00-05:00"
   },
   "t_c8cda4296ffb": {
     "news": [
@@ -146,7 +147,10 @@
       "fh-144412364",
       "fh-144413410",
       "fh-144414670",
-      "fh-144414633"
+      "fh-144414633",
+      "fh-144415151",
+      "fh-144415150",
+      "fh-144415184"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -165,7 +169,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-07 15:55:00-05:00"
+    "last_checked_bar": "2026-12-08 07:20:00-05:00"
   },
   "t_f67c2069ed36": {
     "news": [
@@ -180,7 +184,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-07 15:55:00-05:00"
+    "last_checked_bar": "2026-12-08 07:20:00-05:00"
   },
   "t_c95abd93dc8c": {
     "news": [
@@ -216,7 +220,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-07 15:55:00-05:00"
+    "last_checked_bar": "2026-12-08 07:20:00-05:00"
   },
   "t_71ed90c9c15c": {
     "news": [
@@ -285,7 +289,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-07 15:55:00-05:00"
+    "last_checked_bar": "2026-12-08 07:20:00-05:00"
   },
   "t_a1d2c920462d": {
     "news": [
@@ -324,7 +328,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-07 15:55:00-05:00"
+    "last_checked_bar": "2026-12-08 07:20:00-05:00"
   },
   "t_a732f0cadcc0": {
     "news": [
@@ -351,7 +355,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-07 15:55:00-05:00"
+    "last_checked_bar": "2026-12-08 06:25:00-05:00"
   },
   "t_7d94cbbbb37e": {
     "news": [
@@ -383,6 +387,6 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-07 15:55:00-05:00"
+    "last_checked_bar": "2026-12-08 07:20:00-05:00"
   }
 }
