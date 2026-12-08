@@ -38,7 +38,7 @@ DEFAULTS = {
     "volume": {
         "enabled": True,
         "interval": "5m",
-        "spike_multiple": 3.0,
+        "spike_multiple": 2.0,
         "min_bar_volume": 50000,
         "extended_hours": True,           # also watch pre-market & after-hours (US)
         "min_bar_volume_extended": 20000, # floor for thin pre/after-hours bars
@@ -98,6 +98,8 @@ def load_config():
     cfg["telegram_bot_token"] = tok[3:] if tok.lower().startswith("bot") else tok
     cfg["telegram_chat_id"] = str(cfg["telegram_chat_id"]).strip()
     cfg["finnhub_api_key"] = str(cfg["finnhub_api_key"]).strip()
+    if os.environ.get("SPIKE_MULTIPLE", "").strip():  # optional GitHub secret, e.g. 2 or 2.5
+        cfg["volume"]["spike_multiple"] = float(os.environ["SPIKE_MULTIPLE"])
     tickers = cfg.get("tickers", [])
     if os.environ.get("TICKERS", "").strip():  # e.g. "AAPL, NVDA, TSLA"
         tickers = re.split(r"[,\s]+", os.environ["TICKERS"])
