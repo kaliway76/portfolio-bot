@@ -10,6 +10,7 @@ channel or group:
 Run continuously:   python bot.py
 Run one check only: python bot.py --once      (for cron / scheduled runners)
 Send a test message: python bot.py --test
+Status snapshot:     python bot.py --once --status   (also sent on GitHub "Run workflow" clicks)
 """
 import hashlib
 import html
@@ -362,17 +363,41 @@ def session_of(ts):
 SESSION_LABEL = {"pre": "🌅 PRE-MARKET · ", "post": "🌙 AFTER-HOURS · ", "regular": ""}
 
 
-def check_volume(ticker, cfg, after=None):
+def fetch_bars(ticker, cfg):
     vc = cfg["volume"]
     period = "5d" if vc["interval"] == "1m" else "1mo"
     try:
         df = yf.Ticker(ticker).history(period=period, interval=vc["interval"], prepost=vc["extended_hours"])
     except Exception as e:
         log.warning("Price data failed for %s: %s", ticker, e)
+        return None
+    return None if df is None or df.empty else df
+
+
+def check_volume(ticker, cfg, after=None, df=None):
+    df = fetch_bars(ticker, cfg) if df is None else df
+    if df is None:
         return None, None
-    if df.empty:
-        return None, None
-    return analyze_volume(df, vc, pd.Timestamp.now(tz=df.index.tz), after)
+    return analyze_volume(df, cfg["volume"], pd.Timestamp.now(tz=df.index.tz), after)
+
+
+def snapshot_line(ticker, df, cfg):
+    """One status line: latest completed bar, its session, and volume vs normal for that time."""
+    if df is None:
+        return f"• <b>{esc(ticker)}</b>: ⚠️ no price data from Yahoo"
+    vc = cfg["volume"]
+    minutes = int(vc["interval"].rstrip("m"))
+    now = pd.Timestamp.now(tz=df.index.tz)
+    done = df[df.index + pd.Timedelta(minutes=minutes) <= now]
+    if done.empty:
+        return f"• <b>{esc(ticker)}</b>: no completed bars yet"
+    t, bar = done.index[-1], done.iloc[-1]
+    prior = done[(done.index.date < t.date()) & (done.index.time == t.time()) & (done["Volume"] > 0)]["Volume"]
+    ratio = f"{bar['Volume'] / prior.median():.1f}× normal" if len(prior) >= 3 and prior.median() > 0 else "no baseline yet"
+    label = {"pre": "🌅 pre-market", "post": "🌙 after-hours", "regular": "🔔 regular"}[session_of(t)]
+    age = int((now - t).total_seconds() // 60)
+    return (f"• <b>{esc(ticker)}</b>: {label} · {t.strftime('%H:%M %Z')} ({age}m ago) · "
+            f"${bar['Close']:,.2f} · vol {fmt_num(bar['Volume'])} ({ratio})")
 
 
 # ───────────────────────── message formats ─────────────────────────
@@ -415,6 +440,9 @@ def run_cycle(cfg, state, tg):
         now - meta.get("last_insider_check", 0) >= cfg["insiders"]["check_minutes"] * 60)
 
     hide = os.environ.get("GITHUB_ACTIONS") == "true"
+    # A manual "Run workflow" click on GitHub (or --status locally) also posts a status snapshot
+    want_status = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or "--status" in sys.argv
+    status_lines = []
     for ticker in cfg["tickers"]:
         # In public GitHub repos, store state under a hashed name so state.json doesn't reveal tickers
         key = "t_" + hashlib.sha256(ticker.encode()).hexdigest()[:12] if hide else ticker
@@ -442,7 +470,10 @@ def run_cycle(cfg, state, tg):
 
         # Volume-confirmed price action
         if cfg["volume"]["enabled"]:
-            v, latest = check_volume(ticker, cfg, st["last_checked_bar"])
+            df = fetch_bars(ticker, cfg)
+            if want_status:
+                status_lines.append(snapshot_line(ticker, df, cfg))
+            v, latest = check_volume(ticker, cfg, st["last_checked_bar"], df=df) if df is not None else (None, None)
             cooldown = cfg["volume"]["cooldown_minutes"] * 60
             if v and str(v["bar_time"]) != st["last_spike_bar"] and now - st["last_spike_at"] >= cooldown:
                 tg.send(msg_volume(ticker, v))
@@ -459,6 +490,9 @@ def run_cycle(cfg, state, tg):
         meta["initialized"] = True
         tg.send("✅ <b>Portfolio bot is live</b>\nWatching: " + ", ".join(esc(t) for t in cfg["tickers"])
                 + "\nYou'll get new news, volume spikes and insider buys/sells here.")
+    if want_status and status_lines:
+        tg.send("🔎 <b>Status check</b> (latest 5-min bar per stock)\n" + "\n".join(status_lines)
+                + f"\n<i>Volume alert fires at ≥{cfg['volume']['spike_multiple']:g}× normal.</i>")
     save_json(STATE_PATH, state)
 
 
