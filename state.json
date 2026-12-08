@@ -77,7 +77,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:25:00-05:00"
+    "last_checked_bar": "2026-12-08 07:35:00-05:00"
   },
   "t_c8cda4296ffb": {
     "news": [
@@ -150,7 +150,8 @@
       "fh-144414633",
       "fh-144415151",
       "fh-144415150",
-      "fh-144415184"
+      "fh-144415184",
+      "fh-144415457"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -169,7 +170,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:30:00-05:00"
+    "last_checked_bar": "2026-12-08 07:35:00-05:00"
   },
   "t_f67c2069ed36": {
     "news": [
@@ -184,7 +185,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:30:00-05:00"
+    "last_checked_bar": "2026-12-08 07:35:00-05:00"
   },
   "t_c95abd93dc8c": {
     "news": [
@@ -220,7 +221,7 @@
     ],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:30:00-05:00"
+    "last_checked_bar": "2026-12-08 07:35:00-05:00"
   },
   "t_71ed90c9c15c": {
     "news": [
@@ -289,7 +290,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:30:00-05:00"
+    "last_checked_bar": "2026-12-08 07:35:00-05:00"
   },
   "t_a1d2c920462d": {
     "news": [
@@ -328,7 +329,7 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:30:00-05:00"
+    "last_checked_bar": "2026-12-08 07:35:00-05:00"
   },
   "t_a732f0cadcc0": {
     "news": [
@@ -388,6 +389,6 @@
     "insider": [],
     "last_spike_bar": null,
     "last_spike_at": 0,
-    "last_checked_bar": "2026-12-08 07:30:00-05:00"
+    "last_checked_bar": "2026-12-08 07:35:00-05:00"
   }
 }
