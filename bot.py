@@ -7,8 +7,15 @@ channel or group:
   📊  price action, only when volume spikes well above normal for that time of day
   🟢🔴 insider buys / sells (open-market, from SEC Form 4 filings via Finnhub)
 
-Run continuously:   python bot.py
-Run one check only: python bot.py --once      (for cron / scheduled runners)
+Chat commands (type in your channel/group, or DM the bot):
+  insiders          latest insider buys/sells for all your stocks
+  insiders NVDA     one stock, more detail
+  status            price / volume status now
+  help
+
+Run continuously:   python bot.py             (news ~1 min, commands instant)
+Run for N minutes:  python bot.py --loop-for 340   (GitHub Actions)
+Run one check only: python bot.py --once
 Send a test message: python bot.py --test
 Status snapshot:     python bot.py --once --status   (also sent on GitHub "Run workflow" clicks)
 """
@@ -36,7 +43,24 @@ SEEN_LIMIT = 500  # remembered ids per ticker per category
 DEFAULTS = {
     "poll_minutes": 5,
     "status_every_minutes": 90,   # automatic status check (0 = only on manual runs)
-    "news": {"enabled": True, "max_age_hours": 24, "max_per_ticker_per_check": 3},
+    "news": {
+        "enabled": True,
+        "max_age_hours": 24,
+        "max_per_ticker_per_check": 3,
+        "mode": "main",            # "main" = only important headlines, "all" = everything
+        "extra_keywords": [],      # add your own words that make a headline important
+        "block_phrases": [
+            "stocks to buy", "stock to buy", "should you buy", "should you sell", "buy now",
+            "better buy", "best stocks", "top stocks", "top stock", "here's why", "here is why",
+            "what to know", "things to know", "reasons to", "could make you", "millionaire",
+            "passive income", "price prediction", "stock prediction", "vs.", " or ", "is it too late",
+            "right now?", "worth buying", "should investors", "analysts say",
+        ],
+        "block_sources": ["Motley Fool", "Zacks", "InvestorPlace", "24/7 Wall St", "Insider Monkey"],
+        "trusted_sources": ["Reuters", "Bloomberg", "Associated Press", "AP News", "Wall Street Journal",
+                            "WSJ", "CNBC", "Barron", "Financial Times", "Dow Jones"],
+    },
+    "commands": {"enabled": True, "max_age_minutes": 20},
     "volume": {
         "enabled": True,
         "interval": "5m",
@@ -61,8 +85,24 @@ DEFAULTS = {
         "lookback_days": 30,
         "only_buys_and_sells": True,
         "min_value_usd": 0,
+        "command_lookback_days": 90,   # how far back the 'insiders' chat command looks
     },
 }
+
+# Headline words that make news "main" (earnings, deals, legal, management, big moves ...)
+NEWS_KEYWORDS = [
+    r"earnings", r"\beps\b", r"revenue", r"guidance", r"outlook", r"forecast", r"profit", r"quarter",
+    r"results", r"\bbeats?\b", r"\bmiss(es|ed)?\b", r"upgrad", r"downgrad", r"price target",
+    r"\braises?\b", r"\bcuts?\b", r"\blowers?\b", r"acqui", r"merger", r"buyout", r"takeover", r"\bdeal\b",
+    r"\bstake\b", r"lawsuit", r"\bsues?\b", r"\bsued\b", r"settle", r"\bprobe\b", r"investigat",
+    r"subpoena", r"\bsec\b", r"\bfda\b", r"approv", r"recall", r"\bban(s|ned)?\b", r"tariff", r"sanction",
+    r"antitrust", r"\bceo\b", r"\bcfo\b", r"resign", r"steps? down", r"appoint", r"layoff", r"job cuts",
+    r"restructur", r"buyback", r"repurchase", r"dividend", r"stock split", r"offering", r"bankrupt",
+    r"\bdefault", r"delist", r"\bhalts?\b", r"contract", r"partnership", r"unveil", r"announce",
+    r"plunge", r"surge", r"soar", r"tumble", r"\bjumps?\b", r"\bsinks?\b", r"crash", r"\brall(y|ies)\b",
+    r"all-time high", r"record high", r"spin-?off", r"\bipo\b", r"short seller", r"short report",
+    r"data breach", r"outage", r"export", r"chip", r"launch",
+]
 
 
 # ───────────────────────── helpers ─────────────────────────
@@ -108,6 +148,8 @@ def load_config():
     cfg["telegram_bot_token"] = tok[3:] if tok.lower().startswith("bot") else tok
     cfg["telegram_chat_id"] = str(cfg["telegram_chat_id"]).strip()
     cfg["finnhub_api_key"] = str(cfg["finnhub_api_key"]).strip()
+    ids = os.environ.get("TELEGRAM_USER_IDS", "") or ",".join(str(x) for x in cfg.get("telegram_user_ids", []))
+    cfg["allowed_user_ids"] = {int(x) for x in re.findall(r"-?\d+", ids)}  # who may DM commands
     if os.environ.get("SPIKE_MULTIPLE", "").strip():  # optional GitHub secret, e.g. 2 or 2.5
         cfg["volume"]["spike_multiple"] = float(os.environ["SPIKE_MULTIPLE"])
     tickers = cfg.get("tickers", [])
@@ -155,18 +197,37 @@ def remember(lst, item_id):
 
 
 # ───────────────────────── Telegram ─────────────────────────
+def split_message(text, limit=3800):
+    chunks, cur = [], ""
+    for line in text.split("\n"):
+        if cur and len(cur) + len(line) + 1 > limit:
+            chunks.append(cur)
+            cur = ""
+        cur = f"{cur}\n{line}" if cur else line
+    if cur:
+        chunks.append(cur)
+    return chunks or [""]
+
+
 class Telegram:
     def __init__(self, token, chat_id):
-        self.url = f"https://api.telegram.org/bot{token}/sendMessage"
+        self.base = f"https://api.telegram.org/bot{token}"
+        self.url = self.base + "/sendMessage"
         self.chat_id = chat_id
 
-    def send(self, text):
+    def send(self, text, to=None):
+        ok = True
+        for chunk in split_message(text):
+            ok = self._send_one(chunk, to) and ok
+        return ok
+
+    def _send_one(self, text, to=None):
         for _ in range(4):
             try:
                 r = requests.post(
                     self.url,
                     json={
-                        "chat_id": self.chat_id,
+                        "chat_id": to if to is not None else self.chat_id,
                         "text": text,
                         "parse_mode": "HTML",
                         "disable_web_page_preview": True,
@@ -180,12 +241,27 @@ class Telegram:
                     continue
                 if not r.ok:
                     log.error("Telegram error %s: %s", r.status_code, r.text)
-                time.sleep(3)  # stay under Telegram's ~20 msgs/minute per chat
+                time.sleep(0.5 if to is not None else 3)  # channel limit is ~20 msgs/minute
                 return r.ok
             except requests.RequestException as e:
                 log.warning("Telegram send failed: %s", e)
                 time.sleep(3)
         return False
+
+    def get_updates(self, offset=None, wait=0):
+        """New messages sent to the bot. `wait` = long-poll seconds (returns at once if one arrives)."""
+        params = {"timeout": wait, "allowed_updates": json.dumps(["message", "channel_post"])}
+        if offset is not None:
+            params["offset"] = offset
+        try:
+            r = requests.get(self.base + "/getUpdates", params=params, timeout=wait + 15)
+            if r.ok:
+                return r.json().get("result", [])
+            log.warning("getUpdates error %s: %s", r.status_code, r.text[:200])
+        except (requests.RequestException, ValueError) as e:
+            log.warning("getUpdates failed: %s", e)
+        time.sleep(5)
+        return []
 
 
 # ───────────────────────── data sources ─────────────────────────
@@ -256,14 +332,63 @@ def get_news(ticker, cfg):
     return items
 
 
-def get_insiders(ticker, cfg):
+_NAME_SUFFIX = re.compile(r"\b(inc|corp|corporation|co|company|ltd|limited|plc|holdings?|group|class [a-c]|"
+                          r"incorporated|n\.?v\.?|s\.?a\.?|ag)\b\.?|\.com", re.I)
+
+
+def clean_name(name):
+    words = [w for w in re.sub(r"[,]", " ", _NAME_SUFFIX.sub(" ", name or "")).split() if w]
+    if not words:
+        return None
+    return words[0] if len(words[0]) >= 4 else " ".join(words[:2])
+
+
+def get_company_name(ticker, cfg, st):
+    """Company short name (e.g. 'Nvidia'), cached; None when unknown."""
+    if "name" in st:
+        return st["name"] or None
+    if not is_us(ticker) or not cfg.get("finnhub_api_key"):
+        return None
+    data = finnhub(cfg, "stock/profile2", symbol=fh_symbol(ticker))
+    if data is None:
+        return None  # lookup failed: try again next time
+    st["name"] = clean_name(data.get("name")) or ""
+    return st["name"] or None
+
+
+def title_key(title):
+    return re.sub(r"[^a-z0-9]", "", (title or "").lower())[:60]
+
+
+def is_main_news(n, ticker, name, nc):
+    """True for headlines worth an instant alert: about the company, not clickbait,
+    and either from a top outlet or about earnings / deals / legal / management / big moves."""
+    if nc.get("mode", "main") == "all":
+        return True
+    title, low = n["title"], n["title"].lower()
+    src = (n.get("source") or "").lower()
+    if any(p.lower() in low for p in nc["block_phrases"]) or any(b.lower() in src for b in nc["block_sources"]):
+        return False
+    if name:  # headline must be about THIS company (ticker or name), not just a passing mention
+        base = re.split(r"[.\-]", ticker)[0]
+        about = (len(base) >= 2 and re.search(rf"\b{re.escape(base)}\b", title)) or \
+            re.search(rf"\b{re.escape(name)}", title, re.I)
+        if not about:
+            return False
+    if any(t.lower() in src for t in nc["trusted_sources"]):
+        return True
+    pats = NEWS_KEYWORDS + [re.escape(k.lower()) for k in nc.get("extra_keywords", [])]
+    return any(re.search(p, low) for p in pats)
+
+
+def get_insiders(ticker, cfg, days=None):
     if not is_us(ticker) or not cfg.get("finnhub_api_key"):
         return []
     ic = cfg["insiders"]
     today = datetime.now(timezone.utc).date()
     data = finnhub(
         cfg, "stock/insider-transactions", symbol=fh_symbol(ticker),
-        **{"from": str(today - timedelta(days=ic["lookback_days"])), "to": str(today)},
+        **{"from": str(today - timedelta(days=days or ic["lookback_days"])), "to": str(today)},
     )
     out = []
     for t in (data or {}).get("data", []):
@@ -513,8 +638,112 @@ def msg_insider(ticker, t):
             f"<i>Traded {esc(t.get('transactionDate'))} · filed {esc(t.get('filingDate'))}</i>")
 
 
+def insider_summary_line(ticker, cfg, days, limit):
+    if not cfg.get("finnhub_api_key"):
+        return f"• <b>{esc(ticker)}</b>: ⚠️ FINNHUB_API_KEY missing — insider data is off"
+    if not is_us(ticker):
+        return f"• <b>{esc(ticker)}</b>: not available (US stocks only)"
+    trades = get_insiders(ticker, cfg, days)
+    if not trades:
+        return f"• <b>{esc(ticker)}</b>: no open-market buys/sells"
+    parts = []
+    for t in reversed(trades[-limit:]):  # newest first
+        icon = "🟢" if t.get("transactionCode") == "P" else "🔴"
+        val = f" ≈ ${fmt_num(t['value'])}" if t["value"] else ""
+        parts.append(f"{icon} {esc(t.get('name'))}: {fmt_num(abs(t.get('change') or 0))} sh{val} "
+                     f"<i>({esc(t.get('transactionDate'))})</i>")
+    more = f"\n   <i>+{len(trades) - limit} older</i>" if len(trades) > limit else ""
+    return f"• <b>{esc(ticker)}</b>:\n   " + "\n   ".join(parts) + more
+
+
+def build_status(cfg, lines):
+    return ("🔎 <b>Status check</b> (latest 5-min bar per stock)\n" + "\n".join(lines)
+            + f"\n<i>Market hours: volume alert at ≥{cfg['volume']['spike_multiple']:g}× normal. "
+            f"Pre/after-hours: alert on ±{cfg['extended_moves']['move_pct']:g}% in "
+            f"{cfg['extended_moves']['window_minutes']} min or crossing "
+            + "/".join(f"±{x:g}%" for x in cfg['extended_moves']['levels_pct']) + " vs close.</i>")
+
+
+# ───────────────────────── chat commands ─────────────────────────
+HELP_TEXT = ("🤖 <b>Commands</b>\n"
+             "<code>insiders</code> — latest insider buys/sells for all your stocks\n"
+             "<code>insiders NVDA</code> — one stock, more detail\n"
+             "<code>status</code> — price / volume status right now\n"
+             "<code>help</code> — this message")
+INSIDER_WORDS = {"insiders", "insider", "trades", "buys", "sells"}
+
+
+def parse_command(text):
+    parts = text.strip().lstrip("/").split()
+    if not parts:
+        return None, ""
+    cmd = parts[0].split("@")[0].lower()
+    return cmd, (parts[1].upper() if len(parts) > 1 else "")
+
+
+def is_authorized(cfg, m):
+    chat = m["chat"]
+    target = str(cfg["telegram_chat_id"]).lower()
+    if str(chat.get("id")) == target or ("@" + (chat.get("username") or "")).lower() == target:
+        return True  # typed in your own channel / group
+    return chat.get("type") == "private" and (m.get("from") or {}).get("id") in cfg["allowed_user_ids"]
+
+
+def run_command(cfg, tg, to, cmd, arg):
+    if cmd in INSIDER_WORDS:
+        ic = cfg["insiders"]
+        days = ic["command_lookback_days"]
+        if arg and not re.fullmatch(r"[A-Z0-9.\-]{1,10}", arg):
+            tg.send("Send <code>insiders</code> or <code>insiders NVDA</code>.", to=to)
+            return
+        tickers, limit = ([arg], 10) if arg else (cfg["tickers"], 3)
+        lines = [insider_summary_line(t, cfg, days, limit) for t in tickers]
+        tg.send(f"🕵️ <b>Insider buys/sells</b> — last {days} days\n" + "\n".join(lines), to=to)
+    elif cmd == "status":
+        lines = [snapshot_line(t, fetch_bars(t, cfg), cfg) for t in cfg["tickers"]]
+        tg.send(build_status(cfg, lines), to=to)
+    elif cmd in ("help", "start", "commands"):
+        tg.send(HELP_TEXT, to=to)
+
+
+def handle_commands(cfg, state, tg, wait=0):
+    """Answer commands typed to the bot since last time. Returns how many it handled."""
+    meta = state.setdefault("_meta", {})
+    updates = tg.get_updates(meta.get("tg_offset"), wait)
+    handled = 0
+    for u in updates:
+        meta["tg_offset"] = u["update_id"] + 1
+        m = u.get("message") or u.get("channel_post")
+        if not m or not m.get("text"):
+            continue
+        if time.time() - m.get("date", 0) > cfg["commands"]["max_age_minutes"] * 60:
+            continue  # stale (e.g. sent while the bot was off)
+        chat_id = m["chat"]["id"]
+        if not is_authorized(cfg, m):
+            if m["chat"].get("type") == "private":
+                tg.send(f"⛔ Not authorized. Your Telegram user id is <code>{(m.get('from') or {}).get('id')}</code>."
+                        " Add it to the TELEGRAM_USER_IDS secret to allow commands in DMs.", to=chat_id)
+            continue
+        cmd, arg = parse_command(m["text"])
+        if cmd in INSIDER_WORDS or cmd in ("status", "help", "start", "commands"):
+            try:
+                run_command(cfg, tg, chat_id, cmd, arg)
+                handled += 1
+            except Exception:
+                log.exception("Command failed: %s", cmd)
+                tg.send("⚠️ Sorry, that command failed. Try again in a minute.", to=chat_id)
+        elif m["chat"].get("type") == "private":
+            tg.send(HELP_TEXT, to=chat_id)
+    if updates:
+        save_json(STATE_PATH, state)
+    return handled
+
+
 # ───────────────────────── main loop ─────────────────────────
-def run_cycle(cfg, state, tg):
+_MANUAL = {"pending": False}   # set once at start when launched by hand ("Run workflow" / --status)
+
+
+def run_cycle(cfg, state, tg, news=True, volume=True):
     first_run = not state.get("_meta", {}).get("initialized")
     meta = state.setdefault("_meta", {})
     now = time.time()
@@ -524,8 +753,9 @@ def run_cycle(cfg, state, tg):
     hide = os.environ.get("GITHUB_ACTIONS") == "true"
     # A manual "Run workflow" click on GitHub (or --status locally) also posts a status snapshot
     every = cfg.get("status_every_minutes", 0) * 60
-    want_status = (os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or "--status" in sys.argv
+    want_status = (_MANUAL["pending"]
                    or (every > 0 and now - meta.get("last_status_at", 0) >= every - 120))
+    run_volume = volume or want_status
     status_lines = []
     for ticker in cfg["tickers"]:
         # In public GitHub repos, store state under a hashed name so state.json doesn't reveal tickers
@@ -533,15 +763,26 @@ def run_cycle(cfg, state, tg):
         st = state.setdefault(key, {"news": [], "insider": [], "last_spike_bar": None, "last_spike_at": 0})
         st.setdefault("last_checked_bar", None)
 
-        # News
-        if cfg["news"]["enabled"]:
-            max_age = now - cfg["news"]["max_age_hours"] * 3600
-            fresh = [n for n in get_news(ticker, cfg) if n["id"] not in st["news"]]
-            sendable = [n for n in fresh if n["ts"] >= max_age][-cfg["news"]["max_per_ticker_per_check"]:]
+        # News (only "main" headlines are posted; everything is remembered so nothing repeats)
+        if news and cfg["news"]["enabled"]:
+            nc = cfg["news"]
+            max_age = now - nc["max_age_hours"] * 3600
+            name = get_company_name(ticker, cfg, st) if nc["mode"] == "main" else None
+            fresh, batch = [], set()
+            for n in get_news(ticker, cfg):
+                tk = "t-" + title_key(n["title"])  # same story from several outlets = one alert
+                if n["id"] in st["news"] or tk in st["news"] or tk in batch:
+                    continue
+                n["tk"] = tk
+                batch.add(tk)
+                fresh.append(n)
+            sendable = [n for n in fresh if n["ts"] >= max_age and is_main_news(n, ticker, name, nc)]
+            sendable = sendable[-nc["max_per_ticker_per_check"]:]
             for n in fresh:
                 if not first_run and n in sendable:
                     tg.send(msg_news(ticker, n))
                 remember(st["news"], n["id"])
+                remember(st["news"], n["tk"])
 
         # Insider buys / sells
         if do_insiders:
@@ -553,7 +794,7 @@ def run_cycle(cfg, state, tg):
                 remember(st["insider"], t["id"])
 
         # Volume-confirmed price action
-        if cfg["volume"]["enabled"]:
+        if run_volume and cfg["volume"]["enabled"]:
             df = fetch_bars(ticker, cfg)
             if want_status:
                 status_lines.append(snapshot_line(ticker, df, cfg))
@@ -592,14 +833,39 @@ def run_cycle(cfg, state, tg):
         meta["initialized"] = True
         tg.send("✅ <b>Portfolio bot is live</b>\nWatching: " + ", ".join(esc(t) for t in cfg["tickers"])
                 + "\nYou'll get new news, volume spikes and insider buys/sells here.")
+    if run_volume:
+        meta["last_volume_at"] = now
     if want_status and status_lines:
         meta["last_status_at"] = now
-        tg.send("🔎 <b>Status check</b> (latest 5-min bar per stock)\n" + "\n".join(status_lines)
-                + f"\n<i>Market hours: volume alert at ≥{cfg['volume']['spike_multiple']:g}× normal. "
-                f"Pre/after-hours: alert on ±{cfg['extended_moves']['move_pct']:g}% in "
-                f"{cfg['extended_moves']['window_minutes']} min or crossing "
-                + "/".join(f"±{x:g}%" for x in cfg['extended_moves']['levels_pct']) + " vs close.</i>")
+        _MANUAL["pending"] = False
+        tg.send(build_status(cfg, status_lines))
     save_json(STATE_PATH, state)
+
+
+def run_loop(cfg, state, tg, minutes):
+    """Stay alive for `minutes`: answer chat commands instantly, check news about once a minute,
+    prices/volume every poll_minutes, insiders every check_minutes."""
+    end = time.time() + minutes * 60
+    meta = state.setdefault("_meta", {})
+    news_every = max(60, len(cfg["tickers"]) * 3)   # stay inside Finnhub's free 60 calls/min
+    last_news = 0
+    while time.time() < end:
+        try:
+            if cfg["commands"]["enabled"]:
+                handle_commands(cfg, state, tg, wait=15)   # long-poll: replies within ~1 second
+            else:
+                time.sleep(15)
+            now = time.time()
+            news_due = now - last_news >= news_every
+            vol_due = now - meta.get("last_volume_at", 0) >= cfg["poll_minutes"] * 60
+            if news_due or vol_due:
+                log.info("Checking %d stocks (news=%s, prices=%s)…", len(cfg["tickers"]), news_due, vol_due)
+                run_cycle(cfg, state, tg, news=news_due, volume=vol_due)
+                if news_due:
+                    last_news = now
+        except Exception:
+            log.exception("Cycle failed; will retry")
+            time.sleep(10)
 
 
 def main():
@@ -614,16 +880,17 @@ def main():
     if not cfg.get("finnhub_api_key"):
         log.warning("No finnhub_api_key: insider alerts are off and news falls back to Yahoo.")
 
+    _MANUAL["pending"] = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or "--status" in sys.argv
     state = load_json(STATE_PATH, {})
-    while True:
-        log.info("Checking %d stocks…", len(cfg["tickers"]))
-        try:
-            run_cycle(cfg, state, tg)
-        except Exception:
-            log.exception("Cycle failed; will retry next round")
-        if "--once" in sys.argv:
-            break
-        time.sleep(cfg["poll_minutes"] * 60)
+    if "--once" in sys.argv:
+        if cfg["commands"]["enabled"]:
+            handle_commands(cfg, state, tg)
+        run_cycle(cfg, state, tg)
+        return
+    minutes = 10 ** 9
+    if "--loop-for" in sys.argv:
+        minutes = float(sys.argv[sys.argv.index("--loop-for") + 1])
+    run_loop(cfg, state, tg, minutes)
 
 
 if __name__ == "__main__":
