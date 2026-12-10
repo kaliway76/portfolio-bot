@@ -44,6 +44,7 @@ SEEN_LIMIT = 500  # remembered ids per ticker per category
 
 DEFAULTS = {
     "poll_minutes": 1,            # how often prices/volume are checked
+    "movers_every_minutes": 30,   # automatic movers update at :00 and :30 while markets are live (0 = off)
     "status_every_minutes": 0,    # automatic status check: off (type `status` to get one)
     "news": {
         "enabled": True,
@@ -160,7 +161,7 @@ def load_config():
     tickers = cfg.get("tickers", [])
     if os.environ.get("TICKERS", "").strip():  # e.g. "AAPL, NVDA, TSLA"
         tickers = re.split(r"[,\s]+", os.environ["TICKERS"])
-    cfg["tickers"] = [t.strip().upper() for t in tickers if t.strip()]
+    cfg["tickers"] = list(dict.fromkeys(t.strip().upper() for t in tickers if t.strip()))  # no duplicates
     if os.environ.get("GITHUB_ACTIONS") == "true":
         for t in cfg["tickers"]:  # hide ticker names in public GitHub logs
             print(f"::add-mask::{t}", flush=True)
@@ -658,6 +659,33 @@ def mover_row(ticker, df, cfg):
     return row
 
 
+def collect_movers(cfg):
+    rows, missing = [], []
+    for t in cfg["tickers"]:
+        r = mover_row(t, fetch_bars(t, cfg), cfg)
+        (rows.append(r) if r else missing.append(t))
+    return rows, missing
+
+
+def movers_if_due(cfg, state, tg):
+    """Post the movers list every `movers_every_minutes` (on the clock: :00 and :30).
+    Skipped when prices are stale (market closed, weekend, overnight) so you never get old numbers."""
+    every = cfg.get("movers_every_minutes", 0) * 60
+    if every <= 0:
+        return
+    meta = state.setdefault("_meta", {})
+    now = time.time()
+    if int(now // every) <= int(meta.get("last_movers_at", 0) // every):
+        return
+    meta["last_movers_at"] = now
+    rows, missing = collect_movers(cfg)
+    if rows and min(r["age"] for r in rows) <= 20:
+        tg.send(msg_movers(rows, missing))
+    else:
+        log.info("Movers skipped: prices are not live")
+    save_json(STATE_PATH, state)
+
+
 def msg_movers(rows, missing):
     rows = sorted(rows, key=lambda r: r["sort"], reverse=True)
     sess = {"pre": "🌅 pre-market", "post": "🌙 after-hours", "regular": "🔔 market open"}
@@ -976,7 +1004,8 @@ HELP_TEXT = ("🤖 <b>Commands</b>\n"
              "<code>insiders NVDA</code> — one stock, more detail\n"
              "<code>topbuys</code> — biggest insider buys in the whole market (last 30 days, market cap ≥ $3B); "
              "<code>topbuys 7</code> for the last 7 days\n"
-             "<code>movers</code> — your stocks ranked by today's move, with volume vs usual\n"
+             "<code>movers</code> — your stocks ranked by today's move, with volume vs usual "
+             "(also posted automatically every 30 min while markets are live)\n"
              "<code>status</code> — price / volume status right now\n"
              "<code>help</code> — this message")
 INSIDER_WORDS = {"insiders", "insider", "trades", "buys", "sells"}
@@ -1022,10 +1051,7 @@ def run_command(cfg, tg, to, cmd, arg, state_ref=None):
         tg.send(("⚠️ " + err) if err else msg_topbuys(rows, cfg, days), to=to)
         save_json(STATE_PATH, state_ref)
     elif cmd in MOVER_WORDS:
-        rows, missing = [], []
-        for t in cfg["tickers"]:
-            r = mover_row(t, fetch_bars(t, cfg), cfg)
-            (rows.append(r) if r else missing.append(t))
+        rows, missing = collect_movers(cfg)
         tg.send(msg_movers(rows, missing) if rows else "⚠️ No price data right now. Try again in a minute.", to=to)
     elif cmd == "status":
         lines = [snapshot_line(t, fetch_bars(t, cfg), cfg) for t in cfg["tickers"]]
@@ -1191,6 +1217,7 @@ def run_loop(cfg, state, tg, minutes):
                 run_cycle(cfg, state, tg, news=news_due, volume=vol_due)
                 if news_due:
                     last_news = now
+            movers_if_due(cfg, state, tg)
         except Exception:
             log.exception("Cycle failed; will retry")
             time.sleep(10)
