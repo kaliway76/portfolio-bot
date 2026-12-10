@@ -1,11 +1,17 @@
 name: portfolio-bot
 on:
   schedule:
-    - cron: "*/30 * * * *"   # starts the next session; it waits in line until the current one ends
+    - cron: "*/20 * * * *"   # backup starter, in case a hand-off ever fails
   workflow_dispatch:
+    inputs:
+      chained:
+        description: "Set automatically when one session starts the next"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: portfolio-bot
@@ -14,7 +20,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 65
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,14 +28,15 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -q -r requirements.txt
-      - name: Run bot (stays alive about 5h40m, then the next session takes over)
+      - name: Run bot (50 minutes, then hand over)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_USER_IDS: ${{ secrets.TELEGRAM_USER_IDS }}
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           TICKERS: ${{ secrets.TICKERS }}
-        run: python bot.py --loop-for 340
+          CHAINED: ${{ github.event.inputs.chained }}
+        run: python bot.py --loop-for 50
       - name: Save what was already sent
         if: always()
         run: |
@@ -40,3 +47,8 @@ jobs:
             git commit -q -m "update state"
             git pull -q --rebase && git push -q
           fi
+      - name: Start the next session
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run bot.yml --ref "${{ github.ref_name }}" -f chained=true || echo "hand-off failed; the 20-minute backup timer will restart it"
