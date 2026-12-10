@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796904045.276758,
+    "last_insider_check": 1796907676.1523383,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023484,
-    "last_volume_at": 1796904702.651293,
+    "last_volume_at": 1796907744.6680553,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796904009.2116024
+    "last_movers_at": 1796907625.6031675
   },
   "t_c27c6260da38": {
     "news": [
@@ -3695,7 +3695,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:20:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 07:07:37-05:00",
+    "last_checked_bar": "2026-12-10 08:01:24-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -3726,7 +3726,7 @@
     ],
     "last_spike_bar": "2026-12-09 09:45:00-05:00",
     "last_spike_at": 1796828087.4304671,
-    "last_checked_bar": "2026-12-10 07:08:00-05:00",
+    "last_checked_bar": "2026-12-10 07:43:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -3915,7 +3915,19 @@
       "fh-144487608",
       "t-michaelburrynameshissuspectinnvidiaspaylatermysterygenemunst",
       "fh-144486830",
-      "t-neocloudfundingrisksexplainedforcoreweavenebiusirenandapplie"
+      "t-neocloudfundingrisksexplainedforcoreweavenebiusirenandapplie",
+      "fh-144500089",
+      "t-canaccords190targetsaysnebiussselloffwenttoofar",
+      "fh-144499486",
+      "t-howmuchdoesittaketobuildadatacenterformetaonedeveloperisissu",
+      "fh-144500082",
+      "t-nvidiabackedcoreweavepreparesforanaiwinter",
+      "fh-144500030",
+      "t-coreweaveoracleandnebiusstocksfallasnscaledelays45billionant",
+      "fh-144475437",
+      "t-dowjonesfuturesfallnvidiafiles10qbroadcomearningsstrongafter",
+      "fh-144500277",
+      "t-dowjonesfuturesfallafternvidia10qfilingstrongbroadcomearning"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -3934,7 +3946,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 07:10:00-05:00",
+    "last_checked_bar": "2026-12-10 08:00:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": [
@@ -3972,7 +3984,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-09 14:55:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 07:10:00-05:00",
+    "last_checked_bar": "2026-12-10 08:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -4022,7 +4034,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 07:09:00-05:00",
+    "last_checked_bar": "2026-12-10 07:57:44-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -4286,12 +4298,26 @@
       "fh-144478620",
       "t-oracleorclstockseesmodestfairvaluecutasanalystsweighaidemand",
       "fh-144482174",
-      "t-neocloudstocksfallafterhoursasnscaledelays45blnanthropicproj"
+      "t-neocloudstocksfallafterhoursasnscaledelays45blnanthropicproj",
+      "fh-144495745",
+      "t-opinionoraclesrevenuegrowthwillapproach3540pertylerradkeitsc",
+      "fh-144500032",
+      "t-optionspricea15swinginoracleafterearningsthebiggestsince2011",
+      "fh-144496480",
+      "t-126upsidefororacleoppenheimerthinkssoandhereshow",
+      "fh-144499486",
+      "t-howmuchdoesittaketobuildadatacenterformetaonedeveloperisissu",
+      "fh-144500029",
+      "t-oraclesaispendingspreehaswallstreetpricingitsdebtlikejunkcha",
+      "fh-144499494",
+      "t-thedipishere2aipowerstocksdownmorethan45thatidbuybefore2027",
+      "fh-144500030",
+      "t-coreweaveoracleandnebiusstocksfallasnscaledelays45billionant"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 07:10:00-05:00",
+    "last_checked_bar": "2026-12-10 08:00:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -4417,12 +4443,14 @@
       "fh-144478611",
       "t-intelstockhasbeencutinhalffromarecordhighforthe5thtimesince1",
       "fh-144498567",
-      "t-intelscorrectionalreadylooksattractive"
+      "t-intelscorrectionalreadylooksattractive",
+      "fh-144499930",
+      "t-whyhasintelstockfallensofar"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 07:10:00-05:00",
+    "last_checked_bar": "2026-12-10 08:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": [
@@ -4606,12 +4634,14 @@
       "fh-144478648",
       "t-top3founderledstockstowatchindecember2026",
       "fh-144491444",
-      "t-stockmarkettodayhawkishfedhikemeetsablowoutbroadcomquarterav"
+      "t-stockmarkettodayhawkishfedhikemeetsablowoutbroadcomquarterav",
+      "fh-144500233",
+      "t-spaceexplorationtechnologiesheadsthese3topfounderledstocks"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 14:55:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 07:10:06-05:00",
+    "last_checked_bar": "2026-12-10 08:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
