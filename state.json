@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796931356.765814,
+    "last_insider_check": 1796935033.724427,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796932077.6706817,
+    "last_volume_at": 1796935054.1710992,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796931012.0534272
+    "last_movers_at": 1796934600.6818244
   },
   "t_c27c6260da38": {
     "news": [
@@ -3664,7 +3664,9 @@
       "fh-144507073",
       "t-2smallcapspacestocksthatcouldbethenextrocketlab",
       "fh-144507096",
-      "t-3stockswithpricetargetsthatcouldsurpriseinvestors"
+      "t-3stockswithpricetargetsthatcouldsurpriseinvestors",
+      "fh-144507810",
+      "t-rocketlabisbigenoughforthesp500heresthe1rulekeepingitsstocko"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3705,9 +3707,9 @@
       "Spice Adam C.|2026-12-02|2026-12-01|-3300|55.3942|S",
       "Ricupati Agostino|2026-12-04|2026-12-02|-655|57.1123|S"
     ],
-    "last_spike_bar": "2026-12-10 13:42:00-05:00",
-    "last_spike_at": 1796928214.472963,
-    "last_checked_bar": "2026-12-10 14:46:00-05:00",
+    "last_spike_bar": "2026-12-10 15:08:00-05:00",
+    "last_spike_at": 1796933355.306478,
+    "last_checked_bar": "2026-12-10 15:36:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -3740,7 +3742,7 @@
     ],
     "last_spike_bar": "2026-12-10 10:09:00-05:00",
     "last_spike_at": 1796915435.7322628,
-    "last_checked_bar": "2026-12-10 14:46:00-05:00",
+    "last_checked_bar": "2026-12-10 15:36:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -4013,7 +4015,21 @@
       "fh-144505766",
       "t-nvidiabroadcomanthropicmicroncoreweavecienaandmorestocksthat",
       "fh-144506477",
-      "t-nebiussinks7asnvidiaflagsneocloudfinancingdelayscramersaysth"
+      "t-nebiussinks7asnvidiaflagsneocloudfinancingdelayscramersaysth",
+      "fh-144508129",
+      "t-nebiusdrops7andisdown34inamonthasnscalespausedwestvirginiada",
+      "fh-144508147",
+      "t-anthropicisup24sinceitsfirstdayoftradinglastmonthwhatwillitt",
+      "fh-144507795",
+      "t-musksaysthedatacenterdebtcrisisisalreadyherethatsbadnewsforc",
+      "fh-144508135",
+      "t-nvidiastocknvdagainsanewbullincanaccordasriskrewardskewsposi",
+      "fh-144507934",
+      "t-nscalesdatacenterpausespreadstheaipain",
+      "fh-144507815",
+      "t-elonmuskjustwarnedthataidatacentermoneyisrunningoutarenebius",
+      "fh-144508140",
+      "t-usstockstumbleasinvestorsbetonraterises"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4032,7 +4048,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 14:46:00-05:00",
+    "last_checked_bar": "2026-12-10 15:36:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": [
@@ -4070,7 +4086,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 10:06:00-05:00",
     "last_spike_at": 1796915237.7224836,
-    "last_checked_bar": "2026-12-10 14:46:00-05:00",
+    "last_checked_bar": "2026-12-10 15:36:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": [
@@ -4126,7 +4142,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 14:46:00-05:00",
+    "last_checked_bar": "2026-12-10 15:36:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": [
@@ -4468,12 +4484,14 @@
       "fh-144506470",
       "t-bankofamericaspotsfamiliardangerinbigtechspending",
       "fh-144507061",
-      "t-oracleq2earningspreviewapivotalquartertorectifythehighcredit"
+      "t-oracleq2earningspreviewapivotalquartertorectifythehighcredit",
+      "fh-144506603",
+      "t-hewlettpackardenterpriseseesnetworkinggrowthacceleratingassu"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 14:46:00-05:00",
+    "last_checked_bar": "2026-12-10 15:36:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -4635,12 +4653,20 @@
       "fh-144506487",
       "t-intels45dropover3monthswhyoneanalyststillsees145gainswithina",
       "fh-144506461",
-      "t-stockmarketselloffwipes1trillionoffwallstreetasnvidiaslidesa"
+      "t-stockmarketselloffwipes1trillionoffwallstreetasnvidiaslidesa",
+      "fh-144507792",
+      "t-stockmarketselloffwipes15trillionoffwallstreetasnvidiasinkst",
+      "fh-144507840",
+      "t-intelslides5aschipstocksextendtheirselloffleavingitdown10for",
+      "fh-144507924",
+      "t-appliedmaterialstumbles8asabroadtechselloffdeepensleavingthe",
+      "fh-144507925",
+      "t-intelstocksfall43inchipselloffwhiletrading62abovegurufocusfa"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 14:46:00-05:00",
+    "last_checked_bar": "2026-12-10 15:36:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": [
@@ -4716,12 +4742,18 @@
       "fh-144506202",
       "t-fedmeetingbondmarketsignalspolicyerror",
       "fh-144507356",
-      "t-inflationremainsonacautioustrajectorydespiterecentmoderation"
+      "t-inflationremainsonacautioustrajectorydespiterecentmoderation",
+      "fh-144507743",
+      "t-cheaperfuelpullsaierseverydaypriceindexdowninnovember",
+      "fh-144507789",
+      "t-ahawkishfedmeetsapeakingeconomy",
+      "fh-144508106",
+      "t-whatsdrivingmarketvolatilitytheroleofmachinesandleverage"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-10 14:45:00-05:00",
+    "last_checked_bar": "2026-12-10 15:35:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-10-pre",
@@ -4856,12 +4888,16 @@
       "fh-144506387",
       "t-formersupermicrosalesdirectorsuesalleginghewasfiredafterflag",
       "fh-144506602",
-      "t-dellhasa132billionaibacklogandtradesat10timesforwardearnings"
+      "t-dellhasa132billionaibacklogandtradesat10timesforwardearnings",
+      "fh-144507786",
+      "t-supermicrocomputerincsmcipresentsatbarclays24thannualglobalt",
+      "fh-144507990",
+      "t-michaeldellsstakeindellhaslost62billionsinceseptemberhehadal"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-10 14:26:00-05:00",
     "last_spike_at": 1796930828.8327973,
-    "last_checked_bar": "2026-12-10 14:46:00-05:00",
+    "last_checked_bar": "2026-12-10 15:36:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
