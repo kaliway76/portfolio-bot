@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796935033.724427,
+    "last_insider_check": 1796936855.2854288,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796935054.1710992,
+    "last_volume_at": 1796938122.406469,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796934600.6818244
+    "last_movers_at": 1796936415.263083
   },
   "t_c27c6260da38": {
     "news": [
@@ -3709,9 +3709,9 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-10 15:36:00-05:00",
+    "last_checked_bar": "2026-12-10 16:27:00-05:00",
     "ext_levels": {
-      "key": "2026-12-10-pre",
+      "key": "2026-12-10-post",
       "hit": []
     },
     "name": "Rocket"
@@ -3742,9 +3742,9 @@
     ],
     "last_spike_bar": "2026-12-10 10:09:00-05:00",
     "last_spike_at": 1796915435.7322628,
-    "last_checked_bar": "2026-12-10 15:36:00-05:00",
+    "last_checked_bar": "2026-12-10 16:26:00-05:00",
     "ext_levels": {
-      "key": "2026-12-10-pre",
+      "key": "2026-12-10-post",
       "hit": []
     },
     "name": "UiPath"
@@ -4029,7 +4029,9 @@
       "fh-144507815",
       "t-elonmuskjustwarnedthataidatacentermoneyisrunningoutarenebius",
       "fh-144508140",
-      "t-usstockstumbleasinvestorsbetonraterises"
+      "t-usstockstumbleasinvestorsbetonraterises",
+      "fh-144508476",
+      "t-thecreditmarketswillreallystarttobitein2027"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4048,15 +4050,13 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 15:36:00-05:00",
+    "last_checked_bar": "2026-12-10 16:27:00-05:00",
     "ext_levels": {
-      "key": "2026-12-10-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-10-post",
+      "hit": []
     },
     "name": "CoreWeave",
-    "ext_move_at": 1796853745.320858
+    "ext_move_at": 1796936518.7068238
   },
   "t_f67c2069ed36": {
     "news": [
@@ -4086,12 +4086,10 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 10:06:00-05:00",
     "last_spike_at": 1796915237.7224836,
-    "last_checked_bar": "2026-12-10 15:36:00-05:00",
+    "last_checked_bar": "2026-12-10 16:26:00-05:00",
     "ext_levels": {
-      "key": "2026-12-10-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-10-post",
+      "hit": []
     },
     "name": "Nuscale",
     "ext_move_at": 1796820063.135272
@@ -4142,12 +4140,10 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 15:36:00-05:00",
+    "last_checked_bar": "2026-12-10 16:26:19-05:00",
     "ext_levels": {
-      "key": "2026-12-10-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-10-post",
+      "hit": []
     },
     "ext_move_at": 1796854046.134471,
     "name": "Oklo"
@@ -4486,14 +4482,16 @@
       "fh-144507061",
       "t-oracleq2earningspreviewapivotalquartertorectifythehighcredit",
       "fh-144506603",
-      "t-hewlettpackardenterpriseseesnetworkinggrowthacceleratingassu"
+      "t-hewlettpackardenterpriseseesnetworkinggrowthacceleratingassu",
+      "fh-144508476",
+      "t-thecreditmarketswillreallystarttobitein2027"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 15:36:00-05:00",
+    "last_checked_bar": "2026-12-10 16:26:00-05:00",
     "ext_levels": {
-      "key": "2026-12-10-pre",
+      "key": "2026-12-10-post",
       "hit": []
     },
     "name": "Oracle"
@@ -4666,12 +4664,10 @@
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 15:36:00-05:00",
+    "last_checked_bar": "2026-12-10 16:27:00-05:00",
     "ext_levels": {
-      "key": "2026-12-10-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-10-post",
+      "hit": []
     },
     "name": "Intel",
     "ext_move_at": 1796853745.320858
@@ -4753,7 +4749,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-10 15:35:00-05:00",
+    "last_checked_bar": "2026-12-10 15:59:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-10-pre",
@@ -4897,9 +4893,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 14:26:00-05:00",
     "last_spike_at": 1796930828.8327973,
-    "last_checked_bar": "2026-12-10 15:36:00-05:00",
+    "last_checked_bar": "2026-12-10 16:27:00-05:00",
     "ext_levels": {
-      "key": "2026-12-10-pre",
+      "key": "2026-12-10-post",
       "hit": []
     },
     "ext_move_at": 1796853745.320858,
