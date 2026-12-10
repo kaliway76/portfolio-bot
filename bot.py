@@ -880,7 +880,9 @@ def main():
     if not cfg.get("finnhub_api_key"):
         log.warning("No finnhub_api_key: insider alerts are off and news falls back to Yahoo.")
 
-    _MANUAL["pending"] = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or "--status" in sys.argv
+    # "Run workflow" clicks post a status snapshot; automatic hand-offs between sessions (CHAINED) don't
+    _MANUAL["pending"] = (os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+                          and os.environ.get("CHAINED") != "true") or "--status" in sys.argv
     state = load_json(STATE_PATH, {})
     if "--once" in sys.argv:
         if cfg["commands"]["enabled"]:
