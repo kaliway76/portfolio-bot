@@ -43,8 +43,8 @@ FINNHUB = "https://finnhub.io/api/v1"
 SEEN_LIMIT = 500  # remembered ids per ticker per category
 
 DEFAULTS = {
-    "poll_minutes": 5,
-    "status_every_minutes": 90,   # automatic status check (0 = only on manual runs)
+    "poll_minutes": 1,            # how often prices/volume are checked
+    "status_every_minutes": 0,    # automatic status check: off (type `status` to get one)
     "news": {
         "enabled": True,
         "max_age_hours": 24,
@@ -67,8 +67,9 @@ DEFAULTS = {
     "market_scan": {"days": 30, "min_market_cap_billion": 3.0, "top_n": 10, "max_lookups": 80},
     "volume": {
         "enabled": True,
-        "interval": "5m",
-        "spike_multiple": 2.0,
+        "interval": "1m",             # fetch 1-minute bars...
+        "window_minutes": 5,          # ...and watch the volume of the last 5 minutes, updated every minute
+        "spike_multiple": 3.0,
         "min_bar_volume": 50000,
         "extended_hours": True,           # also watch pre-market & after-hours (US)
         "min_bar_volume_extended": 20000, # floor for thin pre/after-hours bars
@@ -421,6 +422,15 @@ def analyze_volume(df, vc, now, after=None):
     done = df[df.index + step <= now].copy()
     if len(done) < 20:
         return None, None
+    win = max(1, int(vc.get("window_minutes", minutes)) // minutes)
+    if win > 1:   # rolling volume of the last `window_minutes`, recomputed on every new 1-minute bar
+        grp = done.groupby(done.index.date)
+        done["Volume"] = grp["Volume"].transform(lambda x: x.rolling(win).sum())
+        done["Open"] = grp["Open"].transform(lambda x: x.shift(win - 1))
+        done = done.dropna(subset=["Volume", "Open"])
+        minutes *= win
+        if done.empty:
+            return None, None
     done["date"] = done.index.date
     done["slot"] = done.index.time
     latest = done.index[-1]
@@ -570,7 +580,7 @@ SESSION_LABEL = {"pre": "🌅 PRE-MARKET · ", "post": "🌙 AFTER-HOURS · ", "
 
 def fetch_bars(ticker, cfg):
     vc = cfg["volume"]
-    period = "5d" if vc["interval"] == "1m" else "1mo"
+    period = "7d" if vc["interval"] == "1m" else "1mo"
     try:
         df = yf.Ticker(ticker).history(period=period, interval=vc["interval"], prepost=vc["extended_hours"])
     except Exception as e:
@@ -1199,8 +1209,7 @@ def main():
         log.warning("No finnhub_api_key: insider alerts are off and news falls back to Yahoo.")
 
     # "Run workflow" clicks post a status snapshot; automatic hand-offs between sessions (CHAINED) don't
-    _MANUAL["pending"] = (os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
-                          and os.environ.get("CHAINED") != "true") or "--status" in sys.argv
+    _MANUAL["pending"] = "--status" in sys.argv
     state = load_json(STATE_PATH, {})
     if "--once" in sys.argv:
         if cfg["commands"]["enabled"]:
