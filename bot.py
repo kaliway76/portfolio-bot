@@ -10,6 +10,7 @@ channel or group:
 Chat commands (type in your channel/group, or DM the bot):
   insiders          latest insider buys/sells for all your stocks
   insiders NVDA     one stock, more detail
+  movers            your stocks ranked by today's % move
   topbuys           biggest insider buys in the whole market (last 30 days, market cap ≥ $3B)
   status            price / volume status now
   help
@@ -610,6 +611,65 @@ def snapshot_line(ticker, df, cfg):
             f"${bar['Close']:,.2f} · vol {fmt_num(bar['Volume'])} ({ratio})")
 
 
+def mover_row(ticker, df, cfg):
+    """Today's move for one stock: change vs yesterday's close, volume vs usual, and the live session."""
+    if df is None:
+        return None
+    minutes = int(cfg["volume"]["interval"].rstrip("m"))
+    now = pd.Timestamp.now(tz=df.index.tz)
+    done = df[(df.index + pd.Timedelta(minutes=minutes) <= now) & df["Close"].notna()]
+    if done.empty:
+        return None
+    t = done.index[-1]
+    sess = session_of(t)
+    price = float(done["Close"].iloc[-1])
+    reg = done[[session_of(x) == "regular" for x in done.index]]
+    prev = reg[reg.index.date < t.date()]
+    prev_close = float(prev["Close"].iloc[-1]) if not prev.empty else None
+    today_reg = reg[reg.index.date == t.date()]
+    day_last = float(today_reg["Close"].iloc[-1]) if not today_reg.empty else None
+    row = {"ticker": ticker, "price": price, "session": sess, "age": int((now - t).total_seconds() // 60),
+           "day_chg": None, "ext_chg": None, "vol_x": None}
+    if prev_close:
+        if sess == "regular":
+            row["day_chg"] = (price / prev_close - 1) * 100
+        elif sess == "post" and day_last:
+            row["day_chg"] = (day_last / prev_close - 1) * 100
+            row["ext_chg"] = (price / day_last - 1) * 100
+        else:  # pre-market: no regular session yet today
+            row["ext_chg"] = (price / prev_close - 1) * 100
+    if not today_reg.empty:  # volume so far today vs the same stretch on earlier days
+        last_slot = today_reg.index[-1].time()
+        past = reg[reg.index.date < t.date()]
+        usual = past[[x.time() <= last_slot for x in past.index]].groupby(past[[x.time() <= last_slot for x in past.index]].index.date)["Volume"].sum()
+        if len(usual) >= 3 and usual.mean() > 0 and today_reg["Volume"].sum() > 0:
+            row["vol_x"] = float(today_reg["Volume"].sum() / usual.mean())
+    row["sort"] = row["day_chg"] if row["day_chg"] is not None else (row["ext_chg"] or 0.0)
+    return row
+
+
+def msg_movers(rows, missing):
+    rows = sorted(rows, key=lambda r: r["sort"], reverse=True)
+    sess = {"pre": "🌅 pre-market", "post": "🌙 after-hours", "regular": "🔔 market open"}
+    head = f"📈 <b>Movers</b> — {sess.get(rows[0]['session'], '')}" if rows else "📈 <b>Movers</b>"
+    lines = [head]
+    for i, r in enumerate(rows, 1):
+        main = r["day_chg"] if r["day_chg"] is not None else r["ext_chg"]
+        icon = "🟢" if (main or 0) >= 0 else "🔴"
+        extra = []
+        if r["day_chg"] is not None and r["ext_chg"] is not None:
+            extra.append(f"{'🌙' if r['session'] == 'post' else '🌅'} {arrow(r['ext_chg'])}")
+        if r["vol_x"]:
+            extra.append(f"vol {r['vol_x']:.1f}× usual")
+        label = "" if r["day_chg"] is not None else " vs close"
+        lines.append(f"{i}. {icon} <b>{esc(r['ticker'])}</b> {arrow(main or 0)}{label} · ${r['price']:,.2f}"
+                     + (" · " + " · ".join(extra) if extra else ""))
+    if missing:
+        lines.append("<i>No data: " + ", ".join(esc(m) for m in missing) + "</i>")
+    lines.append("<i>Change vs previous close · volume vs the same time on earlier days</i>")
+    return "\n".join(lines)
+
+
 # ───────────────────────── message formats ─────────────────────────
 def msg_news(ticker, n):
     when = datetime.fromtimestamp(n["ts"], timezone.utc).strftime("%b %d %H:%M UTC") if n["ts"] else ""
@@ -906,10 +966,12 @@ HELP_TEXT = ("🤖 <b>Commands</b>\n"
              "<code>insiders NVDA</code> — one stock, more detail\n"
              "<code>topbuys</code> — biggest insider buys in the whole market (last 30 days, market cap ≥ $3B); "
              "<code>topbuys 7</code> for the last 7 days\n"
+             "<code>movers</code> — your stocks ranked by today's move, with volume vs usual\n"
              "<code>status</code> — price / volume status right now\n"
              "<code>help</code> — this message")
 INSIDER_WORDS = {"insiders", "insider", "trades", "buys", "sells"}
 TOPBUY_WORDS = {"topbuys", "bigbuys", "marketbuys"}
+MOVER_WORDS = {"movers", "mover", "gainers"}
 
 
 def parse_command(text):
@@ -949,6 +1011,12 @@ def run_command(cfg, tg, to, cmd, arg, state_ref=None):
         rows, err = top_market_buys(cfg, state_ref, days)
         tg.send(("⚠️ " + err) if err else msg_topbuys(rows, cfg, days), to=to)
         save_json(STATE_PATH, state_ref)
+    elif cmd in MOVER_WORDS:
+        rows, missing = [], []
+        for t in cfg["tickers"]:
+            r = mover_row(t, fetch_bars(t, cfg), cfg)
+            (rows.append(r) if r else missing.append(t))
+        tg.send(msg_movers(rows, missing) if rows else "⚠️ No price data right now. Try again in a minute.", to=to)
     elif cmd == "status":
         lines = [snapshot_line(t, fetch_bars(t, cfg), cfg) for t in cfg["tickers"]]
         tg.send(build_status(cfg, lines), to=to)
@@ -975,7 +1043,7 @@ def handle_commands(cfg, state, tg, wait=0):
                         " Add it to the TELEGRAM_USER_IDS secret to allow commands in DMs.", to=chat_id)
             continue
         cmd, arg = parse_command(m["text"])
-        if cmd in INSIDER_WORDS or cmd in TOPBUY_WORDS or cmd in ("status", "help", "start", "commands"):
+        if cmd in INSIDER_WORDS or cmd in TOPBUY_WORDS or cmd in MOVER_WORDS or cmd in ("status", "help", "start", "commands"):
             try:
                 run_command(cfg, tg, chat_id, cmd, arg, state)
                 handled += 1
