@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796940575.621362,
+    "last_insider_check": 1796944225.294812,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796941182.3229327,
+    "last_volume_at": 1796944176.502086,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796940007.087031
+    "last_movers_at": 1796943605.800498
   },
   "t_c27c6260da38": {
     "news": [
@@ -3666,7 +3666,13 @@
       "fh-144507096",
       "t-3stockswithpricetargetsthatcouldsurpriseinvestors",
       "fh-144507810",
-      "t-rocketlabisbigenoughforthesp500heresthe1rulekeepingitsstocko"
+      "t-rocketlabisbigenoughforthesp500heresthe1rulekeepingitsstocko",
+      "fh-144509068",
+      "t-jefferiessheilakahyaogluhasa210targetonspacexthestockisdown1",
+      "fh-144509334",
+      "t-muskstarships100tonswillcostlessthanarocketbuiltforhalfatonr",
+      "fh-144509205",
+      "t-rocketlabtolaunchhastemissionforlockheedmartindemonstration"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3709,7 +3715,7 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-10 17:18:06-05:00",
+    "last_checked_bar": "2026-12-10 18:05:46-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -3742,7 +3748,7 @@
     ],
     "last_spike_bar": "2026-12-10 10:09:00-05:00",
     "last_spike_at": 1796915435.7322628,
-    "last_checked_bar": "2026-12-10 17:18:34-05:00",
+    "last_checked_bar": "2026-12-10 18:01:55-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4033,7 +4039,17 @@
       "fh-144508476",
       "t-thecreditmarketswillreallystarttobitein2027",
       "fh-144508628",
-      "t-areweseriouslycelebratingnvidiafilingontime"
+      "t-areweseriouslycelebratingnvidiafilingontime",
+      "fh-144509066",
+      "t-coreweavesinks5asnvidiaflagsneocloudfinancingdelayscramercal",
+      "fh-144509027",
+      "t-howthefedjustcrushedthestockmarket",
+      "fh-144509356",
+      "t-coreweavenebiusandirensharesfallasnvidiaflagsneocloudrisks",
+      "fh-144509294",
+      "t-riotplatformsfalls5maradown7asbitcoinslipsbelow50000afterhaw",
+      "fh-144509044",
+      "t-vertivsinks8nebiusdownasnvidiawarnsofdelaysataidatacenterbui"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4052,7 +4068,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 17:17:40-05:00",
+    "last_checked_bar": "2026-12-10 18:07:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4088,7 +4104,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 10:06:00-05:00",
     "last_spike_at": 1796915237.7224836,
-    "last_checked_bar": "2026-12-10 17:18:00-05:00",
+    "last_checked_bar": "2026-12-10 18:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4142,7 +4158,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 17:04:26-05:00",
+    "last_checked_bar": "2026-12-10 18:01:24-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4499,12 +4515,13 @@
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 17:18:00-05:00",
+    "last_checked_bar": "2026-12-10 18:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
     },
-    "name": "Oracle"
+    "name": "Oracle",
+    "ext_move_at": 1796941988.857516
   },
   "t_a1d2c920462d": {
     "news": [
@@ -4675,12 +4692,14 @@
       "fh-144509150",
       "t-intelstockkeepsfallingweakpcdemandaretakingatoll",
       "fh-144509151",
-      "t-hpincnamesgeorgedavistoboardofdirectors"
+      "t-hpincnamesgeorgedavistoboardofdirectors",
+      "fh-144509526",
+      "t-latticesemiconductorthepostquantumgoldrushhasahardwarewinner"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 17:18:00-05:00",
+    "last_checked_bar": "2026-12-10 18:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4765,7 +4784,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-10 16:50:00-05:00",
+    "last_checked_bar": "2026-12-10 17:31:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-10-post",
@@ -4915,7 +4934,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 14:26:00-05:00",
     "last_spike_at": 1796930828.8327973,
-    "last_checked_bar": "2026-12-10 17:16:00-05:00",
+    "last_checked_bar": "2026-12-10 18:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
