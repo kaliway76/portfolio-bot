@@ -10,6 +10,7 @@ channel or group:
 Chat commands (type in your channel/group, or DM the bot):
   insiders          latest insider buys/sells for all your stocks
   insiders NVDA     one stock, more detail
+  topbuys           biggest insider buys in the whole market (last 30 days, market cap ≥ $3B)
   status            price / volume status now
   help
 
@@ -61,6 +62,8 @@ DEFAULTS = {
                             "WSJ", "CNBC", "Barron", "Financial Times", "Dow Jones"],
     },
     "commands": {"enabled": True, "max_age_minutes": 20},
+    # 'topbuys' chat command: biggest insider purchases across the whole US market
+    "market_scan": {"days": 30, "min_market_cap_billion": 3.0, "top_n": 10, "max_lookups": 80},
     "volume": {
         "enabled": True,
         "interval": "5m",
@@ -626,34 +629,267 @@ def msg_volume(ticker, v):
             f"<i>Bar: {v['bar_time'].strftime('%b %d %H:%M %Z')}</i>")
 
 
-def msg_insider(ticker, t):
+def msg_insider(ticker, t, role=None):
     code = t.get("transactionCode")
     icon, label = {"P": ("🟢", "INSIDER BUY"), "S": ("🔴", "INSIDER SELL")}.get(code, ("⚪", f"INSIDER ({code})"))
     shares = t.get("change") or 0
     price = t.get("transactionPrice") or 0
     price_part = f" @ ${price:,.2f} ≈ ${fmt_num(t['value'])}" if price else ""
+    who = esc(t.get("name")) + (f" — <i>{esc(role)}</i>" if role else "")
     return (f"{icon} <b>{esc(ticker)}</b> {label}\n"
-            f"{esc(t.get('name'))}: {fmt_num(abs(shares))} shares{price_part}\n"
+            f"{who}: {fmt_num(abs(shares))} shares{price_part}\n"
             f"Now holds {fmt_num(t.get('share') or 0)} shares\n"
             f"<i>Traded {esc(t.get('transactionDate'))} · filed {esc(t.get('filingDate'))}</i>")
 
 
+def _trade_line(icon, name, role, qty, price, value, when):
+    who = f"<b>{esc(name)}</b>" + (f" — <i>{esc(role)}</i>" if role else "")
+    val = f" ≈ ${fmt_num(value)}" if value else ""
+    px = f" @ ${price:,.2f}" if price else ""
+    return f"{icon} {who}: {fmt_num(qty)} sh{px}{val} <i>({esc(when)})</i>"
+
+
 def insider_summary_line(ticker, cfg, days, limit):
-    if not cfg.get("finnhub_api_key"):
-        return f"• <b>{esc(ticker)}</b>: ⚠️ FINNHUB_API_KEY missing — insider data is off"
     if not is_us(ticker):
-        return f"• <b>{esc(ticker)}</b>: not available (US stocks only)"
+        return f"• <b>{esc(ticker)}</b>: insider data is US stocks only"
+    rows = fetch_ticker_trades(ticker, days)          # has the person's role
+    if rows is not None:
+        if not rows:
+            return f"• <b>{esc(ticker)}</b>: no open-market insider buys/sells"
+        parts = [_trade_line("🟢" if r["type"] == "P" else "🔴", r["insider"], r["title"], r["qty"],
+                             r["price"], r["value"], r["trade_date"]) for r in rows[:limit]]
+        more = f"\n   <i>+{len(rows) - limit} older</i>" if len(rows) > limit else ""
+        return f"• <b>{esc(ticker)}</b>:\n   " + "\n   ".join(parts) + more
+    if not cfg.get("finnhub_api_key"):                # fallback: Finnhub (no roles)
+        return f"• <b>{esc(ticker)}</b>: ⚠️ insider data unavailable right now"
     trades = get_insiders(ticker, cfg, days)
     if not trades:
-        return f"• <b>{esc(ticker)}</b>: no open-market buys/sells"
-    parts = []
-    for t in reversed(trades[-limit:]):  # newest first
-        icon = "🟢" if t.get("transactionCode") == "P" else "🔴"
-        val = f" ≈ ${fmt_num(t['value'])}" if t["value"] else ""
-        parts.append(f"{icon} {esc(t.get('name'))}: {fmt_num(abs(t.get('change') or 0))} sh{val} "
-                     f"<i>({esc(t.get('transactionDate'))})</i>")
-    more = f"\n   <i>+{len(trades) - limit} older</i>" if len(trades) > limit else ""
-    return f"• <b>{esc(ticker)}</b>:\n   " + "\n   ".join(parts) + more
+        return f"• <b>{esc(ticker)}</b>: no open-market insider buys/sells"
+    parts = [_trade_line("🟢" if t.get("transactionCode") == "P" else "🔴", t.get("name"), None,
+                         abs(t.get("change") or 0), t.get("transactionPrice"), t["value"],
+                         t.get("transactionDate")) for t in reversed(trades[-limit:])]
+    return f"• <b>{esc(ticker)}</b> <i>(roles unavailable)</i>:\n   " + "\n   ".join(parts)
+
+
+def institutional_changes(ticker):
+    """Biggest institutional (13F) position changes for a stock from Yahoo: list of dicts, or None."""
+    try:
+        df = yf.Ticker(ticker).institutional_holders
+    except Exception as e:
+        log.warning("Institutional data failed for %s: %s", ticker, e)
+        return None
+    if df is None or getattr(df, "empty", True) or "pctChange" not in df.columns:
+        return None
+    out = []
+    for _, r in df.iterrows():
+        pc, sh, val = r.get("pctChange"), r.get("Shares"), r.get("Value")
+        if pd.isna(pc) or pd.isna(sh) or not sh or pc == 0 or pc <= -1:
+            continue
+        delta = float(sh) - float(sh) / (1 + float(pc))
+        px = float(val) / float(sh) if val and not pd.isna(val) else 0
+        out.append({"holder": str(r.get("Holder")), "pct": float(pc) * 100, "delta": delta,
+                    "delta_val": delta * px, "date": str(r.get("Date Reported"))[:10]})
+    return out
+
+
+def institution_block(ticker, limit):
+    ch = institutional_changes(ticker)
+    if ch is None:
+        return "   🏦 <i>institutional data unavailable</i>"
+    if not ch:
+        return "   🏦 <i>no institutional changes reported</i>"
+    key = lambda c: abs(c["delta_val"]) or abs(c["delta"])
+    buys = sorted([c for c in ch if c["delta"] > 0], key=key, reverse=True)[:limit]
+    sells = sorted([c for c in ch if c["delta"] < 0], key=key, reverse=True)[:limit]
+    when = max((c["date"] for c in ch), default="")
+    fmt = lambda c, ic: (f"{ic} {esc(c['holder'])}: {'+' if c['delta'] > 0 else '−'}{fmt_num(abs(c['delta']))} sh "
+                         f"({c['pct']:+.1f}%)")
+    lines = [fmt(c, "🟢") for c in buys] + [fmt(c, "🔴") for c in sells]
+    return f"   🏦 <i>Institutions (13F, as of {esc(when)}):</i>\n   " + "\n   ".join(lines)
+
+
+# ───────────────────────── market-wide insider buys ─────────────────────────
+OPENINSIDER = "http://openinsider.com/screener"
+BROWSER_UA = "Mozilla/5.0 (compatible; portfolio-bot/1.0)"
+
+
+def _cell_text(raw):
+    return html.unescape(re.sub(r"<[^>]+>", "", raw)).replace("\xa0", " ").strip()
+
+
+def _num(text):
+    t = re.sub(r"[^0-9.\-]", "", text or "")
+    try:
+        return float(t) if t not in ("", "-", ".") else 0.0
+    except ValueError:
+        return 0.0
+
+
+def parse_openinsider(page, types=("P",)):
+    """Rows of open-market purchases from an OpenInsider results table (no extra libraries needed)."""
+    m = re.search(r'<table[^>]*class="tinytable"[^>]*>(.*?)</table>', page, re.S | re.I)
+    if not m:
+        return None
+    cols, out = None, []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", m.group(1), re.S | re.I):
+        cells = [_cell_text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S | re.I)]
+        if cols is None:
+            names = [re.sub(r"[^a-z]", "", c.lower()) for c in cells]
+            if "ticker" in names and "value" in names:
+                cols = {n: i for i, n in enumerate(names)}
+            continue
+        try:
+            g = lambda k: cells[cols[k]]
+            ttype = g("tradetype").upper()[:1]
+            if ttype not in types:
+                continue
+            out.append({
+                "type": ttype,
+                "ticker": g("ticker").upper(), "company": g("companyname"), "insider": g("insidername"),
+                "title": g("title"), "price": _num(g("price")), "qty": abs(_num(g("qty"))),
+                "value": abs(_num(g("value"))), "trade_date": g("tradedate")[:10],
+                "filing_date": g("filingdate")[:10],
+            })
+        except (KeyError, IndexError):
+            continue
+    return out
+
+
+def _oi_get(params, types=("P",)):
+    try:
+        r = requests.get(OPENINSIDER, params=params, headers={"User-Agent": BROWSER_UA}, timeout=40)
+        r.raise_for_status()
+    except requests.RequestException as e:
+        log.warning("OpenInsider fetch failed: %s", e)
+        return None
+    rows = parse_openinsider(r.text, types)
+    if rows is None:
+        log.warning("OpenInsider page layout not recognised")
+    return rows
+
+
+def _oi_params(**over):
+    base = {"s": "", "o": "", "pl": "", "ph": "", "ll": "", "lh": "", "fd": "30", "fdr": "", "td": "0",
+              "tdr": "", "fdlyl": "", "fdlyh": "", "daysago": "", "xp": "1", "vl": "", "vh": "", "ocl": "",
+              "och": "", "sic1": "-1", "sicl": "100", "sich": "9999", "grp": "0", "nfl": "", "nfh": "",
+              "nil": "", "nih": "", "nol": "", "noh": "", "v2l": "", "v2h": "", "oc2l": "", "oc2h": "",
+              "sortcol": "0", "cnt": "1000", "page": "1"}
+    base.update(over)
+    return base
+
+
+def fetch_market_buys(days):
+    """All open-market insider purchases filed in the last `days` days, largest first (None = site unreachable)."""
+    rows = _oi_get(_oi_params(fd=str(days), xp="1"))
+    if rows is None:
+        return None
+    rows = [x for x in rows if x["ticker"] and x["value"] > 0]
+    rows.sort(key=lambda x: x["value"], reverse=True)
+    return rows
+
+
+_OI_CACHE = {}   # in memory only (never saved), so your tickers don't end up in the public repo
+
+
+def fetch_ticker_trades(ticker, days):
+    """Open-market buys AND sells by insiders of one company, with their role, newest first."""
+    key = (ticker, days)
+    hit = _OI_CACHE.get(key)
+    if hit and time.time() - hit[0] < 1800:
+        return hit[1]
+    rows = _oi_get(_oi_params(s=ticker.split(".")[0], fd=str(days), xp="1", xs="1", cnt="200"), types=("P", "S"))
+    if rows is not None:
+        rows = [x for x in rows if x["ticker"] == ticker.split(".")[0].upper()]
+        rows.sort(key=lambda x: (x["filing_date"], x["trade_date"]), reverse=True)
+        _OI_CACHE[key] = (time.time(), rows)
+        time.sleep(0.5)   # be polite to the site
+    return rows
+
+
+def _name_tokens(name):
+    return set(re.findall(r"[a-z]+", (name or "").lower()))
+
+
+def role_for_trade(ticker, name, cfg):
+    """Best-effort job title (CEO, CFO, Director, 10% owner…) for a Finnhub insider name."""
+    if not is_us(ticker):
+        return None
+    rows = fetch_ticker_trades(ticker, 90)
+    a = _name_tokens(name)
+    for r in rows or []:
+        b = _name_tokens(r["insider"])
+        if a and b and (a == b or (min(len(a), len(b)) >= 2 and (a <= b or b <= a))):
+            return r["title"] or None
+    return None
+
+
+def market_cap_billion(ticker, cfg, cache):
+    """Market cap in $ billions (cached 7 days). None if unknown."""
+    ck = hashlib.sha256(ticker.encode()).hexdigest()[:12]   # hashed: state.json is public
+    hit = cache.get(ck)
+    if hit and time.time() - hit[1] < 7 * 86400:
+        return hit[0]
+    cap = None
+    if cfg.get("finnhub_api_key"):
+        d = finnhub(cfg, "stock/profile2", symbol=fh_symbol(ticker))
+        if d and d.get("marketCapitalization"):
+            cap = float(d["marketCapitalization"]) / 1000.0   # Finnhub reports millions
+    if cap is None:
+        try:
+            mc = yf.Ticker(ticker).fast_info["market_cap"]
+            cap = float(mc) / 1e9 if mc else None
+        except Exception:
+            cap = None
+    if cap is not None:
+        cache[ck] = [cap, time.time()]
+    return cap
+
+
+def fmt_cap(b):
+    return f"${b / 1000:.2f}T" if b >= 1000 else f"${b:.1f}B"
+
+
+def top_market_buys(cfg, state, days=None):
+    """(rows, error). Largest insider purchases among companies above the market-cap floor."""
+    mc = cfg["market_scan"]
+    days = days or mc["days"]
+    meta = state.setdefault("_meta", {})
+    cache = state.setdefault("_mcap", {})
+    cached = meta.get("topbuys_raw")
+    if cached and cached["days"] == days and time.time() - cached["ts"] < 6 * 3600:
+        rows = cached["rows"]
+    else:
+        rows = fetch_market_buys(days)
+        if rows is None:
+            return None, "Couldn't read the insider-trading site right now. Try again in a few minutes."
+        meta["topbuys_raw"] = {"ts": time.time(), "days": days, "rows": rows[:400]}
+    picked, lookups = [], 0
+    for r in rows:
+        if len(picked) >= mc["top_n"] or lookups >= mc["max_lookups"]:
+            break
+        known = hashlib.sha256(r["ticker"].encode()).hexdigest()[:12] in cache
+        cap = market_cap_billion(r["ticker"], cfg, cache)
+        lookups += 0 if known else 1
+        if cap is not None and cap >= mc["min_market_cap_billion"]:
+            picked.append({**r, "cap": cap})
+    return picked, None
+
+
+def msg_topbuys(rows, cfg, days):
+    mc = cfg["market_scan"]
+    head = (f"🏆 <b>Largest insider buys</b> — last {days} days · market cap ≥ "
+            f"${mc['min_market_cap_billion']:g}B · whole US market")
+    if not rows:
+        return head + "\nNo qualifying open-market purchases found."
+    lines = [head]
+    for i, r in enumerate(rows, 1):
+        title = f" ({esc(r['title'])})" if r["title"] else ""
+        lines.append(f"{i}. 🟢 <b>{esc(r['ticker'])}</b> · {esc(r['company'])} · <b>${fmt_num(r['value'])}</b>\n"
+                     f"   {esc(r['insider'])}{title}\n"
+                     f"   {fmt_num(r['qty'])} sh @ ${r['price']:,.2f} · traded {esc(r['trade_date'])} · "
+                     f"mkt cap {fmt_cap(r['cap'])}")
+    lines.append("<i>Source: SEC Form 4 filings via OpenInsider. Filings can lag trades by up to 2 business days.</i>")
+    return "\n".join(lines)
 
 
 def build_status(cfg, lines):
@@ -666,11 +902,14 @@ def build_status(cfg, lines):
 
 # ───────────────────────── chat commands ─────────────────────────
 HELP_TEXT = ("🤖 <b>Commands</b>\n"
-             "<code>insiders</code> — latest insider buys/sells for all your stocks\n"
+             "<code>insiders</code> — insider buys/sells (with their role) + institutional changes, all your stocks\n"
              "<code>insiders NVDA</code> — one stock, more detail\n"
+             "<code>topbuys</code> — biggest insider buys in the whole market (last 30 days, market cap ≥ $3B); "
+             "<code>topbuys 7</code> for the last 7 days\n"
              "<code>status</code> — price / volume status right now\n"
              "<code>help</code> — this message")
 INSIDER_WORDS = {"insiders", "insider", "trades", "buys", "sells"}
+TOPBUY_WORDS = {"topbuys", "bigbuys", "marketbuys"}
 
 
 def parse_command(text):
@@ -689,7 +928,7 @@ def is_authorized(cfg, m):
     return chat.get("type") == "private" and (m.get("from") or {}).get("id") in cfg["allowed_user_ids"]
 
 
-def run_command(cfg, tg, to, cmd, arg):
+def run_command(cfg, tg, to, cmd, arg, state_ref=None):
     if cmd in INSIDER_WORDS:
         ic = cfg["insiders"]
         days = ic["command_lookback_days"]
@@ -697,8 +936,19 @@ def run_command(cfg, tg, to, cmd, arg):
             tg.send("Send <code>insiders</code> or <code>insiders NVDA</code>.", to=to)
             return
         tickers, limit = ([arg], 10) if arg else (cfg["tickers"], 3)
-        lines = [insider_summary_line(t, cfg, days, limit) for t in tickers]
-        tg.send(f"🕵️ <b>Insider buys/sells</b> — last {days} days\n" + "\n".join(lines), to=to)
+        inst_limit = 3 if arg else 2
+        lines = [insider_summary_line(t, cfg, days, limit) + "\n" + institution_block(t, inst_limit)
+                 for t in tickers]
+        tg.send(f"🕵️ <b>Insider &amp; institutional buys/sells</b> — insiders last {days} days\n"
+                + "\n".join(lines)
+                + "\n<i>🏦 Institutions file quarterly (13F), up to ~45 days after quarter end — "
+                  "Yahoo shows each stock's top 10 holders.</i>", to=to)
+    elif cmd in TOPBUY_WORDS:
+        days = int(arg) if arg.isdigit() and 1 <= int(arg) <= 90 else cfg["market_scan"]["days"]
+        tg.send("⏳ Scanning the market for the biggest insider buys…", to=to)
+        rows, err = top_market_buys(cfg, state_ref, days)
+        tg.send(("⚠️ " + err) if err else msg_topbuys(rows, cfg, days), to=to)
+        save_json(STATE_PATH, state_ref)
     elif cmd == "status":
         lines = [snapshot_line(t, fetch_bars(t, cfg), cfg) for t in cfg["tickers"]]
         tg.send(build_status(cfg, lines), to=to)
@@ -725,9 +975,9 @@ def handle_commands(cfg, state, tg, wait=0):
                         " Add it to the TELEGRAM_USER_IDS secret to allow commands in DMs.", to=chat_id)
             continue
         cmd, arg = parse_command(m["text"])
-        if cmd in INSIDER_WORDS or cmd in ("status", "help", "start", "commands"):
+        if cmd in INSIDER_WORDS or cmd in TOPBUY_WORDS or cmd in ("status", "help", "start", "commands"):
             try:
-                run_command(cfg, tg, chat_id, cmd, arg)
+                run_command(cfg, tg, chat_id, cmd, arg, state)
                 handled += 1
             except Exception:
                 log.exception("Command failed: %s", cmd)
@@ -790,7 +1040,7 @@ def run_cycle(cfg, state, tg, news=True, volume=True):
                 if t["id"] in st["insider"]:
                     continue
                 if not first_run:
-                    tg.send(msg_insider(ticker, t))
+                    tg.send(msg_insider(ticker, t, role_for_trade(ticker, t.get("name"), cfg)))
                 remember(st["insider"], t["id"])
 
         # Volume-confirmed price action
