@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796916780.976169,
+    "last_insider_check": 1796918634.3018262,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023484,
-    "last_volume_at": 1796916850.3670166,
+    "last_volume_at": 1796919865.432198,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796916610.1910067
+    "last_movers_at": 1796918413.0396943
   },
   "t_c27c6260da38": {
     "news": [
@@ -3697,9 +3697,9 @@
       "Spice Adam C.|2026-12-02|2026-12-01|-3300|55.3942|S",
       "Ricupati Agostino|2026-12-04|2026-12-02|-655|57.1123|S"
     ],
-    "last_spike_bar": "2026-12-09 15:20:00-05:00",
-    "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 10:33:00-05:00",
+    "last_spike_bar": "2026-12-10 10:35:00-05:00",
+    "last_spike_at": 1796916990.1538901,
+    "last_checked_bar": "2026-12-10 11:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -3732,7 +3732,7 @@
     ],
     "last_spike_bar": "2026-12-10 10:09:00-05:00",
     "last_spike_at": 1796915435.7322628,
-    "last_checked_bar": "2026-12-10 10:33:00-05:00",
+    "last_checked_bar": "2026-12-10 11:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -3988,7 +3988,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 10:33:00-05:00",
+    "last_checked_bar": "2026-12-10 11:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": [
@@ -4026,7 +4026,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 10:06:00-05:00",
     "last_spike_at": 1796915237.7224836,
-    "last_checked_bar": "2026-12-10 10:33:00-05:00",
+    "last_checked_bar": "2026-12-10 11:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": [
@@ -4082,7 +4082,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 10:33:00-05:00",
+    "last_checked_bar": "2026-12-10 11:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": [
@@ -4394,12 +4394,34 @@
       "fh-144504143",
       "t-guggenheimreiteratesbuyonoraclemaintains400pricetarget",
       "fh-144504544",
-      "t-softwareseparatingthewheatfromthechaffin2027"
+      "t-softwareseparatingthewheatfromthechaffin2027",
+      "fh-144505019",
+      "t-umibenefitingfromtheaibuildoutandveryresistanttoinflation",
+      "fh-144505330",
+      "t-cerebrassinks13inaweekasopenaireportedlytrailsitsrevenuetarg",
+      "fh-144505328",
+      "t-bloomenergysinks14inaweekonaifundingfearsbuythedipbeforeorac",
+      "fh-144505069",
+      "t-whatsgoingtohappenwithoraclestockbymarch",
+      "fh-144505127",
+      "t-15thingstolikeaboutbroadcomsq4",
+      "fh-144505075",
+      "t-decodingthefedratedecisionandsozzisbottomlinesfornvidiaandbr",
+      "fh-144505326",
+      "t-oracleorclfacesnewlocalpushbackoverdatacenterexpansion",
+      "fh-144505072",
+      "t-amdmarvellandtsmccouldbesettingupforamassiveairallybeforeyea",
+      "fh-144505062",
+      "t-cognitiveanalyticsglobalstrategicbusinessreport20262032awsgo",
+      "fh-144505324",
+      "t-procurementsoftwaremarketreportglobalforecast20262036featuri",
+      "fh-144505089",
+      "t-aftercoreweavehalvedin3monthsthiswallstreetanalystsaysitwill"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 10:33:00-05:00",
+    "last_checked_bar": "2026-12-10 11:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
@@ -4545,12 +4567,20 @@
       "fh-144502754",
       "t-intelsfoundrybleedswhileamdprints56marginswhoactuallysurvive",
       "fh-144504307",
-      "t-taiwansemiconductorcheapwithcaveats"
+      "t-taiwansemiconductorcheapwithcaveats",
+      "fh-144505065",
+      "t-billionairedavidshawsdeshawreporteda209billion13fportfoliodo",
+      "fh-144505084",
+      "t-intelsinks5onaifinancingfearsascfosayschallengeisstillonthes",
+      "fh-144505189",
+      "t-bearspredictanothermemoryglutformicronyetcustomersjustwired3",
+      "fh-144505058",
+      "t-predictionthiscouldbeoneofthebeststockstoownthrough2030"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 10:33:00-05:00",
+    "last_checked_bar": "2026-12-10 11:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": [
@@ -4618,12 +4648,14 @@
       "fh-144503894",
       "t-novembercpiheadlineinflationstillhotdespitelowerenergyprices",
       "fh-144504676",
-      "t-whyahotnovembercorecpiteesupajanuaryfedratehike"
+      "t-whyahotnovembercorecpiteesupajanuaryfedratehike",
+      "fh-144505021",
+      "t-ustechboomcomeswithcosts"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-10 10:33:00-05:00",
+    "last_checked_bar": "2026-12-10 11:23:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-10-pre",
@@ -4755,7 +4787,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-09 14:55:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 10:33:00-05:00",
+    "last_checked_bar": "2026-12-10 11:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-pre",
       "hit": []
