@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796873899.0886595,
+    "last_insider_check": 1796896422.4341664,
     "initialized": true,
-    "last_status_at": 1796869643.3394141,
+    "last_status_at": 1796894610.4585845,
     "tg_offset": 538023477,
-    "last_volume_at": 1796873917.2841976
+    "last_volume_at": 1796897707.9723728
   },
   "t_c27c6260da38": {
     "news": [
@@ -112,9 +112,9 @@
     ],
     "last_spike_bar": "2026-12-09 15:20:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-09 19:55:00-05:00",
+    "last_checked_bar": "2026-12-10 05:03:35-05:00",
     "ext_levels": {
-      "key": "2026-12-09-post",
+      "key": "2026-12-10-pre",
       "hit": []
     },
     "name": "Rocket"
@@ -143,9 +143,9 @@
     ],
     "last_spike_bar": "2026-12-09 09:45:00-05:00",
     "last_spike_at": 1796828087.4304671,
-    "last_checked_bar": "2026-12-09 19:55:00-05:00",
+    "last_checked_bar": "2026-12-10 04:50:00-05:00",
     "ext_levels": {
-      "key": "2026-12-09-post",
+      "key": "2026-12-10-pre",
       "hit": []
     },
     "name": "UiPath"
@@ -322,7 +322,17 @@
       "fh-144471394",
       "t-whycoreweavedatacenterstocksarentrattledbynewsenatebill",
       "fh-144470950",
-      "t-oraclesforwardpeis11x47belowits5yearaverageof21xisthediscoun"
+      "t-oraclesforwardpeis11x47belowits5yearaverageof21xisthediscoun",
+      "fh-144479882",
+      "t-nscalefundingsqueezehaltsworkongiantusdatacenter",
+      "fh-144479881",
+      "t-crwvirennbisdipasnvidiawarnsneocloudfundingriskssaysadversem",
+      "fh-144482174",
+      "t-neocloudstocksfallafterhoursasnscaledelays45blnanthropicproj",
+      "fh-144487608",
+      "t-michaelburrynameshissuspectinnvidiaspaylatermysterygenemunst",
+      "fh-144486830",
+      "t-neocloudfundingrisksexplainedforcoreweavenebiusirenandapplie"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -341,11 +351,11 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-09 19:55:00-05:00",
+    "last_checked_bar": "2026-12-10 05:10:00-05:00",
     "ext_levels": {
-      "key": "2026-12-09-post",
+      "key": "2026-12-10-pre",
       "hit": [
-        "3"
+        "-3"
       ]
     },
     "name": "CoreWeave",
@@ -375,9 +385,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-09 14:55:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-09 19:55:00-05:00",
+    "last_checked_bar": "2026-12-10 05:10:00-05:00",
     "ext_levels": {
-      "key": "2026-12-09-post",
+      "key": "2026-12-10-pre",
       "hit": []
     },
     "name": "Nuscale",
@@ -425,9 +435,9 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-09 19:55:00-05:00",
+    "last_checked_bar": "2026-12-10 04:55:00-05:00",
     "ext_levels": {
-      "key": "2026-12-09-post",
+      "key": "2026-12-10-pre",
       "hit": []
     },
     "ext_move_at": 1796854046.134471,
@@ -681,14 +691,22 @@
       "fh-144470950",
       "t-oraclesforwardpeis11x47belowits5yearaverageof21xisthediscoun",
       "fh-144476973",
-      "t-hereswhyoracleorclstockmayhaveasolidchanceofhitting110soon"
+      "t-hereswhyoracleorclstockmayhaveasolidchanceofhitting110soon",
+      "fh-144480307",
+      "t-whythisanalystsaysoraclestockistoocheaptoignoreindecember202",
+      "fh-144478622",
+      "t-isglobantglobundervaluedfollowingitsnewaiserviceslaunch",
+      "fh-144478620",
+      "t-oracleorclstockseesmodestfairvaluecutasanalystsweighaidemand",
+      "fh-144482174",
+      "t-neocloudstocksfallafterhoursasnscaledelays45blnanthropicproj"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-09 19:55:00-05:00",
+    "last_checked_bar": "2026-12-10 05:10:00-05:00",
     "ext_levels": {
-      "key": "2026-12-09-post",
+      "key": "2026-12-10-pre",
       "hit": []
     },
     "name": "Oracle"
@@ -806,15 +824,21 @@
       "fh-144471718",
       "t-broadcomgiganticgrowthcrazyvaluation",
       "fh-144476252",
-      "t-corescientificcorznamesbrittanymillercooforaidatacenterpush"
+      "t-corescientificcorznamesbrittanymillercooforaidatacenterpush",
+      "fh-144478704",
+      "t-intelcorporationintcpresentsatbarclays24thannualglobaltechno",
+      "fh-144478611",
+      "t-intelstockhasbeencutinhalffromarecordhighforthe5thtimesince1"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-09 19:55:00-05:00",
+    "last_checked_bar": "2026-12-10 05:10:00-05:00",
     "ext_levels": {
-      "key": "2026-12-09-post",
-      "hit": []
+      "key": "2026-12-10-pre",
+      "hit": [
+        "-3"
+      ]
     },
     "name": "Intel",
     "ext_move_at": 1796853745.320858
@@ -987,14 +1011,18 @@
       "fh-144470802",
       "t-nvidialistslosingjensenhuanginvestigationsasnewriskfactorsin",
       "fh-144474341",
-      "t-issupermicrocomputerstocktoocheapheavysmciputvolumetodaymayi"
+      "t-issupermicrocomputerstocktoocheapheavysmciputvolumetodaymayi",
+      "fh-144478648",
+      "t-top3founderledstockstowatchindecember2026",
+      "fh-144491444",
+      "t-stockmarkettodayhawkishfedhikemeetsablowoutbroadcomquarterav"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 14:55:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-09 19:55:00-05:00",
+    "last_checked_bar": "2026-12-10 05:10:00-05:00",
     "ext_levels": {
-      "key": "2026-12-09-post",
+      "key": "2026-12-10-pre",
       "hit": []
     },
     "ext_move_at": 1796853745.320858,
