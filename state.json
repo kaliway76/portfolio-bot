@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796973607.86924,
+    "last_insider_check": 1796977254.3072147,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796974586.8563657,
+    "last_volume_at": 1796977595.398032,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796974210.6787028
+    "last_movers_at": 1796976009.4513638
   },
   "t_c27c6260da38": {
     "news": [
@@ -4141,7 +4141,13 @@
       "fh-144509460",
       "t-nuscalesinks8onbofadowngradeafterromanialossnorthlandcallsit",
       "fh-144509087",
-      "t-oklosinks7ashotinflationandafedhikehitratesensitivenuclearst"
+      "t-oklosinks7ashotinflationandafedhikehitratesensitivenuclearst",
+      "fh-144515131",
+      "t-nuscalepowersmrstockgetsfairvaluetrimasanalystsweighexecutio",
+      "fh-144525374",
+      "t-smrstockplungesnearly10northlandsaysromanialossdisappointing",
+      "fh-144525373",
+      "t-doesnuscalepowersmrromaniamilestoneoffsetdelaysatitsflagship"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-10 10:06:00-05:00",
