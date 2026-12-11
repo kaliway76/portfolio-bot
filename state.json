@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796964418.5251057,
+    "last_insider_check": 1796968071.9880843,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796965408.9660425,
+    "last_volume_at": 1796968466.2364385,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796965215.6962304
+    "last_movers_at": 1796967008.8660257
   },
   "t_c27c6260da38": {
     "news": [
@@ -4854,7 +4854,9 @@
       "fh-144507789",
       "t-ahawkishfedmeetsapeakingeconomy",
       "fh-144508106",
-      "t-whatsdrivingmarketvolatilitytheroleofmachinesandleverage"
+      "t-whatsdrivingmarketvolatilitytheroleofmachinesandleverage",
+      "fh-144517048",
+      "t-aisfinancingwoesrattlewallstreet"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
