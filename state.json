@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796949711.2391455,
+    "last_insider_check": 1796951522.685135,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796950291.1589139,
+    "last_volume_at": 1796953310.4205866,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796949014.805231
+    "last_movers_at": 1796952610.684347
   },
   "t_c27c6260da38": {
     "news": [
@@ -3717,7 +3717,7 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-10 19:47:35-05:00",
+    "last_checked_bar": "2026-12-10 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -3750,7 +3750,7 @@
     ],
     "last_spike_bar": "2026-12-10 10:09:00-05:00",
     "last_spike_at": 1796915435.7322628,
-    "last_checked_bar": "2026-12-10 19:49:00-05:00",
+    "last_checked_bar": "2026-12-10 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4074,7 +4074,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 19:50:00-05:00",
+    "last_checked_bar": "2026-12-10 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": [
@@ -4107,12 +4107,30 @@
       "fh-144496238",
       "t-isubswrongtokeepcuttingoklowallstreetstillsees55",
       "fh-144479490",
-      "t-smrstockslumpsfurtherovernightbofadowngradesnuscalepowerafte"
+      "t-smrstockslumpsfurtherovernightbofadowngradesnuscalepowerafte",
+      "fh-144505328",
+      "t-bloomenergysinks14inaweekonaifundingfearsbuythedipbeforeorac",
+      "fh-144511949",
+      "t-down413in4weekshereswhyyoushouldyoubuythedipinnuscalepowersm",
+      "fh-144505806",
+      "t-nuscalelosesromaniaprojectcanitsusgrowthdrivearecovery",
+      "fh-144511947",
+      "t-uraniumenergyjusttumbled16despiteceoamiradnanicallinguranium",
+      "fh-144511946",
+      "t-nuscalepowercommentsondoicetismrprojectstatus",
+      "fh-144511951",
+      "t-camecofalls4asuraniumstocksslidedespitedemandthestrongestweh",
+      "fh-144511431",
+      "t-nuscalepowerrespondstoromaniannuclearprojectsetbackremainspr",
+      "fh-144509460",
+      "t-nuscalesinks8onbofadowngradeafterromanialossnorthlandcallsit",
+      "fh-144509087",
+      "t-oklosinks7ashotinflationandafedhikehitratesensitivenuclearst"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-10 10:06:00-05:00",
     "last_spike_at": 1796915237.7224836,
-    "last_checked_bar": "2026-12-10 19:49:00-05:00",
+    "last_checked_bar": "2026-12-10 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4140,7 +4158,19 @@
       "fh-144496238",
       "t-isubswrongtokeepcuttingoklowallstreetstillsees55",
       "fh-144500888",
-      "t-oklostockcouldhaveamajorcatalystthatinvestorsarentfullyappre"
+      "t-oklostockcouldhaveamajorcatalystthatinvestorsarentfullyappre",
+      "fh-144505514",
+      "t-constellationenergysinks12inamonthastheaiselloffdragspowerst",
+      "fh-144511947",
+      "t-uraniumenergyjusttumbled16despiteceoamiradnanicallinguranium",
+      "fh-144505113",
+      "t-couldfervoenergyactuallyclimb47orisubstotallywrong",
+      "fh-144512863",
+      "t-isotopesupplydealmightchangethecaseforinvestinginoklostockok",
+      "fh-144509460",
+      "t-nuscalesinks8onbofadowngradeafterromanialossnorthlandcallsit",
+      "fh-144509087",
+      "t-oklosinks7ashotinflationandafedhikehitratesensitivenuclearst"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4167,7 +4197,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 19:44:02-05:00",
+    "last_checked_bar": "2026-12-10 19:54:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4523,12 +4553,14 @@
       "fh-144510162",
       "t-anotheranalystjustcuttheiroraclestockpricetargetthistimeby15",
       "fh-144510163",
-      "t-planetlabspbcplsurpassesq3earningsandrevenueestimates"
+      "t-planetlabspbcplsurpassesq3earningsandrevenueestimates",
+      "fh-144511929",
+      "t-fromrotationtoliquidation"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 19:48:00-05:00",
+    "last_checked_bar": "2026-12-10 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4722,7 +4754,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 19:50:00-05:00",
+    "last_checked_bar": "2026-12-10 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4807,7 +4839,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-10 19:33:36-05:00",
+    "last_checked_bar": "2026-12-10 19:59:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-10-post",
@@ -4965,7 +4997,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 14:26:00-05:00",
     "last_spike_at": 1796930828.8327973,
-    "last_checked_bar": "2026-12-10 19:49:00-05:00",
+    "last_checked_bar": "2026-12-10 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
