@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796979080.5715652,
+    "last_insider_check": 1796982693.9220393,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796980652.4025981,
+    "last_volume_at": 1796983683.2511759,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796979610.140227
+    "last_movers_at": 1796983215.9947941
   },
   "t_c27c6260da38": {
     "news": [
@@ -3721,7 +3721,7 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-11 04:14:00-05:00",
+    "last_checked_bar": "2026-12-11 05:06:30-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": [
@@ -3756,7 +3756,7 @@
     ],
     "last_spike_bar": "2026-12-10 10:09:00-05:00",
     "last_spike_at": 1796915435.7322628,
-    "last_checked_bar": "2026-12-10 19:59:00-05:00",
+    "last_checked_bar": "2026-12-11 04:57:40-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4073,7 +4073,9 @@
       "fh-144516380",
       "t-applieddigitalapldistakinganotherhithereswhathappened",
       "fh-144519064",
-      "t-crwvnbisireninfocusbroadcomsaysitwontpursuestandaloneneoclou"
+      "t-crwvnbisireninfocusbroadcomsaysitwontpursuestandaloneneoclou",
+      "fh-144528150",
+      "t-wallstreetdrops3onahawkishfedandaifundingfearsasbirkenstockb"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4092,7 +4094,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 04:15:00-05:00",
+    "last_checked_bar": "2026-12-11 05:06:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": [
@@ -4154,7 +4156,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 10:06:00-05:00",
     "last_spike_at": 1796915237.7224836,
-    "last_checked_bar": "2026-12-11 04:15:33-05:00",
+    "last_checked_bar": "2026-12-11 05:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4194,7 +4196,9 @@
       "fh-144509460",
       "t-nuscalesinks8onbofadowngradeafterromanialossnorthlandcallsit",
       "fh-144509087",
-      "t-oklosinks7ashotinflationandafedhikehitratesensitivenuclearst"
+      "t-oklosinks7ashotinflationandafedhikehitratesensitivenuclearst",
+      "fh-144528706",
+      "t-asoklosignsanewnuclearbatterypowerdealhereshowyoushouldplayo"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4221,7 +4225,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 19:54:00-05:00",
+    "last_checked_bar": "2026-12-11 04:42:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4590,7 +4594,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 04:10:00-05:00",
+    "last_checked_bar": "2026-12-11 05:06:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": [
@@ -4790,7 +4794,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 04:16:34-05:00",
+    "last_checked_bar": "2026-12-11 05:07:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4880,7 +4884,7 @@
     "last_checked_bar": "2026-12-10 19:59:00-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-10-post",
+      "key": "2026-12-11-pre",
       "hit": []
     }
   },
@@ -5039,7 +5043,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 14:26:00-05:00",
     "last_spike_at": 1796930828.8327973,
-    "last_checked_bar": "2026-12-11 04:16:20-05:00",
+    "last_checked_bar": "2026-12-11 05:05:02-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
