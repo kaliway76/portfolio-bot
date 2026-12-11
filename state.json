@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796968071.9880843,
+    "last_insider_check": 1796969932.4932106,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796968466.2364385,
+    "last_volume_at": 1796971507.2411404,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796967008.8660257
+    "last_movers_at": 1796970609.2066815
   },
   "t_c27c6260da38": {
     "news": [
@@ -3676,7 +3676,9 @@
       "fh-144510523",
       "t-muskstarshiplaunchesfromcapecanaveralnextmonthbnpparibassays",
       "fh-144516340",
-      "t-rklbstockinspotlightaslockheedbooksmissiledefensetestrocketl"
+      "t-rklbstockinspotlightaslockheedbooksmissiledefensetestrocketl",
+      "fh-144517818",
+      "t-spcxshakesoffteslamergerfallouttooutrunrklbthisweekvsatandas"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4067,7 +4069,9 @@
       "fh-144516256",
       "t-msftstockhasthemostatstakeasopenaissalesstallsamaltmanwarned",
       "fh-144516380",
-      "t-applieddigitalapldistakinganotherhithereswhathappened"
+      "t-applieddigitalapldistakinganotherhithereswhathappened",
+      "fh-144519064",
+      "t-crwvnbisireninfocusbroadcomsaysitwontpursuestandaloneneoclou"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4571,7 +4575,9 @@
       "fh-144516332",
       "t-guggenheims400targetsaysoraclesselloffwenttoofar",
       "fh-144516331",
-      "t-orclstocknear3yearlowcustomerconcentrationriskisrealsayanaly"
+      "t-orclstocknear3yearlowcustomerconcentrationriskisrealsayanaly",
+      "fh-144518723",
+      "t-largecapgrowthoutlookpositioningforstabilization"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
