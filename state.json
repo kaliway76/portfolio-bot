@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796982693.9220393,
+    "last_insider_check": 1796986380.2425957,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796983683.2511759,
+    "last_volume_at": 1796986706.3304794,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796983215.9947941
+    "last_movers_at": 1796985001.330834
   },
   "t_c27c6260da38": {
     "news": [
@@ -3721,14 +3721,15 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-11 05:06:30-05:00",
+    "last_checked_bar": "2026-12-11 05:54:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": [
         "-3"
       ]
     },
-    "name": "Rocket"
+    "name": "Rocket",
+    "ext_move_at": 1796984799.8931143
   },
   "t_d4db71eecc1a": {
     "news": [
@@ -3749,14 +3750,18 @@
       "fh-144469455",
       "t-uipathincpathpresentsatbarclays24thannualglobaltechnologycon",
       "fh-140038412",
-      "t-belivesharesresumetrade"
+      "t-belivesharesresumetrade",
+      "fh-144525730",
+      "t-uipathtargetsbiggeraidealsbutlongersalescyclesweighonoutlook",
+      "fh-144530844",
+      "t-uipathand2othertopundervaluedtechstocks"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
     "last_spike_bar": "2026-12-10 10:09:00-05:00",
     "last_spike_at": 1796915435.7322628,
-    "last_checked_bar": "2026-12-11 04:57:40-05:00",
+    "last_checked_bar": "2026-12-11 05:34:16-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4094,7 +4099,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 05:06:00-05:00",
+    "last_checked_bar": "2026-12-11 05:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": [
@@ -4102,7 +4107,7 @@
       ]
     },
     "name": "CoreWeave",
-    "ext_move_at": 1796936518.7068238
+    "ext_move_at": 1796984799.8931143
   },
   "t_f67c2069ed36": {
     "news": [
@@ -4156,7 +4161,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 10:06:00-05:00",
     "last_spike_at": 1796915237.7224836,
-    "last_checked_bar": "2026-12-11 05:04:00-05:00",
+    "last_checked_bar": "2026-12-11 05:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4225,7 +4230,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 04:42:00-05:00",
+    "last_checked_bar": "2026-12-11 05:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4589,12 +4594,14 @@
       "fh-144516331",
       "t-orclstocknear3yearlowcustomerconcentrationriskisrealsayanaly",
       "fh-144518723",
-      "t-largecapgrowthoutlookpositioningforstabilization"
+      "t-largecapgrowthoutlookpositioningforstabilization",
+      "fh-144528526",
+      "t-microsoftisdown8inayearisittimetosellorloadup"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 05:06:00-05:00",
+    "last_checked_bar": "2026-12-11 05:56:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": [
@@ -4794,7 +4801,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 05:07:00-05:00",
+    "last_checked_bar": "2026-12-11 05:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4881,7 +4888,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-10 19:59:00-05:00",
+    "last_checked_bar": "2026-12-11 05:06:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-11-pre",
@@ -5043,7 +5050,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 14:26:00-05:00",
     "last_spike_at": 1796930828.8327973,
-    "last_checked_bar": "2026-12-11 05:05:02-05:00",
+    "last_checked_bar": "2026-12-11 05:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
