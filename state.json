@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797019441.8074117,
+    "last_insider_check": 1797023095.716175,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1797020120.4345715,
+    "last_volume_at": 1797023130.3005917,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797019202.2658403
+    "last_movers_at": 1797022811.8883119
   },
   "t_c27c6260da38": {
     "news": [
@@ -3704,7 +3704,9 @@
       "fh-144543258",
       "t-rocketlabjustwona368millionnasadealspacecraftnowmake80ofitss",
       "fh-144543259",
-      "t-planetlabsstockplunges17despitebeatingestimates"
+      "t-planetlabsstockplunges17despitebeatingestimates",
+      "fh-144544339",
+      "t-astspacemobileisdown28inamonthand67thisyearaslaunchdelayswei"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3747,12 +3749,10 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-11 15:14:00-05:00",
+    "last_checked_bar": "2026-12-11 16:04:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-11-post",
+      "hit": []
     },
     "name": "Rocket",
     "ext_move_at": 1796984799.8931143
@@ -3787,9 +3787,9 @@
     ],
     "last_spike_bar": "2026-12-11 11:00:00-05:00",
     "last_spike_at": 1797004871.2683184,
-    "last_checked_bar": "2026-12-11 15:14:00-05:00",
+    "last_checked_bar": "2026-12-11 16:03:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-pre",
+      "key": "2026-12-11-post",
       "hit": []
     },
     "name": "UiPath"
@@ -4178,7 +4178,11 @@
       "fh-144543481",
       "t-nscalepausedwhatdoesthismeanfortheaibuildout",
       "fh-144543825",
-      "t-iren5gwofsecuredpowertradingat03xbacklog"
+      "t-iren5gwofsecuredpowertradingat03xbacklog",
+      "fh-144543973",
+      "t-nebiussinks6aswellsfargowarnsneocloudcreditriskisbeginningto",
+      "fh-144543679",
+      "t-broadcomclimbs8ascitisaysgoogledemandisincreasingweeksafterr"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4197,12 +4201,10 @@
     ],
     "last_spike_bar": "2026-12-11 11:47:00-05:00",
     "last_spike_at": 1797007741.6030598,
-    "last_checked_bar": "2026-12-11 15:14:00-05:00",
+    "last_checked_bar": "2026-12-11 16:04:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-11-post",
+      "hit": []
     },
     "name": "CoreWeave",
     "ext_move_at": 1796984799.8931143
@@ -4263,11 +4265,11 @@
       "t-wedbushmaintainsunderperformonnuscalepowerlowerspricetargett"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-11 13:45:00-05:00",
-    "last_spike_at": 1797014774.740793,
-    "last_checked_bar": "2026-12-11 15:14:00-05:00",
+    "last_spike_bar": "2026-12-11 15:43:00-05:00",
+    "last_spike_at": 1797021886.1723204,
+    "last_checked_bar": "2026-12-11 16:04:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-pre",
+      "key": "2026-12-11-post",
       "hit": []
     },
     "name": "Nuscale",
@@ -4334,9 +4336,9 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 15:14:00-05:00",
+    "last_checked_bar": "2026-12-11 16:04:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-pre",
+      "key": "2026-12-11-post",
       "hit": []
     },
     "ext_move_at": 1796854046.134471,
@@ -4776,17 +4778,19 @@
       "fh-144542678",
       "t-michaelmauboussinonaiweretalking50highergrowthratesthaneverb",
       "fh-144542977",
-      "t-opinionstayasfarfromtheblastradiusofaiaspossibleperjeffreygu"
+      "t-opinionstayasfarfromtheblastradiusofaiaspossibleperjeffreygu",
+      "fh-144544114",
+      "t-oraclefindsanewbullbeforeearnings",
+      "fh-144544015",
+      "t-memorygiantmicronstockrallieswithearningsdueoraclenikealsoon"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
     "last_spike_at": 1797006874.295733,
-    "last_checked_bar": "2026-12-11 15:14:00-05:00",
+    "last_checked_bar": "2026-12-11 16:04:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-11-post",
+      "hit": []
     },
     "name": "Oracle",
     "ext_move_at": 1796941988.857516
@@ -5021,9 +5025,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
     "last_spike_at": 1797007532.9127965,
-    "last_checked_bar": "2026-12-11 15:14:00-05:00",
+    "last_checked_bar": "2026-12-11 16:04:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-pre",
+      "key": "2026-12-11-post",
       "hit": []
     },
     "name": "Intel",
@@ -5118,7 +5122,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-11 15:14:00-05:00",
+    "last_checked_bar": "2026-12-11 15:58:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-11-pre",
@@ -5302,9 +5306,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-11 15:14:00-05:00",
+    "last_checked_bar": "2026-12-11 16:03:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-pre",
+      "key": "2026-12-11-post",
       "hit": []
     },
     "ext_move_at": 1796853745.320858,
