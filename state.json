@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796946037.0535722,
+    "last_insider_check": 1796949711.2391455,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796947211.9873598,
+    "last_volume_at": 1796950291.1589139,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796947225.1004775
+    "last_movers_at": 1796949014.805231
   },
   "t_c27c6260da38": {
     "news": [
@@ -3672,7 +3672,9 @@
       "fh-144509334",
       "t-muskstarships100tonswillcostlessthanarocketbuiltforhalfatonr",
       "fh-144509205",
-      "t-rocketlabtolaunchhastemissionforlockheedmartindemonstration"
+      "t-rocketlabtolaunchhastemissionforlockheedmartindemonstration",
+      "fh-144510523",
+      "t-muskstarshiplaunchesfromcapecanaveralnextmonthbnpparibassays"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3715,7 +3717,7 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-10 18:56:07-05:00",
+    "last_checked_bar": "2026-12-10 19:47:35-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -3748,7 +3750,7 @@
     ],
     "last_spike_bar": "2026-12-10 10:09:00-05:00",
     "last_spike_at": 1796915435.7322628,
-    "last_checked_bar": "2026-12-10 18:46:00-05:00",
+    "last_checked_bar": "2026-12-10 19:49:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4049,7 +4051,11 @@
       "fh-144509294",
       "t-riotplatformsfalls5maradown7asbitcoinslipsbelow50000afterhaw",
       "fh-144509044",
-      "t-vertivsinks8nebiusdownasnvidiawarnsofdelaysataidatacenterbui"
+      "t-vertivsinks8nebiusdownasnvidiawarnsofdelaysataidatacenterbui",
+      "fh-144510047",
+      "t-nvidiasendswarningoncoreweavestockafterbankofamericanod",
+      "fh-144511929",
+      "t-fromrotationtoliquidation"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4068,10 +4074,12 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 18:59:00-05:00",
+    "last_checked_bar": "2026-12-10 19:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
-      "hit": []
+      "hit": [
+        "-3"
+      ]
     },
     "name": "CoreWeave",
     "ext_move_at": 1796936518.7068238
@@ -4104,7 +4112,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 10:06:00-05:00",
     "last_spike_at": 1796915237.7224836,
-    "last_checked_bar": "2026-12-10 18:58:00-05:00",
+    "last_checked_bar": "2026-12-10 19:49:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4154,11 +4162,12 @@
       "DeWitte Jacob|2026-12-02|2026-12-01|-25500|23.2565|S",
       "DeWitte Jacob|2026-12-02|2026-12-01|-14500|22.5558|S",
       "Bealmear Richard Craig|2026-12-03|2026-12-01|-16858|21.9593|S",
-      "Narayanadas Vivek|2026-12-07|2026-12-04|-567|21.5892|S"
+      "Narayanadas Vivek|2026-12-07|2026-12-04|-567|21.5892|S",
+      "Narayanadas Vivek|2026-12-09|2026-12-07|-224|19.26|S"
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 18:57:00-05:00",
+    "last_checked_bar": "2026-12-10 19:44:02-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4510,12 +4519,16 @@
       "fh-144509081",
       "t-12102026fedhikesaifinancingcyberfearsdrive3weeklyslide",
       "fh-144509045",
-      "t-bloomenergysinks7asnvidiawarnsaibuildersfacetroublesecuringl"
+      "t-bloomenergysinks7asnvidiawarnsaibuildersfacetroublesecuringl",
+      "fh-144510162",
+      "t-anotheranalystjustcuttheiroraclestockpricetargetthistimeby15",
+      "fh-144510163",
+      "t-planetlabspbcplsurpassesq3earningsandrevenueestimates"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 18:58:00-05:00",
+    "last_checked_bar": "2026-12-10 19:48:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4696,12 +4709,20 @@
       "fh-144509526",
       "t-latticesemiconductorthepostquantumgoldrushhasahardwarewinner",
       "fh-144509744",
-      "t-mostactivesp500stocksondec10broadcomsolegainer"
+      "t-mostactivesp500stocksondec10broadcomsolegainer",
+      "fh-144505766",
+      "t-nvidiabroadcomanthropicmicroncoreweavecienaandmorestocksthat",
+      "fh-144510142",
+      "t-hereswhyintelintcfellmorethanbroadermarket",
+      "fh-144510049",
+      "t-fmrintelcloonwhatboardscanlearnfromnvidia",
+      "fh-144510097",
+      "t-citis90targetsaysintels63plungewenttoofaritallcomesdownto202"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-10 18:59:00-05:00",
+    "last_checked_bar": "2026-12-10 19:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
@@ -4786,7 +4807,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-10 18:35:00-05:00",
+    "last_checked_bar": "2026-12-10 19:33:36-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-10-post",
@@ -4933,12 +4954,18 @@
       "fh-144509222",
       "t-supermicrofalls4delldown6asratehikeselloffhitsaiserverstocks",
       "fh-144509744",
-      "t-mostactivesp500stocksondec10broadcomsolegainer"
+      "t-mostactivesp500stocksondec10broadcomsolegainer",
+      "fh-144510481",
+      "t-supermicrocomputersmcifallsmoresteeplythanbroadermarketwhati",
+      "fh-144510070",
+      "t-nvidiaasaboardissuevinsonelkinspartnerzachswartzliveatnasdaq",
+      "fh-144510480",
+      "t-supermicrocomputerseesaiboomextendingbeyond2027backs72billio"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-10 14:26:00-05:00",
     "last_spike_at": 1796930828.8327973,
-    "last_checked_bar": "2026-12-10 18:59:00-05:00",
+    "last_checked_bar": "2026-12-10 19:49:00-05:00",
     "ext_levels": {
       "key": "2026-12-10-post",
       "hit": []
