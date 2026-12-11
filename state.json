@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796960757.4807186,
+    "last_insider_check": 1796964418.5251057,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796962420.2005353,
+    "last_volume_at": 1796965408.9660425,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796961613.6759505
+    "last_movers_at": 1796965215.6962304
   },
   "t_c27c6260da38": {
     "news": [
@@ -3674,7 +3674,9 @@
       "fh-144509205",
       "t-rocketlabtolaunchhastemissionforlockheedmartindemonstration",
       "fh-144510523",
-      "t-muskstarshiplaunchesfromcapecanaveralnextmonthbnpparibassays"
+      "t-muskstarshiplaunchesfromcapecanaveralnextmonthbnpparibassays",
+      "fh-144516340",
+      "t-rklbstockinspotlightaslockheedbooksmissiledefensetestrocketl"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4061,7 +4063,11 @@
       "fh-144515418",
       "t-jimcramerneocloudsarethemostendangeredinaicoreweaveandnebius",
       "fh-144516125",
-      "t-coreweaveneedstothreadtheneedle"
+      "t-coreweaveneedstothreadtheneedle",
+      "fh-144516256",
+      "t-msftstockhasthemostatstakeasopenaissalesstallsamaltmanwarned",
+      "fh-144516380",
+      "t-applieddigitalapldistakinganotherhithereswhathappened"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4561,7 +4567,11 @@
       "fh-144510163",
       "t-planetlabspbcplsurpassesq3earningsandrevenueestimates",
       "fh-144511929",
-      "t-fromrotationtoliquidation"
+      "t-fromrotationtoliquidation",
+      "fh-144516332",
+      "t-guggenheims400targetsaysoraclesselloffwenttoofar",
+      "fh-144516331",
+      "t-orclstocknear3yearlowcustomerconcentrationriskisrealsayanaly"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
@@ -4757,7 +4767,9 @@
       "fh-144510097",
       "t-citis90targetsaysintels63plungewenttoofaritallcomesdownto202",
       "fh-144514978",
-      "t-isintelintcexpensiveonitsaidatacollaborationnews"
+      "t-isintelintcexpensiveonitsaidatacollaborationnews",
+      "fh-144516478",
+      "t-intelhasnotyetturnedthecorner"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
@@ -5000,7 +5012,11 @@
       "fh-144510070",
       "t-nvidiaasaboardissuevinsonelkinspartnerzachswartzliveatnasdaq",
       "fh-144510480",
-      "t-supermicrocomputerseesaiboomextendingbeyond2027backs72billio"
+      "t-supermicrocomputerseesaiboomextendingbeyond2027backs72billio",
+      "fh-144516260",
+      "t-nvidialinkedmegaspeedsayschinesebusinessmansactivitywasunrel",
+      "fh-144516367",
+      "t-supermicrounifiesdcbbsproactiveserviceswithsupercloudsoftwar"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-10 14:26:00-05:00",
