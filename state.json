@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796988220.7020657,
+    "last_insider_check": 1796991910.707037,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796989721.600218,
+    "last_volume_at": 1796992775.0500858,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796988618.412582
+    "last_movers_at": 1796992210.9460301
   },
   "t_c27c6260da38": {
     "news": [
@@ -3678,7 +3678,9 @@
       "fh-144516340",
       "t-rklbstockinspotlightaslockheedbooksmissiledefensetestrocketl",
       "fh-144517818",
-      "t-spcxshakesoffteslamergerfallouttooutrunrklbthisweekvsatandas"
+      "t-spcxshakesoffteslamergerfallouttooutrunrklbthisweekvsatandas",
+      "fh-144536401",
+      "t-rocketlabwhyibelievethebiggestupsideremains"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3721,7 +3723,7 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-11 06:46:10-05:00",
+    "last_checked_bar": "2026-12-11 07:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": [
@@ -3761,7 +3763,7 @@
     ],
     "last_spike_bar": "2026-12-10 10:09:00-05:00",
     "last_spike_at": 1796915435.7322628,
-    "last_checked_bar": "2026-12-11 06:44:58-05:00",
+    "last_checked_bar": "2026-12-11 07:30:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4086,7 +4088,11 @@
       "fh-144532813",
       "t-aistocksaregettinghammereddatacenterdelaysandpowergridfearsa",
       "fh-144533672",
-      "t-fedratehikelandsattheworstpossiblemomentfortheanxiousaitrade"
+      "t-fedratehikelandsattheworstpossiblemomentfortheanxiousaitrade",
+      "fh-144536022",
+      "t-coreweavestockfalls6asabuilderpauseswhosnext",
+      "fh-144535419",
+      "t-aicouldseealotoffailureinthesectorprobablyuptocoreweavewitho"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4105,7 +4111,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:40:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 06:47:00-05:00",
+    "last_checked_bar": "2026-12-11 07:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": [
@@ -4167,7 +4173,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 10:06:00-05:00",
     "last_spike_at": 1796915237.7224836,
-    "last_checked_bar": "2026-12-11 06:47:40-05:00",
+    "last_checked_bar": "2026-12-11 07:36:40-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4236,7 +4242,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 06:40:43-05:00",
+    "last_checked_bar": "2026-12-11 07:37:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4602,12 +4608,24 @@
       "fh-144518723",
       "t-largecapgrowthoutlookpositioningforstabilization",
       "fh-144528526",
-      "t-microsoftisdown8inayearisittimetosellorloadup"
+      "t-microsoftisdown8inayearisittimetosellorloadup",
+      "fh-144533663",
+      "t-debtfundedaibuildoutismuchmoresensitivetointerestratehikespe",
+      "fh-144536159",
+      "t-everyopenaiwobbleultimatelydoeshitsharesoforacleperdavidfabe",
+      "fh-144532645",
+      "t-3topinsiderstockstowatchwithupto87earningsgrowth",
+      "fh-144533857",
+      "t-stockfuturesfallasaispendingconcernsrattlemarketspanworclgme",
+      "fh-144536022",
+      "t-coreweavestockfalls6asabuilderpauseswhosnext",
+      "fh-144536158",
+      "t-buyingoraclewatchitsnearly29billioncashgap"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 16:00:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 06:46:00-05:00",
+    "last_checked_bar": "2026-12-11 07:37:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": [
@@ -4802,12 +4820,16 @@
       "fh-144514978",
       "t-isintelintcexpensiveonitsaidatacollaborationnews",
       "fh-144516478",
-      "t-intelhasnotyetturnedthecorner"
+      "t-intelhasnotyetturnedthecorner",
+      "fh-144536032",
+      "t-intelstockandtwoaichipnamesfacingexportcontrolpressure",
+      "fh-144536131",
+      "t-whatisthebiggestthreattointelstock"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 06:46:00-05:00",
+    "last_checked_bar": "2026-12-11 07:37:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
@@ -4894,7 +4916,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-11 06:16:00-05:00",
+    "last_checked_bar": "2026-12-11 06:58:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-11-pre",
@@ -5056,7 +5078,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-10 14:26:00-05:00",
     "last_spike_at": 1796930828.8327973,
-    "last_checked_bar": "2026-12-11 06:47:00-05:00",
+    "last_checked_bar": "2026-12-11 07:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-pre",
       "hit": []
