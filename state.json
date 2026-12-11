@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1796951522.685135,
+    "last_insider_check": 1796955200.9837162,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1796953310.4205866,
+    "last_volume_at": 1796956308.2067883,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1796952610.684347
+    "last_movers_at": 1796956210.7594702
   },
   "t_c27c6260da38": {
     "news": [
@@ -4055,7 +4055,11 @@
       "fh-144510047",
       "t-nvidiasendswarningoncoreweavestockafterbankofamericanod",
       "fh-144511929",
-      "t-fromrotationtoliquidation"
+      "t-fromrotationtoliquidation",
+      "fh-144515420",
+      "t-99upsidefornvidiacantorfitzgeraldthinkssoandhereshow",
+      "fh-144515418",
+      "t-jimcramerneocloudsarethemostendangeredinaicoreweaveandnebius"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4749,7 +4753,9 @@
       "fh-144510049",
       "t-fmrintelcloonwhatboardscanlearnfromnvidia",
       "fh-144510097",
-      "t-citis90targetsaysintels63plungewenttoofaritallcomesdownto202"
+      "t-citis90targetsaysintels63plungewenttoofaritallcomesdownto202",
+      "fh-144514978",
+      "t-isintelintcexpensiveonitsaidatacollaborationnews"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-09 15:35:00-05:00",
