@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797024948.5273085,
+    "last_insider_check": 1797028606.1039171,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1797026172.8390262,
+    "last_volume_at": 1797029212.7901525,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797024601.4437633
+    "last_movers_at": 1797028211.254522
   },
   "t_c27c6260da38": {
     "news": [
@@ -3749,7 +3749,7 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-11 16:54:33-05:00",
+    "last_checked_bar": "2026-12-11 17:43:36-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -3787,7 +3787,7 @@
     ],
     "last_spike_bar": "2026-12-11 11:00:00-05:00",
     "last_spike_at": 1797004871.2683184,
-    "last_checked_bar": "2026-12-11 16:52:20-05:00",
+    "last_checked_bar": "2026-12-11 17:44:09-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -4182,7 +4182,9 @@
       "fh-144543973",
       "t-nebiussinks6aswellsfargowarnsneocloudcreditriskisbeginningto",
       "fh-144543679",
-      "t-broadcomclimbs8ascitisaysgoogledemandisincreasingweeksafterr"
+      "t-broadcomclimbs8ascitisaysgoogledemandisincreasingweeksafterr",
+      "fh-144545175",
+      "t-nocashbailoutforaisayssenatorschifforaclesbondholdersshouldl"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4201,7 +4203,7 @@
     ],
     "last_spike_bar": "2026-12-11 11:47:00-05:00",
     "last_spike_at": 1797007741.6030598,
-    "last_checked_bar": "2026-12-11 16:55:00-05:00",
+    "last_checked_bar": "2026-12-11 17:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -4267,7 +4269,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 15:43:00-05:00",
     "last_spike_at": 1797021886.1723204,
-    "last_checked_bar": "2026-12-11 16:54:00-05:00",
+    "last_checked_bar": "2026-12-11 17:39:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -4336,12 +4338,12 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 16:51:39-05:00",
+    "last_checked_bar": "2026-12-11 17:17:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
     },
-    "ext_move_at": 1796854046.134471,
+    "ext_move_at": 1797027571.0958385,
     "name": "Oklo"
   },
   "t_71ed90c9c15c": {
@@ -4782,12 +4784,18 @@
       "fh-144544114",
       "t-oraclefindsanewbullbeforeearnings",
       "fh-144544015",
-      "t-memorygiantmicronstockrallieswithearningsdueoraclenikealsoon"
+      "t-memorygiantmicronstockrallieswithearningsdueoraclenikealsoon",
+      "fh-144545110",
+      "t-oraclestockdown60candec14earningstriggerarebound",
+      "fh-144545071",
+      "t-isoraclestockpoisedforareboundasq2earningsapproach",
+      "fh-144545175",
+      "t-nocashbailoutforaisayssenatorschifforaclesbondholdersshouldl"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
     "last_spike_at": 1797006874.295733,
-    "last_checked_bar": "2026-12-11 16:55:00-05:00",
+    "last_checked_bar": "2026-12-11 17:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -5025,7 +5033,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
     "last_spike_at": 1797007532.9127965,
-    "last_checked_bar": "2026-12-11 16:54:00-05:00",
+    "last_checked_bar": "2026-12-11 17:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -5124,7 +5132,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-11 16:00:00-05:00",
+    "last_checked_bar": "2026-12-11 17:40:33-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-11-post",
@@ -5308,7 +5316,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-11 16:55:00-05:00",
+    "last_checked_bar": "2026-12-11 17:44:19-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
