@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797094556.7507198,
+    "last_insider_check": 1797098238.46337,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797095934.454235,
+    "last_volume_at": 1797098978.5734782,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797094814.1595366
+    "last_movers_at": 1797098405.2767124
   },
   "t_c27c6260da38": {
     "news": [
@@ -4900,7 +4900,9 @@
       "fh-144572983",
       "t-forgetmicrosoftamdhasmoretoloseifopenaiistheweworkofai",
       "fh-144573231",
-      "t-oraclemicrontoheadlineearningsinaquietweek"
+      "t-oraclemicrontoheadlineearningsinaquietweek",
+      "fh-144573522",
+      "t-fastmoneytradersdiscussaiswildweek"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
