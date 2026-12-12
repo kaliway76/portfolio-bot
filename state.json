@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797103857.2098334,
+    "last_insider_check": 1797107490.6095622,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797105017.5900958,
+    "last_volume_at": 1797108015.0514874,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797103809.7080917
+    "last_movers_at": 1797107410.3377743
   },
   "t_c27c6260da38": {
     "news": [
@@ -4248,7 +4248,9 @@
       "fh-144573228",
       "t-coreweavestockgetskickedoutofthenasdaq100justsixmonthsafterj",
       "fh-144573782",
-      "t-nebiusisdown4inayeardespite571revenuegrowthisitreallyahypers"
+      "t-nebiusisdown4inayeardespite571revenuegrowthisitreallyahypers",
+      "fh-144574558",
+      "t-opiniondemandgoestooversupplywhenonemoregpuisbuiltthanweneed"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4906,7 +4908,9 @@
       "fh-144573231",
       "t-oraclemicrontoheadlineearningsinaquietweek",
       "fh-144573522",
-      "t-fastmoneytradersdiscussaiswildweek"
+      "t-fastmoneytradersdiscussaiswildweek",
+      "fh-144574556",
+      "t-theaiboomsdebtbonanzaisdryingupamidfedratehikesraisingfearso"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
