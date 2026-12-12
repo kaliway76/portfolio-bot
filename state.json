@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797037833.4426668,
+    "last_insider_check": 1797039636.945048,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1797038312.1006894,
+    "last_volume_at": 1797041344.8680732,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797037205.1881225
+    "last_movers_at": 1797040813.7871134
   },
   "t_c27c6260da38": {
     "news": [
@@ -3753,7 +3753,7 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-11 19:59:51-05:00",
+    "last_checked_bar": "2026-12-11 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -4331,7 +4331,15 @@
       "fh-144509087",
       "t-oklosinks7ashotinflationandafedhikehitratesensitivenuclearst",
       "fh-144528706",
-      "t-asoklosignsanewnuclearbatterypowerdealhereshowyoushouldplayo"
+      "t-asoklosignsanewnuclearbatterypowerdealhereshowyoushouldplayo",
+      "fh-144546710",
+      "t-wedbushsees10downsideinnuscalepowerthestockalreadytradesbelo",
+      "fh-144549781",
+      "t-oklonvidiaandlosalamosareteaminguponnuclearfuelhereswhatitme",
+      "fh-144543979",
+      "t-oklohaslost26inamonthdespiteteamingupwithnvidiaandlosalamost",
+      "fh-144545108",
+      "t-jpmorganjustcutitsoklotargetfrom83to34timetobuy"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4825,7 +4833,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
     "last_spike_at": 1797006874.295733,
-    "last_checked_bar": "2026-12-11 19:59:48-05:00",
+    "last_checked_bar": "2026-12-11 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
