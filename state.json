@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797067057.236271,
+    "last_insider_check": 1797070730.2369478,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1797068598.6311164,
+    "last_volume_at": 1797071651.9732196,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797067812.3943884
+    "last_movers_at": 1797071407.0466747
   },
   "t_c27c6260da38": {
     "news": [
@@ -3786,7 +3786,9 @@
       "fh-144530844",
       "t-uipathand2othertopundervaluedtechstocks",
       "fh-144548016",
-      "t-c3aivsuipathwhichartificialintelligencestockisabetterbuyfor2"
+      "t-c3aivsuipathwhichartificialintelligencestockisabetterbuyfor2",
+      "fh-144565514",
+      "t-isuipathstockabuyfor2027"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
@@ -5080,7 +5082,9 @@
       "fh-144551044",
       "t-intelintcstockgetsfairvaluetrimasanalystssplitonaiandpcrisks",
       "fh-144563093",
-      "t-sp500mostactivestocksinthelatestsessionvolumeleaders"
+      "t-sp500mostactivestocksinthelatestsessionvolumeleaders",
+      "fh-144564436",
+      "t-intelstockhasmoved7ormoreinaday40timesin2026hereshowbigaposi"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
@@ -5179,7 +5183,9 @@
       "fh-144543707",
       "t-thegreatmarketironywhensafetybecomesspeculation",
       "fh-144544864",
-      "t-aitradedeadwheresmartmoneyismovingnow"
+      "t-aitradedeadwheresmartmoneyismovingnow",
+      "fh-144565491",
+      "t-weekendcommentarywarshfinancialconditionsandaz1"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
