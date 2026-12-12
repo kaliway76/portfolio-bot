@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797034153.515214,
+    "last_insider_check": 1797037833.4426668,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1797035261.5588315,
+    "last_volume_at": 1797038312.1006894,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797033611.44645
+    "last_movers_at": 1797037205.1881225
   },
   "t_c27c6260da38": {
     "news": [
@@ -3708,7 +3708,9 @@
       "fh-144544339",
       "t-astspacemobileisdown28inamonthand67thisyearaslaunchdelayswei",
       "fh-144545585",
-      "t-rocketlabthespacepureplayisastealatthisprice"
+      "t-rocketlabthespacepureplayisastealatthisprice",
+      "fh-144546135",
+      "t-stockmarkettodaydec11spacexstockjumps4asteslamergertalksenda"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3751,7 +3753,7 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-11 19:26:32-05:00",
+    "last_checked_bar": "2026-12-11 19:59:51-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -3782,14 +3784,16 @@
       "fh-144525730",
       "t-uipathtargetsbiggeraidealsbutlongersalescyclesweighonoutlook",
       "fh-144530844",
-      "t-uipathand2othertopundervaluedtechstocks"
+      "t-uipathand2othertopundervaluedtechstocks",
+      "fh-144548016",
+      "t-c3aivsuipathwhichartificialintelligencestockisabetterbuyfor2"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
     "last_spike_bar": "2026-12-11 11:00:00-05:00",
     "last_spike_at": 1797004871.2683184,
-    "last_checked_bar": "2026-12-11 19:09:39-05:00",
+    "last_checked_bar": "2026-12-11 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -4186,7 +4190,17 @@
       "fh-144543679",
       "t-broadcomclimbs8ascitisaysgoogledemandisincreasingweeksafterr",
       "fh-144545175",
-      "t-nocashbailoutforaisayssenatorschifforaclesbondholdersshouldl"
+      "t-nocashbailoutforaisayssenatorschifforaclesbondholdersshouldl",
+      "fh-144546117",
+      "t-theairaceneedscashandberkshirehas350billionwillgregabelmakea",
+      "fh-144546072",
+      "t-anthropiciswinningascracksemergeintheaiboom",
+      "fh-144546111",
+      "t-coreweavesinks7aswellsfargowarnsneocloudcreditriskiscausingp",
+      "fh-144546338",
+      "t-anthropicisjoiningthenasdaq100whoelsewillmakethecut",
+      "fh-144546100",
+      "t-elonmusksaysusdebtcrisisisalreadyherebitcoinminersfeelthehea"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4205,7 +4219,7 @@
     ],
     "last_spike_bar": "2026-12-11 11:47:00-05:00",
     "last_spike_at": 1797007741.6030598,
-    "last_checked_bar": "2026-12-11 19:25:00-05:00",
+    "last_checked_bar": "2026-12-11 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -4266,12 +4280,16 @@
       "fh-144540348",
       "t-ubsmaintainssellonnuscalepowerlowerspricetargetto28",
       "fh-144540347",
-      "t-wedbushmaintainsunderperformonnuscalepowerlowerspricetargett"
+      "t-wedbushmaintainsunderperformonnuscalepowerlowerspricetargett",
+      "fh-144546710",
+      "t-wedbushsees10downsideinnuscalepowerthestockalreadytradesbelo",
+      "fh-144543979",
+      "t-oklohaslost26inamonthdespiteteamingupwithnvidiaandlosalamost"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 15:43:00-05:00",
     "last_spike_at": 1797021886.1723204,
-    "last_checked_bar": "2026-12-11 19:19:01-05:00",
+    "last_checked_bar": "2026-12-11 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -4340,7 +4358,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 19:02:00-05:00",
+    "last_checked_bar": "2026-12-11 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -4800,12 +4818,14 @@
       "fh-144546199",
       "t-theaveragesocialsecuritycheckwillbe2170amonthin2027hereshowm",
       "fh-144545294",
-      "t-dowjonesfuturesmarketdamagedbutanthropicmetastrongoraclemicr"
+      "t-dowjonesfuturesmarketdamagedbutanthropicmetastrongoraclemicr",
+      "fh-144546895",
+      "t-chipstocksbouncebutweeksdamageisdone"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
     "last_spike_at": 1797006874.295733,
-    "last_checked_bar": "2026-12-11 19:26:00-05:00",
+    "last_checked_bar": "2026-12-11 19:59:48-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -5040,12 +5060,14 @@
       "fh-144543957",
       "t-jimcramercallsintelhisbiggestinvestingmistakeof2026",
       "fh-144546189",
-      "t-mpmaterialsistherealloserifcongresscurbstrumpsgovernmentequi"
+      "t-mpmaterialsistherealloserifcongresscurbstrumpsgovernmentequi",
+      "fh-144546895",
+      "t-chipstocksbouncebutweeksdamageisdone"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
     "last_spike_at": 1797007532.9127965,
-    "last_checked_bar": "2026-12-11 19:26:00-05:00",
+    "last_checked_bar": "2026-12-11 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
@@ -5144,7 +5166,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
     "last_spike_at": 1796761628.8864427,
-    "last_checked_bar": "2026-12-11 17:40:00-05:00",
+    "last_checked_bar": "2026-12-11 19:52:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-11-post",
@@ -5332,7 +5354,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-11 19:26:35-05:00",
+    "last_checked_bar": "2026-12-11 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-11-post",
       "hit": []
