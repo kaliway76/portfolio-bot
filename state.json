@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797089108.945651,
+    "last_insider_check": 1797092734.6370695,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797089882.1282547,
+    "last_volume_at": 1797092912.9497454,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797089400.0397599
+    "last_movers_at": 1797091213.8921943
   },
   "t_c27c6260da38": {
     "news": [
@@ -4238,7 +4238,13 @@
       "fh-144571758",
       "t-339upsideforcoreweavenorthlandthinkssoandhereshow",
       "fh-144571745",
-      "t-nvidias10qwarningisveryverybearishforneocloudsperamarketanal"
+      "t-nvidias10qwarningisveryverybearishforneocloudsperamarketanal",
+      "fh-144573231",
+      "t-oraclemicrontoheadlineearningsinaquietweek",
+      "fh-144573230",
+      "t-theneocloudpanichaschipsoversold",
+      "fh-144573228",
+      "t-coreweavestockgetskickedoutofthenasdaq100justsixmonthsafterj"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4888,7 +4894,13 @@
       "fh-144571765",
       "t-metastockrose10inaweekthemarketfelltimetotakeprofits",
       "fh-144572317",
-      "t-dontexpectataxpayerfundedbailoutiftheaibubblepopsalexandriao"
+      "t-dontexpectataxpayerfundedbailoutiftheaibubblepopsalexandriao",
+      "fh-144572994",
+      "t-spacexistherealloserinnvidiasrentnotsellplanheresthe40billio",
+      "fh-144572983",
+      "t-forgetmicrosoftamdhasmoretoloseifopenaiistheweworkofai",
+      "fh-144573231",
+      "t-oraclemicrontoheadlineearningsinaquietweek"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
@@ -5144,7 +5156,11 @@
       "fh-144571187",
       "t-marketbeatweekinreview1271211",
       "fh-144571796",
-      "t-teslaschipfabtargetsafirsttestchiparoundjunevolumeproduction"
+      "t-teslaschipfabtargetsafirsttestchiparoundjunevolumeproduction",
+      "fh-144573006",
+      "t-shouldyoubuytheisharessemiconductoretfafterits38crashtheansw",
+      "fh-144573062",
+      "t-cadencedesignsystemsenters2027withrecordbacklogasaifuelschip"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
