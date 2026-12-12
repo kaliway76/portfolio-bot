@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797039636.945048,
+    "last_insider_check": 1797043283.2547796,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1797041344.8680732,
+    "last_volume_at": 1797044359.881066,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797040813.7871134
+    "last_movers_at": 1797042614.9361925
   },
   "t_c27c6260da38": {
     "news": [
@@ -4200,7 +4200,9 @@
       "fh-144546338",
       "t-anthropicisjoiningthenasdaq100whoelsewillmakethecut",
       "fh-144546100",
-      "t-elonmusksaysusdebtcrisisisalreadyherebitcoinminersfeelthehea"
+      "t-elonmusksaysusdebtcrisisisalreadyherebitcoinminersfeelthehea",
+      "fh-144548670",
+      "t-nasdaqannouncesannualreconstitutionofthenasdaq100index"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5070,7 +5072,9 @@
       "fh-144546189",
       "t-mpmaterialsistherealloserifcongresscurbstrumpsgovernmentequi",
       "fh-144546895",
-      "t-chipstocksbouncebutweeksdamageisdone"
+      "t-chipstocksbouncebutweeksdamageisdone",
+      "fh-144551044",
+      "t-intelintcstockgetsfairvaluetrimasanalystssplitonaiandpcrisks"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
@@ -5357,7 +5361,9 @@
       "fh-144545646",
       "t-supermicroaibustthatmanyfearedhasalreadyarrived",
       "fh-144546199",
-      "t-theaveragesocialsecuritycheckwillbe2170amonthin2027hereshowm"
+      "t-theaveragesocialsecuritycheckwillbe2170amonthin2027hereshowm",
+      "fh-144551282",
+      "t-cansupermicrocomputersmciturn999uptimeintoanaiservicesedge"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
