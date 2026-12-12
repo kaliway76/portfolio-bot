@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797109346.3535333,
+    "last_insider_check": 1797113011.431447,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797111048.7159798,
+    "last_volume_at": 1797114107.183021,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797111000.6898634
+    "last_movers_at": 1797112800.0361826
   },
   "t_c27c6260da38": {
     "news": [
@@ -4910,7 +4910,11 @@
       "fh-144573522",
       "t-fastmoneytradersdiscussaiswildweek",
       "fh-144574556",
-      "t-theaiboomsdebtbonanzaisdryingupamidfedratehikesraisingfearso"
+      "t-theaiboomsdebtbonanzaisdryingupamidfedratehikesraisingfearso",
+      "fh-144575401",
+      "t-openailooksmoreandmoreliketheweworkofaisaysgarymarcusthatsab",
+      "fh-144575445",
+      "t-askedifchinesefirmsuseoraclesgpuslarryellisonsaididontknowth"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
