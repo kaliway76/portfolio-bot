@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797083583.976268,
+    "last_insider_check": 1797085427.099891,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
-    "tg_offset": 538023490,
-    "last_volume_at": 1797083792.915598,
+    "tg_offset": 538023491,
+    "last_volume_at": 1797086804.1879637,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797082205.6296444
+    "last_movers_at": 1797085815.2946022
   },
   "t_c27c6260da38": {
     "news": [
@@ -4212,7 +4212,33 @@
       "fh-144571187",
       "t-marketbeatweekinreview1271211",
       "fh-144571577",
-      "t-2027marketoutlookaifacesitsmomentoftruthbewaryofindexfundsan"
+      "t-2027marketoutlookaifacesitsmomentoftruthbewaryofindexfundsan",
+      "fh-144571720",
+      "t-whyisnebiusstockfallingfriday",
+      "fh-144571719",
+      "t-caterpillarhas78billioninorderswhyisananthropicdatacentersud",
+      "fh-144571670",
+      "t-whyiscoreweavestockfallingfriday",
+      "fh-144571717",
+      "t-whyisgalaxydigitalstockfallingfriday",
+      "fh-144571687",
+      "t-elonmusksoundedthealarmonaidebtwhatitmeansforbigtechandjunkb",
+      "fh-144571668",
+      "t-metastockhitsoctoberhighdespiteeuropescrutinymusksaidebtjabw",
+      "fh-144571714",
+      "t-applieddigitalstocktumblesamidrenewedaifinancingconcerns",
+      "fh-144571667",
+      "t-elonmuskdebtcrisiswarningrevealswhythenextaietfwinnersmaynot",
+      "fh-139995988",
+      "t-olddominionfreightlinesharesaretradinghigherafterstifelraise",
+      "fh-144571888",
+      "t-anthropictoenternasdaq100coreweaveexitinindexreshuffle",
+      "fh-144572087",
+      "t-nvidiawillrentitsownchipspleaseexplainthatneocloudmoattomeag",
+      "fh-144571758",
+      "t-339upsideforcoreweavenorthlandthinkssoandhereshow",
+      "fh-144571745",
+      "t-nvidias10qwarningisveryverybearishforneocloudsperamarketanal"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4351,7 +4377,9 @@
       "fh-144543979",
       "t-oklohaslost26inamonthdespiteteamingupwithnvidiaandlosalamost",
       "fh-144545108",
-      "t-jpmorganjustcutitsoklotargetfrom83to34timetobuy"
+      "t-jpmorganjustcutitsoklotargetfrom83to34timetobuy",
+      "fh-144571973",
+      "t-jpmorganmaintainsneutralonoklolowerspricetargetto34"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4844,7 +4872,23 @@
       "fh-144552011",
       "t-acvexpectcontinuedweaknessamongmanyofthefundsholdings",
       "fh-144571577",
-      "t-2027marketoutlookaifacesitsmomentoftruthbewaryofindexfundsan"
+      "t-2027marketoutlookaifacesitsmomentoftruthbewaryofindexfundsan",
+      "fh-144571687",
+      "t-elonmusksoundedthealarmonaidebtwhatitmeansforbigtechandjunkb",
+      "fh-144572007",
+      "t-dellsnscaletiesrun3layersdeepwhatyouneedtoknow",
+      "fh-144571803",
+      "t-amdhasslidsinceoctoberwhycitistillsees71upsideaftercuttingit",
+      "fh-144571187",
+      "t-marketbeatweekinreview1271211",
+      "fh-144571738",
+      "t-openaisbigcustomersarepullingbackongpt62astrathatsaproblemfo",
+      "fh-144571741",
+      "t-thestockmarketislosingitsmostimportantassetinvestorsshouldbe",
+      "fh-144571765",
+      "t-metastockrose10inaweekthemarketfelltimetotakeprofits",
+      "fh-144572317",
+      "t-dontexpectataxpayerfundedbailoutiftheaibubblepopsalexandriao"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
@@ -5092,7 +5136,15 @@
       "fh-144563093",
       "t-sp500mostactivestocksinthelatestsessionvolumeleaders",
       "fh-144564436",
-      "t-intelstockhasmoved7ormoreinaday40timesin2026hereshowbigaposi"
+      "t-intelstockhasmoved7ormoreinaday40timesin2026hereshowbigaposi",
+      "fh-144571691",
+      "t-intelsayscpudemandisoutrunningsupplybutitsturnaroundnowfaces",
+      "fh-139929742",
+      "t-agoodtimetobuyequipmentstockscitiupgradeslamresearchupdatess",
+      "fh-144571187",
+      "t-marketbeatweekinreview1271211",
+      "fh-144571796",
+      "t-teslaschipfabtargetsafirsttestchiparoundjunevolumeproduction"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
@@ -5385,7 +5437,11 @@
       "fh-144546199",
       "t-theaveragesocialsecuritycheckwillbe2170amonthin2027hereshowm",
       "fh-144551282",
-      "t-cansupermicrocomputersmciturn999uptimeintoanaiservicesedge"
+      "t-cansupermicrocomputersmciturn999uptimeintoanaiservicesedge",
+      "fh-144571652",
+      "t-nvidiaisdown48fromitspeak3morecouldtriggerpolymarketsaibubbl",
+      "fh-144571651",
+      "t-benzingabullsandbearsbroadcomcostcosandisk"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
