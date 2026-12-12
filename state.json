@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797043283.2547796,
+    "last_insider_check": 1797046960.6705327,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1797044359.881066,
+    "last_volume_at": 1797047416.048194,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797042614.9361925
+    "last_movers_at": 1797046200.8327403
   },
   "t_c27c6260da38": {
     "news": [
@@ -4830,7 +4830,9 @@
       "fh-144545294",
       "t-dowjonesfuturesmarketdamagedbutanthropicmetastrongoraclemicr",
       "fh-144546895",
-      "t-chipstocksbouncebutweeksdamageisdone"
+      "t-chipstocksbouncebutweeksdamageisdone",
+      "fh-144552011",
+      "t-acvexpectcontinuedweaknessamongmanyofthefundsholdings"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
