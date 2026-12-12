@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797061556.40843,
+    "last_insider_check": 1797065220.4775417,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1797062531.4540565,
+    "last_volume_at": 1797065547.1594284,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797062405.1144958
+    "last_movers_at": 1797064210.274584
   },
   "t_c27c6260da38": {
     "news": [
@@ -4202,7 +4202,9 @@
       "fh-144546100",
       "t-elonmusksaysusdebtcrisisisalreadyherebitcoinminersfeelthehea",
       "fh-144548670",
-      "t-nasdaqannouncesannualreconstitutionofthenasdaq100index"
+      "t-nasdaqannouncesannualreconstitutionofthenasdaq100index",
+      "fh-144559052",
+      "t-anthropictojoinnasdaq100ascoreweavedropsoutinannualreshuffle"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
