@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797079931.770106,
+    "last_insider_check": 1797083583.976268,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1797080778.5480838,
+    "last_volume_at": 1797083792.915598,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797080406.9919188
+    "last_movers_at": 1797082205.6296444
   },
   "t_c27c6260da38": {
     "news": [
@@ -4210,7 +4210,9 @@
       "fh-144559052",
       "t-anthropictojoinnasdaq100ascoreweavedropsoutinannualreshuffle",
       "fh-144571187",
-      "t-marketbeatweekinreview1271211"
+      "t-marketbeatweekinreview1271211",
+      "fh-144571577",
+      "t-2027marketoutlookaifacesitsmomentoftruthbewaryofindexfundsan"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4840,7 +4842,9 @@
       "fh-144546895",
       "t-chipstocksbouncebutweeksdamageisdone",
       "fh-144552011",
-      "t-acvexpectcontinuedweaknessamongmanyofthefundsholdings"
+      "t-acvexpectcontinuedweaknessamongmanyofthefundsholdings",
+      "fh-144571577",
+      "t-2027marketoutlookaifacesitsmomentoftruthbewaryofindexfundsan"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
@@ -5189,7 +5193,9 @@
       "fh-144544864",
       "t-aitradedeadwheresmartmoneyismovingnow",
       "fh-144565491",
-      "t-weekendcommentarywarshfinancialconditionsandaz1"
+      "t-weekendcommentarywarshfinancialconditionsandaz1",
+      "fh-144571436",
+      "t-weeklyindicatorschangingoftheguardintheshortleadingtimeframe"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
