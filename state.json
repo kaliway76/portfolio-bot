@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797076254.18528,
+    "last_insider_check": 1797079931.770106,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023490,
-    "last_volume_at": 1797077694.044704,
+    "last_volume_at": 1797080778.5480838,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797076809.8955998
+    "last_movers_at": 1797080406.9919188
   },
   "t_c27c6260da38": {
     "news": [
@@ -3710,7 +3710,9 @@
       "fh-144545585",
       "t-rocketlabthespacepureplayisastealatthisprice",
       "fh-144546135",
-      "t-stockmarkettodaydec11spacexstockjumps4asteslamergertalksenda"
+      "t-stockmarkettodaydec11spacexstockjumps4asteslamergertalksenda",
+      "fh-144571187",
+      "t-marketbeatweekinreview1271211"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4206,7 +4208,9 @@
       "fh-144548670",
       "t-nasdaqannouncesannualreconstitutionofthenasdaq100index",
       "fh-144559052",
-      "t-anthropictojoinnasdaq100ascoreweavedropsoutinannualreshuffle"
+      "t-anthropictojoinnasdaq100ascoreweavedropsoutinannualreshuffle",
+      "fh-144571187",
+      "t-marketbeatweekinreview1271211"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
