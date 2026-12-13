@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797154982.8634257,
+    "last_insider_check": 1797158600.7835255,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797156614.3268683,
+    "last_volume_at": 1797159627.9163628,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797156005.0078838
+    "last_movers_at": 1797159611.1656559
   },
   "t_c27c6260da38": {
     "news": [
@@ -4943,7 +4943,9 @@
       "fh-144578609",
       "t-oraclecouldbeacontagionfortherestofaiiffundingtightensperama",
       "fh-144580179",
-      "t-dailymailownertakesstakesintiktokandspacex"
+      "t-dailymailownertakesstakesintiktokandspacex",
+      "fh-144580607",
+      "t-whattoexpectinmarketsthisweekorclmunkebbacnearningsfedspeech"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
