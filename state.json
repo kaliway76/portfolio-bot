@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797162232.2152233,
+    "last_insider_check": 1797164050.3431132,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797162685.9011493,
+    "last_volume_at": 1797165716.6254895,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797161413.642678
+    "last_movers_at": 1797165008.804859
   },
   "t_c27c6260da38": {
     "news": [
@@ -3714,7 +3714,9 @@
       "fh-144571187",
       "t-marketbeatweekinreview1271211",
       "fh-144573878",
-      "t-rocketlabrklbsettolaunchahastemissiledefensemission"
+      "t-rocketlabrklbsettolaunchahastemissiledefensemission",
+      "fh-144581160",
+      "t-predictionthiswillberocketlabsstockpricewhenneutronfinallyla"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4254,7 +4256,11 @@
       "fh-144576357",
       "t-coreweavestockbearsarefocusedonfundingbullsseesomethingbigge",
       "fh-144578609",
-      "t-oraclecouldbeacontagionfortherestofaiiffundingtightensperama"
+      "t-oraclecouldbeacontagionfortherestofaiiffundingtightensperama",
+      "fh-144581292",
+      "t-opinionspacexisaneocloudwitharocketlauncherattachedpergeorge",
+      "fh-144581153",
+      "t-nvidialooksalittlebitlessgenerouswithfinancialsupportperaclo"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4451,9 +4457,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144391760",
-      "fh-144392030",
-      "fh-144392441",
       "fh-144393790",
       "fh-144393042",
       "fh-144400019",
@@ -4945,7 +4948,15 @@
       "fh-144580179",
       "t-dailymailownertakesstakesintiktokandspacex",
       "fh-144580607",
-      "t-whattoexpectinmarketsthisweekorclmunkebbacnearningsfedspeech"
+      "t-whattoexpectinmarketsthisweekorclmunkebbacnearningsfedspeech",
+      "fh-144581148",
+      "t-openaisvalueisslippingto12or11trillionperdannathanthatsbadne",
+      "fh-144581144",
+      "t-theaiinfrastructuretradesetfor2keyrebuttalsaslutnickheadsfor",
+      "fh-144581301",
+      "t-oraclesstockmayseeabigrallyafteritreportsquarterlyresults",
+      "fh-144581300",
+      "t-wallstreetweekahead"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
