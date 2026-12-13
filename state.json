@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797167677.0002306,
+    "last_insider_check": 1797171373.8482249,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797168719.6363635,
+    "last_volume_at": 1797171768.2806308,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797168605.1988955
+    "last_movers_at": 1797170414.5837018
   },
   "t_c27c6260da38": {
     "news": [
@@ -3716,7 +3716,9 @@
       "fh-144573878",
       "t-rocketlabrklbsettolaunchahastemissiledefensemission",
       "fh-144581160",
-      "t-predictionthiswillberocketlabsstockpricewhenneutronfinallyla"
+      "t-predictionthiswillberocketlabsstockpricewhenneutronfinallyla",
+      "fh-144581708",
+      "t-thefccjustapproved1millionspacexaisatelliteshereswhatitmeans"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4260,7 +4262,11 @@
       "fh-144581292",
       "t-opinionspacexisaneocloudwitharocketlauncherattachedpergeorge",
       "fh-144581153",
-      "t-nvidialooksalittlebitlessgenerouswithfinancialsupportperaclo"
+      "t-nvidialooksalittlebitlessgenerouswithfinancialsupportperaclo",
+      "fh-144582169",
+      "t-opinionaibusinesswillmovetothebiggercompaniesperalexkantrowi",
+      "fh-144582422",
+      "t-asthebankofnvidiaunwindsmetaandamazonmightshopforneocloudsin"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4457,14 +4463,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144400019",
-      "fh-144393411",
-      "fh-144401250",
-      "fh-144401801",
-      "fh-144393721",
-      "fh-144394352",
-      "fh-144395672",
-      "fh-144396081",
       "fh-144398618",
       "fh-144400639",
       "fh-144399673",
@@ -4956,7 +4954,15 @@
       "fh-144581300",
       "t-wallstreetweekahead",
       "fh-144581766",
-      "t-2etfsithinkcanbeatthespin2027"
+      "t-2etfsithinkcanbeatthespin2027",
+      "fh-144582262",
+      "t-anaidebtbustcouldmakethemortgagecrisisof2008looksmallwarnsse",
+      "fh-144581551",
+      "t-wearecurrentlyinabubblesaysformersecchairgarygenslermicrosof",
+      "fh-144582261",
+      "t-stillbullishonaithis1popularstockistheonetosellbefore2027",
+      "fh-144582111",
+      "t-dowjonesfuturesduefordamagedmarketwithoraclemicronearningsah"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
@@ -5216,7 +5222,9 @@
       "fh-144573006",
       "t-shouldyoubuytheisharessemiconductoretfafterits38crashtheansw",
       "fh-144573062",
-      "t-cadencedesignsystemsenters2027withrecordbacklogasaifuelschip"
+      "t-cadencedesignsystemsenters2027withrecordbacklogasaifuelschip",
+      "fh-144582026",
+      "t-washingtoncanvetoussteeldespiteowning0perahistorianintelhold"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
@@ -5513,7 +5521,9 @@
       "fh-144571652",
       "t-nvidiaisdown48fromitspeak3morecouldtriggerpolymarketsaibubbl",
       "fh-144571651",
-      "t-benzingabullsandbearsbroadcomcostcosandisk"
+      "t-benzingabullsandbearsbroadcomcostcosandisk",
+      "fh-144581416",
+      "t-openmodelsareanendangeredspeciesinwashingtonsaysdavidsacksth"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
