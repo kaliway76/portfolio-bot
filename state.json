@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797182425.7949939,
+    "last_insider_check": 1797186062.4665403,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797183925.6599844,
+    "last_volume_at": 1797186931.6920826,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797183012.595499
+    "last_movers_at": 1797186611.4602227
   },
   "t_c27c6260da38": {
     "news": [
@@ -3720,7 +3720,9 @@
       "fh-144581708",
       "t-thefccjustapproved1millionspacexaisatelliteshereswhatitmeans",
       "fh-144583085",
-      "t-sittingonabiglossinrocketlabastspacemobileorarcheraviationhe"
+      "t-sittingonabiglossinrocketlabastspacemobileorarcheraviationhe",
+      "fh-144583701",
+      "t-jefferiesratesspacexabuywitha210targetisspacexsselloffoverdo"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4274,7 +4276,11 @@
       "fh-144582773",
       "t-neocloudstocksfaceadoublethreatfromnvidiasnewmodelandatexasr",
       "fh-144583070",
-      "t-aisleveragesitsoutsideofthebankingsystemthistimeperdannymose"
+      "t-aisleveragesitsoutsideofthebankingsystemthistimeperdannymose",
+      "fh-144583687",
+      "t-ifyouboughtjimcramerspicks1yearagotodayhereswhatyoudhave",
+      "fh-144583764",
+      "t-opinionaiborrowerswillpay1112131415perchamathpalihapitiyacor"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4471,10 +4477,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144400030",
-      "fh-144397342",
-      "fh-144397836",
-      "fh-144397544",
       "fh-144402004",
       "fh-144397835",
       "fh-144397897",
@@ -4970,7 +4972,11 @@
       "fh-144583070",
       "t-aisleveragesitsoutsideofthebankingsystemthistimeperdannymose",
       "fh-144583068",
-      "t-aidemandcomesfromahandfulofentitiesoperatingonunshakableconv"
+      "t-aidemandcomesfromahandfulofentitiesoperatingonunshakableconv",
+      "fh-144583763",
+      "t-oracleorclchairlarryellisontestifiesontroubled27billionvacon",
+      "fh-144583764",
+      "t-opinionaiborrowerswillpay1112131415perchamathpalihapitiyacor"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
@@ -5234,7 +5240,9 @@
       "fh-144582026",
       "t-washingtoncanvetoussteeldespiteowning0perahistorianintelhold",
       "fh-144582820",
-      "t-billgatestakesaimattrumpscorporateinterventionsveryunusualfo"
+      "t-billgatestakesaimattrumpscorporateinterventionsveryunusualfo",
+      "fh-144583741",
+      "t-lawmakerstargettrumpsequitystakesusarareearthhas16billionrid"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
