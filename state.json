@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797125825.4572265,
+    "last_insider_check": 1797127655.4680557,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797126278.6777425,
+    "last_volume_at": 1797129280.15426,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797125401.5215864
+    "last_movers_at": 1797129005.961078
   },
   "t_c27c6260da38": {
     "news": [
@@ -4252,7 +4252,9 @@
       "fh-144574558",
       "t-opiniondemandgoestooversupplywhenonemoregpuisbuiltthanweneed",
       "fh-144576357",
-      "t-coreweavestockbearsarefocusedonfundingbullsseesomethingbigge"
+      "t-coreweavestockbearsarefocusedonfundingbullsseesomethingbigge",
+      "fh-144578609",
+      "t-oraclecouldbeacontagionfortherestofaiiffundingtightensperama"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4937,7 +4939,9 @@
       "fh-144575445",
       "t-askedifchinesefirmsuseoraclesgpuslarryellisonsaididontknowth",
       "fh-144577016",
-      "t-openaiandanthropicareibmandoracleperanaistartupfoundersowhob"
+      "t-openaiandanthropicareibmandoracleperanaistartupfoundersowhob",
+      "fh-144578609",
+      "t-oraclecouldbeacontagionfortherestofaiiffundingtightensperama"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
