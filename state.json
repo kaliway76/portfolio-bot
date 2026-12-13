@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797171373.8482249,
+    "last_insider_check": 1797173196.571782,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797171768.2806308,
+    "last_volume_at": 1797174759.8870177,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797170414.5837018
+    "last_movers_at": 1797174008.9480236
   },
   "t_c27c6260da38": {
     "news": [
@@ -4266,7 +4266,11 @@
       "fh-144582169",
       "t-opinionaibusinesswillmovetothebiggercompaniesperalexkantrowi",
       "fh-144582422",
-      "t-asthebankofnvidiaunwindsmetaandamazonmightshopforneocloudsin"
+      "t-asthebankofnvidiaunwindsmetaandamazonmightshopforneocloudsin",
+      "fh-144582785",
+      "t-coreweavestockrisksrecordlowbeforenasdaq100removaldespitejan",
+      "fh-144582773",
+      "t-neocloudstocksfaceadoublethreatfromnvidiasnewmodelandatexasr"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5224,7 +5228,9 @@
       "fh-144573062",
       "t-cadencedesignsystemsenters2027withrecordbacklogasaifuelschip",
       "fh-144582026",
-      "t-washingtoncanvetoussteeldespiteowning0perahistorianintelhold"
+      "t-washingtoncanvetoussteeldespiteowning0perahistorianintelhold",
+      "fh-144582820",
+      "t-billgatestakesaimattrumpscorporateinterventionsveryunusualfo"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
