@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797164050.3431132,
+    "last_insider_check": 1797167677.0002306,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797165716.6254895,
+    "last_volume_at": 1797168719.6363635,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797165008.804859
+    "last_movers_at": 1797168605.1988955
   },
   "t_c27c6260da38": {
     "news": [
@@ -4457,8 +4457,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144393790",
-      "fh-144393042",
       "fh-144400019",
       "fh-144393411",
       "fh-144401250",
@@ -4956,7 +4954,9 @@
       "fh-144581301",
       "t-oraclesstockmayseeabigrallyafteritreportsquarterlyresults",
       "fh-144581300",
-      "t-wallstreetweekahead"
+      "t-wallstreetweekahead",
+      "fh-144581766",
+      "t-2etfsithinkcanbeatthespin2027"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
