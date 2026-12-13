@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797176883.401686,
+    "last_insider_check": 1797180570.386798,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797177794.8897612,
+    "last_volume_at": 1797180836.8520856,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797177612.9281683
+    "last_movers_at": 1797179410.8238788
   },
   "t_c27c6260da38": {
     "news": [
@@ -3718,7 +3718,9 @@
       "fh-144581160",
       "t-predictionthiswillberocketlabsstockpricewhenneutronfinallyla",
       "fh-144581708",
-      "t-thefccjustapproved1millionspacexaisatelliteshereswhatitmeans"
+      "t-thefccjustapproved1millionspacexaisatelliteshereswhatitmeans",
+      "fh-144583085",
+      "t-sittingonabiglossinrocketlabastspacemobileorarcheraviationhe"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4270,7 +4272,9 @@
       "fh-144582785",
       "t-coreweavestockrisksrecordlowbeforenasdaq100removaldespitejan",
       "fh-144582773",
-      "t-neocloudstocksfaceadoublethreatfromnvidiasnewmodelandatexasr"
+      "t-neocloudstocksfaceadoublethreatfromnvidiasnewmodelandatexasr",
+      "fh-144583070",
+      "t-aisleveragesitsoutsideofthebankingsystemthistimeperdannymose"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4467,10 +4471,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144398618",
-      "fh-144400639",
-      "fh-144399673",
-      "fh-144401799",
       "fh-144400030",
       "fh-144397342",
       "fh-144397836",
@@ -4966,7 +4966,11 @@
       "fh-144582261",
       "t-stillbullishonaithis1popularstockistheonetosellbefore2027",
       "fh-144582111",
-      "t-dowjonesfuturesduefordamagedmarketwithoraclemicronearningsah"
+      "t-dowjonesfuturesduefordamagedmarketwithoraclemicronearningsah",
+      "fh-144583070",
+      "t-aisleveragesitsoutsideofthebankingsystemthistimeperdannymose",
+      "fh-144583068",
+      "t-aidemandcomesfromahandfulofentitiesoperatingonunshakableconv"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
@@ -5333,7 +5337,9 @@
       "fh-144565491",
       "t-weekendcommentarywarshfinancialconditionsandaz1",
       "fh-144571436",
-      "t-weeklyindicatorschangingoftheguardintheshortleadingtimeframe"
+      "t-weeklyindicatorschangingoftheguardintheshortleadingtimeframe",
+      "fh-144583255",
+      "t-thisfedratehikemaybeapolicymistake"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-08 15:05:00-05:00",
