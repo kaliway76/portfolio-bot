@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797118514.3252032,
+    "last_insider_check": 1797122168.7177825,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023491,
-    "last_volume_at": 1797120201.4797997,
+    "last_volume_at": 1797123222.26386,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797120020.2342317
+    "last_movers_at": 1797121800.1743324
   },
   "t_c27c6260da38": {
     "news": [
@@ -4250,7 +4250,9 @@
       "fh-144573782",
       "t-nebiusisdown4inayeardespite571revenuegrowthisitreallyahypers",
       "fh-144574558",
-      "t-opiniondemandgoestooversupplywhenonemoregpuisbuiltthanweneed"
+      "t-opiniondemandgoestooversupplywhenonemoregpuisbuiltthanweneed",
+      "fh-144576357",
+      "t-coreweavestockbearsarefocusedonfundingbullsseesomethingbigge"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4414,7 +4416,8 @@
       "DeWitte Jacob|2026-12-02|2026-12-01|-14500|22.5558|S",
       "Bealmear Richard Craig|2026-12-03|2026-12-01|-16858|21.9593|S",
       "Narayanadas Vivek|2026-12-07|2026-12-04|-567|21.5892|S",
-      "Narayanadas Vivek|2026-12-09|2026-12-07|-224|19.26|S"
+      "Narayanadas Vivek|2026-12-09|2026-12-07|-224|19.26|S",
+      "Narayanadas Vivek|2026-12-11|2026-12-09|-348|20.0278|S"
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
