@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797261058.8711095,
+    "last_insider_check": 1797264739.744254,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023495,
-    "last_volume_at": 1797262789.844532,
+    "last_volume_at": 1797265800.7645247,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797262200.931102
+    "last_movers_at": 1797265809.759005
   },
   "t_c27c6260da38": {
     "news": [
@@ -3734,7 +3734,17 @@
       "fh-144601825",
       "t-oneshiftbehindrocketlabs100targetin2027",
       "fh-144601824",
-      "t-missionsuccessrocketlablaunches102ndelectronmissionand23rdla"
+      "t-missionsuccessrocketlablaunches102ndelectronmissionand23rdla",
+      "fh-144603371",
+      "t-canrklbshastemissionexpanditsmissiledefenselaunchbusiness",
+      "fh-144603799",
+      "t-rocketlabstockriseson591mviasatsatellitebuscontract",
+      "fh-144603789",
+      "t-cathiewoodaddedtoherrocketlabbetthisfallthestockhassunk20thi",
+      "fh-144603776",
+      "t-spacexrunsafulldurationstaticfireontheboosterforstarshipflig",
+      "fh-144603797",
+      "t-rocketlabsecures591mviasatcontracttobuild160satellitebusesfo"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3775,9 +3785,9 @@
       "Spice Adam C.|2026-12-02|2026-12-01|-3300|55.3942|S",
       "Ricupati Agostino|2026-12-04|2026-12-02|-655|57.1123|S"
     ],
-    "last_spike_bar": "2026-12-14 10:36:00-05:00",
-    "last_spike_at": 1797262655.2202077,
-    "last_checked_bar": "2026-12-14 10:38:00-05:00",
+    "last_spike_bar": "2026-12-14 11:26:00-05:00",
+    "last_spike_at": 1797265666.789941,
+    "last_checked_bar": "2026-12-14 11:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": [
@@ -3814,14 +3824,18 @@
       "fh-144548016",
       "t-c3aivsuipathwhichartificialintelligencestockisabetterbuyfor2",
       "fh-144565514",
-      "t-isuipathstockabuyfor2027"
+      "t-isuipathstockabuyfor2027",
+      "fh-144603147",
+      "t-actionenterpriseworkflowautomationmarketforecasttogrowfrom13",
+      "fh-144603601",
+      "t-agenticaimanagedservicesmarketforecasttogrowfrom412billion20"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
     "last_spike_bar": "2026-12-11 11:00:00-05:00",
     "last_spike_at": 1797004871.2683184,
-    "last_checked_bar": "2026-12-14 10:38:00-05:00",
+    "last_checked_bar": "2026-12-14 11:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -3830,17 +3844,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144392821",
-      "fh-144393790",
-      "fh-144392409",
-      "fh-144393525",
-      "fh-144395065",
-      "fh-144395096",
-      "fh-144397310",
-      "fh-144395712",
-      "fh-144397298",
-      "fh-144397639",
-      "fh-144396892",
       "fh-144400049",
       "fh-144401620",
       "fh-144401619",
@@ -4326,7 +4329,21 @@
       "fh-144601833",
       "t-coreweavecloses43billioninvestmentgradefinancingfacilityfurt",
       "fh-144602843",
-      "t-myetfleaderandlaggardpredictionsfor2027"
+      "t-myetfleaderandlaggardpredictionsfor2027",
+      "fh-144603218",
+      "t-jefferiesbrentthilljustnamedanthropicatoppickwitha165targett",
+      "fh-144603297",
+      "t-cathiewoodbetsbigonspacexand2otheraistocks",
+      "fh-144603151",
+      "t-irenexpandsmicrosoftcapacitywilldeliveriesstayontrack",
+      "fh-144603146",
+      "t-oraclemicronanthropicbristolmyersboeingandmorestocksthatexpl",
+      "fh-144603816",
+      "t-anthropicisjoiningthenasdaq100andcoreweaveisgettingkickedout",
+      "fh-144603646",
+      "t-cloudflaresoars7datadogup10assoftwarereboundsfromaselloffdiv",
+      "fh-144603175",
+      "t-coreweaverises4oninvestmentgrade43billionloanaclearsignofthe"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4345,7 +4362,7 @@
     ],
     "last_spike_bar": "2026-12-11 11:47:00-05:00",
     "last_spike_at": 1797007741.6030598,
-    "last_checked_bar": "2026-12-14 10:38:00-05:00",
+    "last_checked_bar": "2026-12-14 11:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4427,7 +4444,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 15:43:00-05:00",
     "last_spike_at": 1797021886.1723204,
-    "last_checked_bar": "2026-12-14 10:38:00-05:00",
+    "last_checked_bar": "2026-12-14 11:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4513,7 +4530,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-14 10:38:00-05:00",
+    "last_checked_bar": "2026-12-14 11:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4523,40 +4540,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144462535",
-      "t-axioscofounder97ofthecountryrightnowdoesntpayapennyforaithat",
-      "fh-144463270",
-      "t-8of11sectorsfallintuesdaytradingasgrowthleads",
-      "fh-144463505",
-      "t-trumpadministrationisrecruitingaiengineerstodefendfederalsys",
-      "fh-144463283",
-      "t-thisoracleanalystbeginscoverageonabullishnoteherearetop5init",
-      "fh-144463502",
-      "t-pultegrouptorallymorethan30hereare10topanalystforecastsforwe",
-      "fh-144464027",
-      "t-grahamstephanboughtbitcoinaftera200billioncryptowipeoutsaysa",
-      "fh-144463757",
-      "t-oraclescreditswapsimplyroughlya30probabilityofdefaultinfivey",
-      "fh-144463741",
-      "t-analystspicktheirtop10stocksfor2027andtheyrealltech",
-      "fh-144463662",
-      "t-microsoftsnewworkplacerealitygive1000ortakeabuyout",
-      "fh-144464653",
-      "t-whatsweighingonoraclestocktoday",
-      "fh-144464652",
-      "t-carlylescreditchiefsaysaitoolscouldmakeiteasierforbigtechtoe",
-      "fh-144464651",
-      "t-citigroupmaintainsbuyonoraclelowerspricetargetto270",
-      "fh-144464648",
-      "t-morganstanleymaintainsequalweightonoraclelowerspricetargetto",
-      "fh-144464647",
-      "t-truistsecuritiesinitiatescoverageonoraclewithbuyratingannoun",
-      "fh-144466268",
-      "t-oraclecorporationorclisattractinginvestorattentionhereiswhat",
-      "fh-144466267",
-      "t-gearupfororacleorclq2earningswallstreetestimatesforkeymetric",
-      "fh-144466266",
-      "t-a28billionfundboughtthese3dividendstockslastquarter",
       "fh-144465988",
       "t-microsoftturned1000into8049in10yearsevenafterfalling14sincen",
       "fh-144466264",
@@ -5022,12 +5005,46 @@
       "fh-144601364",
       "t-futuresriseaftertheworstdecemberstartsincethe1980s",
       "fh-144602639",
-      "t-weekaheadoracleandmicrontesttheaibuildout"
+      "t-weekaheadoracleandmicrontesttheaibuildout",
+      "fh-144603444",
+      "t-anthropicisnearitshighasitslockupendscitiseesanother52",
+      "fh-144603180",
+      "t-goldmanseesawsearningabout126billionby202841billionfromaitha",
+      "fh-144603442",
+      "t-dowjonesnasdaqsp500previewunsettledinvestorseyemicronoracler",
+      "fh-144603143",
+      "t-stockmarkettodaydowsp500andnasdaqinfocusattheopeningbell",
+      "fh-144603440",
+      "t-russell2000todaywhatsmallcapinvestorsneedtoknowbeforetheopen",
+      "fh-144603156",
+      "t-shouldyoubuysellorholdmicrosoftstockatapeof2027x",
+      "fh-144603447",
+      "t-bigweekofdataandg20newsbutstartingquietly",
+      "fh-144603283",
+      "t-itsabusyweekonwallstreetanysurprisescouldthreatenasantarally",
+      "fh-144603438",
+      "t-oraclestocksetupanalysisintotodaysearnings",
+      "fh-144603148",
+      "t-businessapplicationsanddevelopmentmarketforecasttogrowfrom56",
+      "fh-144603364",
+      "t-down30isittimetobuythebankofamericastockdip",
+      "fh-144603146",
+      "t-oraclemicronanthropicbristolmyersboeingandmorestocksthatexpl",
+      "fh-144603162",
+      "t-stocksreboundaheadofbusyweekanthropicseesnewwaveofbuyratings",
+      "fh-144601350",
+      "t-oraclestockisdown50earningscouldshowwhetheritsmassiveaibetis",
+      "fh-144603280",
+      "t-stockmarkettodaydowupanthropicreverseshighertelecomsoftwares",
+      "fh-144603161",
+      "t-oraclemovesaheadofearningsanthropicsharesedgelowerstockmover",
+      "fh-144603434",
+      "t-oracleondeckstockralliesaheadofearnings"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-11 11:33:00-05:00",
-    "last_spike_at": 1797006874.295733,
-    "last_checked_bar": "2026-12-14 10:38:00-05:00",
+    "last_spike_bar": "2026-12-14 11:24:00-05:00",
+    "last_spike_at": 1797265531.1500988,
+    "last_checked_bar": "2026-12-14 11:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": [
@@ -5306,12 +5323,18 @@
       "fh-144601498",
       "t-whatcouldgowrongwithintelstock",
       "fh-144601497",
-      "t-quicklogicannouncesnewcontractforsignalprocessingipsupportin"
+      "t-quicklogicannouncesnewcontractforsignalprocessingipsupportin",
+      "fh-144603194",
+      "t-datacenteracceleratormarketforecasttogrowfrom5208billion2026",
+      "fh-144603373",
+      "t-artificialintelligenceinneuromorphiccomputingmarketforecastt",
+      "fh-144603163",
+      "t-aiinferencegpumarketforecasttogrowfrom1487billion2026to5729b"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
     "last_spike_at": 1797007532.9127965,
-    "last_checked_bar": "2026-12-14 10:38:00-05:00",
+    "last_checked_bar": "2026-12-14 11:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -5422,7 +5445,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 09:40:00-05:00",
     "last_spike_at": 1797259313.4880629,
-    "last_checked_bar": "2026-12-14 10:38:00-05:00",
+    "last_checked_bar": "2026-12-14 11:27:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-14-pre",
@@ -5617,12 +5640,14 @@
       "fh-144585532",
       "t-opinionthesteroidsofthisaibuildoutwillwearoffperjimchanoscan",
       "fh-144586340",
-      "t-themarketsaysaicapexisbeingdowngradedfornextyearperdavidrose"
+      "t-themarketsaysaicapexisbeingdowngradedfornextyearperdavidrose",
+      "fh-144603576",
+      "t-howbigcoulddellstocksnextfallbe"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-14 10:38:00-05:00",
+    "last_checked_bar": "2026-12-14 11:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
