@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797226154.826615,
+    "last_insider_check": 1797228015.4133615,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023494,
-    "last_volume_at": 1797226366.1966338,
+    "last_volume_at": 1797229406.684367,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797226204.7302096
+    "last_movers_at": 1797228036.9979467
   },
   "t_c27c6260da38": {
     "news": [
@@ -4286,7 +4286,11 @@
       "fh-144585721",
       "t-noaicompanyistoobigtofailsayssenadamschiffcoreweaveandoracle",
       "fh-144588638",
-      "t-coreweavejanestreetgotabetterdealthanitlooks"
+      "t-coreweavejanestreetgotabetterdealthanitlooks",
+      "fh-144589191",
+      "t-coreweaveirenandnebiusslumpafternvidiaflagsneocloudfundingde",
+      "fh-144590729",
+      "t-nbisremainsonlyneocloudinnasdaq100aftercoreweavebootedoutinr"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4483,16 +4487,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144403774",
-      "fh-144403897",
-      "fh-144403734",
-      "fh-144403896",
-      "fh-144403710",
-      "fh-144403895",
-      "fh-144406724",
-      "fh-144404925",
-      "fh-144408868",
-      "fh-144406777",
       "fh-144406000",
       "fh-144407072",
       "fh-144407216",
@@ -4982,7 +4976,17 @@
       "fh-144588646",
       "t-oraclemicronearningsputaispendingandmemorychipdemandinfocus",
       "fh-144588641",
-      "t-nvidiastockwatchlistforaiinfrastructurebeyondtheselloff"
+      "t-nvidiastockwatchlistforaiinfrastructurebeyondtheselloff",
+      "fh-144590650",
+      "t-fornowtakethe2027expectedsp500epsandrevenuegrowthrateswithag",
+      "fh-144589308",
+      "t-dowjonesfuturesriseinbatteredmarketoraclemicronearningsahead",
+      "fh-144590147",
+      "t-carislifesciencesand2otheraistockstowatch",
+      "fh-144590654",
+      "t-top3dividendstockstowatchindecember2026",
+      "fh-144590169",
+      "t-morganstanleyand2otheraustraliandividendstockstowatch"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
@@ -5254,7 +5258,9 @@
       "fh-144586741",
       "t-jimcramersendsastrongsignaltointelstockinvestors",
       "fh-144588345",
-      "t-applevsintelhereswhatrevenuetrendstellinvestorsaboutthesetec"
+      "t-applevsintelhereswhatrevenuetrendstellinvestorsaboutthesetec",
+      "fh-144590672",
+      "t-whatisintelintctellinginvestorsaboutallegedgovernmentpressur"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
