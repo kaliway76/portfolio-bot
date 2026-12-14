@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797259246.0419555,
+    "last_insider_check": 1797261058.8711095,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023495,
-    "last_volume_at": 1797259776.123108,
+    "last_volume_at": 1797262789.844532,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797258609.9823782
+    "last_movers_at": 1797262200.931102
   },
   "t_c27c6260da38": {
     "news": [
@@ -3775,9 +3775,9 @@
       "Spice Adam C.|2026-12-02|2026-12-01|-3300|55.3942|S",
       "Ricupati Agostino|2026-12-04|2026-12-02|-655|57.1123|S"
     ],
-    "last_spike_bar": "2026-12-14 09:35:00-05:00",
-    "last_spike_at": 1797258980.7475796,
-    "last_checked_bar": "2026-12-14 09:48:00-05:00",
+    "last_spike_bar": "2026-12-14 10:36:00-05:00",
+    "last_spike_at": 1797262655.2202077,
+    "last_checked_bar": "2026-12-14 10:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": [
@@ -3821,7 +3821,7 @@
     ],
     "last_spike_bar": "2026-12-11 11:00:00-05:00",
     "last_spike_at": 1797004871.2683184,
-    "last_checked_bar": "2026-12-14 09:48:00-05:00",
+    "last_checked_bar": "2026-12-14 10:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4324,7 +4324,9 @@
       "fh-144601834",
       "t-coreweavecrwvsettoleavethenasdaq100in2026",
       "fh-144601833",
-      "t-coreweavecloses43billioninvestmentgradefinancingfacilityfurt"
+      "t-coreweavecloses43billioninvestmentgradefinancingfacilityfurt",
+      "fh-144602843",
+      "t-myetfleaderandlaggardpredictionsfor2027"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4343,7 +4345,7 @@
     ],
     "last_spike_bar": "2026-12-11 11:47:00-05:00",
     "last_spike_at": 1797007741.6030598,
-    "last_checked_bar": "2026-12-14 09:48:00-05:00",
+    "last_checked_bar": "2026-12-14 10:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4425,7 +4427,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 15:43:00-05:00",
     "last_spike_at": 1797021886.1723204,
-    "last_checked_bar": "2026-12-14 09:48:00-05:00",
+    "last_checked_bar": "2026-12-14 10:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4511,7 +4513,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-14 09:48:00-05:00",
+    "last_checked_bar": "2026-12-14 10:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4521,8 +4523,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144460695",
-      "t-isoraclestockworthmorethanitsrivals",
       "fh-144462535",
       "t-axioscofounder97ofthecountryrightnowdoesntpayapennyforaithat",
       "fh-144463270",
@@ -5020,12 +5020,14 @@
       "fh-144601536",
       "t-skyharbourcompletes40mhangarcampusatbradleyairportnyseconten",
       "fh-144601364",
-      "t-futuresriseaftertheworstdecemberstartsincethe1980s"
+      "t-futuresriseaftertheworstdecemberstartsincethe1980s",
+      "fh-144602639",
+      "t-weekaheadoracleandmicrontesttheaibuildout"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
     "last_spike_at": 1797006874.295733,
-    "last_checked_bar": "2026-12-14 09:48:00-05:00",
+    "last_checked_bar": "2026-12-14 10:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": [
@@ -5309,7 +5311,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
     "last_spike_at": 1797007532.9127965,
-    "last_checked_bar": "2026-12-14 09:48:00-05:00",
+    "last_checked_bar": "2026-12-14 10:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -5413,12 +5415,14 @@
       "fh-144597293",
       "t-resilientgrowthandstubborninflation5thingstowatchinthedecemb",
       "fh-144600922",
-      "t-sp500fallsasfedhikesinterestratesandsignalsmorearecoming"
+      "t-sp500fallsasfedhikesinterestratesandsignalsmorearecoming",
+      "fh-144602639",
+      "t-weekaheadoracleandmicrontesttheaibuildout"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 09:40:00-05:00",
     "last_spike_at": 1797259313.4880629,
-    "last_checked_bar": "2026-12-14 09:46:00-05:00",
+    "last_checked_bar": "2026-12-14 10:38:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-14-pre",
@@ -5618,7 +5622,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-14 09:48:00-05:00",
+    "last_checked_bar": "2026-12-14 10:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
