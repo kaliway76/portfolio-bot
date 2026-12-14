@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797235382.6596644,
+    "last_insider_check": 1797237188.034814,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023494,
-    "last_volume_at": 1797235447.1420867,
+    "last_volume_at": 1797238496.067377,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797235207.7835977
+    "last_movers_at": 1797237008.3964374
   },
   "t_c27c6260da38": {
     "news": [
@@ -4290,7 +4290,11 @@
       "fh-144589191",
       "t-coreweaveirenandnebiusslumpafternvidiaflagsneocloudfundingde",
       "fh-144590729",
-      "t-nbisremainsonlyneocloudinnasdaq100aftercoreweavebootedoutinr"
+      "t-nbisremainsonlyneocloudinnasdaq100aftercoreweavebootedoutinr",
+      "fh-144591347",
+      "t-nvidiaevercorecutspricetargetonrisingneocloudfinancingrisks",
+      "fh-144593530",
+      "t-tomleereveals7picksfor2027seesanaidemandshockaheadamidcorewe"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4487,10 +4491,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144406000",
-      "fh-144407072",
-      "fh-144407216",
-      "fh-144407215",
       "fh-144414371",
       "fh-144410012",
       "fh-144414909",
@@ -4986,7 +4986,11 @@
       "fh-144590654",
       "t-top3dividendstockstowatchindecember2026",
       "fh-144590169",
-      "t-morganstanleyand2otheraustraliandividendstockstowatch"
+      "t-morganstanleyand2otheraustraliandividendstockstowatch",
+      "fh-144593530",
+      "t-tomleereveals7picksfor2027seesanaidemandshockaheadamidcorewe",
+      "fh-144593505",
+      "t-oraclemicronresultsanthropicipolockupexpirytokeeptechinvesto"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
