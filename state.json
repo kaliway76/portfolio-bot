@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797213392.6551409,
+    "last_insider_check": 1797217033.5233994,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023494,
-    "last_volume_at": 1797214261.9794824,
+    "last_volume_at": 1797217269.2786624,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797213601.5378861
+    "last_movers_at": 1797217213.2527413
   },
   "t_c27c6260da38": {
     "news": [
@@ -3722,7 +3722,9 @@
       "fh-144583085",
       "t-sittingonabiglossinrocketlabastspacemobileorarcheraviationhe",
       "fh-144583701",
-      "t-jefferiesratesspacexabuywitha210targetisspacexsselloffoverdo"
+      "t-jefferiesratesspacexabuywitha210targetisspacexsselloffoverdo",
+      "fh-144588186",
+      "t-spacexfliesitssecondnrospysatellitemissioninsixdaysgovernmen"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4479,8 +4481,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144402291",
-      "fh-144402098",
       "fh-144402096",
       "fh-144402236",
       "fh-144402123",
@@ -4978,7 +4978,9 @@
       "fh-144586348",
       "t-dowjonesfuturesrisecanmarketreboundoraclemicronearningsahead",
       "fh-144586529",
-      "t-aispendingtriplewithingandotherkeythingstowatchthisweek"
+      "t-aispendingtriplewithingandotherkeythingstowatchthisweek",
+      "fh-144587786",
+      "t-stockfuturesriseasoracleearningsputaidebtfearstothetest"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
