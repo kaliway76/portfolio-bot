@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797283038.4640508,
+    "last_insider_check": 1797286714.3199334,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023495,
-    "last_volume_at": 1797284018.35777,
+    "last_volume_at": 1797287075.4955354,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797283803.5004933
+    "last_movers_at": 1797285611.9330983
   },
   "t_c27c6260da38": {
     "news": [
@@ -3756,7 +3756,9 @@
       "fh-144605821",
       "t-wellsfargoskengawrelskijustcuthisspacextargetto240thestockis",
       "fh-144606058",
-      "t-intuitivemachinesjustdropped29inamonthisittimetosellorloadup"
+      "t-intuitivemachinesjustdropped29inamonthisittimetosellorloadup",
+      "fh-144606898",
+      "t-astspacemobilevsrocketlabwhichspacestockisabetterbuyfor2027"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3799,7 +3801,7 @@
     ],
     "last_spike_bar": "2026-12-14 15:37:00-05:00",
     "last_spike_at": 1797280717.6660058,
-    "last_checked_bar": "2026-12-14 16:32:00-05:00",
+    "last_checked_bar": "2026-12-14 17:22:57-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -3845,7 +3847,7 @@
     ],
     "last_spike_bar": "2026-12-14 14:03:00-05:00",
     "last_spike_at": 1797275062.438691,
-    "last_checked_bar": "2026-12-14 16:13:00-05:00",
+    "last_checked_bar": "2026-12-14 17:18:13-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -3854,8 +3856,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144402325",
-      "fh-144402742",
       "fh-144402075",
       "fh-144402074",
       "fh-144404171",
@@ -4353,7 +4353,9 @@
       "fh-144605324",
       "t-nvidiasdiscountistoobigtolast",
       "fh-144605749",
-      "t-oraclenvidiaanthropicbristolmyersboeingmetadjtandmorestockst"
+      "t-oraclenvidiaanthropicbristolmyersboeingmetadjtandmorestockst",
+      "fh-144607064",
+      "t-coreweavejustfoundacheaperwaytofunditsaibuildout"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4372,7 +4374,7 @@
     ],
     "last_spike_bar": "2026-12-14 13:00:00-05:00",
     "last_spike_at": 1797271295.8651457,
-    "last_checked_bar": "2026-12-14 16:31:00-05:00",
+    "last_checked_bar": "2026-12-14 17:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -4454,7 +4456,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 14:52:00-05:00",
     "last_spike_at": 1797278008.6801805,
-    "last_checked_bar": "2026-12-14 16:30:00-05:00",
+    "last_checked_bar": "2026-12-14 17:23:23-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -4540,7 +4542,7 @@
     ],
     "last_spike_bar": "2026-12-14 14:44:00-05:00",
     "last_spike_at": 1797277530.7200336,
-    "last_checked_bar": "2026-12-14 16:26:00-05:00",
+    "last_checked_bar": "2026-12-14 17:17:21-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -4550,24 +4552,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144469863",
-      "t-citimakessurprising270callonoraclestock",
-      "fh-144469997",
-      "t-oraclegetsa150targetthemarketisntbuying",
-      "fh-144470003",
-      "t-shouldtylertechnologiesstockholderslookatoracleinstead",
-      "fh-144469846",
-      "t-deirdrebosaonwhatthefeds25bpshikemeansforaistocks",
-      "fh-144470546",
-      "t-mostactivesp500stockstodayintcbacandtleadvolume",
-      "fh-144470953",
-      "t-adobesystemsadbeq4earningsandrevenuestopestimates",
-      "fh-144470952",
-      "t-oracleorclriseshigherthanmarketkeyfacts",
-      "fh-144470951",
-      "t-globaiglobantsainativeservicesplatformlaunchesthreenewapplic",
-      "fh-144470950",
-      "t-oraclesforwardpeis11x47belowits5yearaverageof21xisthediscoun",
       "fh-144476973",
       "t-hereswhyoracleorclstockmayhaveasolidchanceofhitting110soon",
       "fh-144480307",
@@ -5049,12 +5033,30 @@
       "fh-144605893",
       "t-updateusequityindexesdeclineascommunicationservicestechnolog",
       "fh-144606280",
-      "t-marketoutlook2027fearofunaffordableeconomicslowdownwilldicta"
+      "t-marketoutlook2027fearofunaffordableeconomicslowdownwilldicta",
+      "fh-144606917",
+      "t-updatetechnologycommunicationservicespushusequityindexeslowe",
+      "fh-144606792",
+      "t-oracleannouncesstrongq2resultsbeatingrevenueguidancebynearly",
+      "fh-144606911",
+      "t-oraclebeatsonearningsandrevenue",
+      "fh-144606832",
+      "t-keyearningsreportsfortheweekofdec14182026",
+      "fh-144606757",
+      "t-usequitymarketsendloweramidbroaddeclines",
+      "fh-144606788",
+      "t-oraclebeatsquarterlyforecastsascloudinfrastructurerevenuesur",
+      "fh-144606786",
+      "t-oraclerevenuetops22bascloudresultsbeatq2estimates",
+      "fh-144606913",
+      "t-oraclestockralliesastechgiantsrevenuejumps38",
+      "fh-144606912",
+      "t-oraclefiscalq2earningssnapshot"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 15:26:00-05:00",
     "last_spike_at": 1797280058.5166435,
-    "last_checked_bar": "2026-12-14 16:32:00-05:00",
+    "last_checked_bar": "2026-12-14 17:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": [
@@ -5063,7 +5065,7 @@
       ]
     },
     "name": "Oracle",
-    "ext_move_at": 1797282375.0142298
+    "ext_move_at": 1797285156.0808074
   },
   "t_a1d2c920462d": {
     "news": [
@@ -5348,12 +5350,14 @@
       "fh-144604632",
       "t-stockmarkettodaynasdaqsp500jumpinearlytradingasaistockssoarm",
       "fh-144605774",
-      "t-intelisdown4todayand16overthepastmontherasingpartofitsbig202"
+      "t-intelisdown4todayand16overthepastmontherasingpartofitsbig202",
+      "fh-144606770",
+      "t-cathiewoodsarkbought11millionofamdlastweekwhilesellingnvidia"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 12:39:00-05:00",
     "last_spike_at": 1797270036.6983764,
-    "last_checked_bar": "2026-12-14 16:32:00-05:00",
+    "last_checked_bar": "2026-12-14 17:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -5470,7 +5474,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 09:40:00-05:00",
     "last_spike_at": 1797259313.4880629,
-    "last_checked_bar": "2026-12-14 16:23:33-05:00",
+    "last_checked_bar": "2026-12-14 17:21:47-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-14-post",
@@ -5676,7 +5680,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-14 16:32:00-05:00",
+    "last_checked_bar": "2026-12-14 17:22:28-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
