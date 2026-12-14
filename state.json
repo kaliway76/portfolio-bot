@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797237188.034814,
+    "last_insider_check": 1797240823.6167345,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023494,
-    "last_volume_at": 1797238496.067377,
+    "last_volume_at": 1797241524.084969,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797237008.3964374
+    "last_movers_at": 1797240612.9519083
   },
   "t_c27c6260da38": {
     "news": [
@@ -3769,7 +3769,7 @@
     "last_spike_at": 1796933355.306478,
     "last_checked_bar": "2026-12-11 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-post",
+      "key": "2026-12-14-pre",
       "hit": []
     },
     "name": "Rocket",
@@ -3809,9 +3809,9 @@
     ],
     "last_spike_bar": "2026-12-11 11:00:00-05:00",
     "last_spike_at": 1797004871.2683184,
-    "last_checked_bar": "2026-12-11 19:59:00-05:00",
+    "last_checked_bar": "2026-12-14 04:29:12-05:00",
     "ext_levels": {
-      "key": "2026-12-11-post",
+      "key": "2026-12-14-pre",
       "hit": []
     },
     "name": "UiPath"
@@ -4313,9 +4313,9 @@
     ],
     "last_spike_bar": "2026-12-11 11:47:00-05:00",
     "last_spike_at": 1797007741.6030598,
-    "last_checked_bar": "2026-12-11 19:59:00-05:00",
+    "last_checked_bar": "2026-12-14 04:39:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-post",
+      "key": "2026-12-14-pre",
       "hit": []
     },
     "name": "CoreWeave",
@@ -4395,9 +4395,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 15:43:00-05:00",
     "last_spike_at": 1797021886.1723204,
-    "last_checked_bar": "2026-12-11 19:59:00-05:00",
+    "last_checked_bar": "2026-12-14 04:42:06-05:00",
     "ext_levels": {
-      "key": "2026-12-11-post",
+      "key": "2026-12-14-pre",
       "hit": []
     },
     "name": "Nuscale",
@@ -4481,9 +4481,9 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-11 19:59:00-05:00",
+    "last_checked_bar": "2026-12-14 04:29:02-05:00",
     "ext_levels": {
-      "key": "2026-12-11-post",
+      "key": "2026-12-14-pre",
       "hit": []
     },
     "ext_move_at": 1797027571.0958385,
@@ -4995,10 +4995,12 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
     "last_spike_at": 1797006874.295733,
-    "last_checked_bar": "2026-12-11 19:59:00-05:00",
+    "last_checked_bar": "2026-12-14 04:44:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-post",
-      "hit": []
+      "key": "2026-12-14-pre",
+      "hit": [
+        "3"
+      ]
     },
     "name": "Oracle",
     "ext_move_at": 1796941988.857516
@@ -5269,9 +5271,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
     "last_spike_at": 1797007532.9127965,
-    "last_checked_bar": "2026-12-11 19:59:00-05:00",
+    "last_checked_bar": "2026-12-14 04:44:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-post",
+      "key": "2026-12-14-pre",
       "hit": []
     },
     "name": "Intel",
@@ -5574,9 +5576,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-11 19:59:00-05:00",
+    "last_checked_bar": "2026-12-14 04:44:00-05:00",
     "ext_levels": {
-      "key": "2026-12-11-post",
+      "key": "2026-12-14-pre",
       "hit": []
     },
     "ext_move_at": 1796853745.320858,
