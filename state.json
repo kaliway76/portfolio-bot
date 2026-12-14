@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797268428.4516976,
+    "last_insider_check": 1797270292.8004405,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023495,
-    "last_volume_at": 1797268823.1284277,
+    "last_volume_at": 1797271903.9769068,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797267611.6995552
+    "last_movers_at": 1797271201.4244633
   },
   "t_c27c6260da38": {
     "news": [
@@ -3787,7 +3787,7 @@
     ],
     "last_spike_bar": "2026-12-14 11:26:00-05:00",
     "last_spike_at": 1797265666.789941,
-    "last_checked_bar": "2026-12-14 12:19:00-05:00",
+    "last_checked_bar": "2026-12-14 13:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": [
@@ -3835,7 +3835,7 @@
     ],
     "last_spike_bar": "2026-12-11 11:00:00-05:00",
     "last_spike_at": 1797004871.2683184,
-    "last_checked_bar": "2026-12-14 12:19:00-05:00",
+    "last_checked_bar": "2026-12-14 13:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4360,9 +4360,9 @@
       "Agrawal Nitin|2026-12-03|2026-12-01|-1021|50.735|S",
       "Agrawal Nitin|2026-12-03|2026-12-01|-600|49.1767|S"
     ],
-    "last_spike_bar": "2026-12-11 11:47:00-05:00",
-    "last_spike_at": 1797007741.6030598,
-    "last_checked_bar": "2026-12-14 12:19:00-05:00",
+    "last_spike_bar": "2026-12-14 13:00:00-05:00",
+    "last_spike_at": 1797271295.8651457,
+    "last_checked_bar": "2026-12-14 13:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4444,7 +4444,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 15:43:00-05:00",
     "last_spike_at": 1797021886.1723204,
-    "last_checked_bar": "2026-12-14 12:19:00-05:00",
+    "last_checked_bar": "2026-12-14 13:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4530,7 +4530,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-14 12:19:00-05:00",
+    "last_checked_bar": "2026-12-14 13:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4540,14 +4540,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144465988",
-      "t-microsoftturned1000into8049in10yearsevenafterfalling14sincen",
-      "fh-144466264",
-      "t-seismicnamesveteranfinanceleadervictorragochieffinancialoffi",
-      "fh-144466271",
-      "t-truiststartsoracleatbuysayssharestoocheaptoignore",
-      "fh-144466252",
-      "t-citicutitsoracletargetto270from330itstillsees178upside",
       "fh-144466262",
       "t-orbitanalyticslaunchesfusionaithinkboxesbringingaipoweredana",
       "fh-144465982",
@@ -5039,12 +5031,20 @@
       "fh-144603161",
       "t-oraclemovesaheadofearningsanthropicsharesedgelowerstockmover",
       "fh-144603434",
-      "t-oracleondeckstockralliesaheadofearnings"
+      "t-oracleondeckstockralliesaheadofearnings",
+      "fh-144604421",
+      "t-oracleandanthropicdividethetechtrade",
+      "fh-144604420",
+      "t-oraclesettoreportq2resultstodaywellsfargosmichaelturrinonkey",
+      "fh-144604419",
+      "t-optionsactionbearishbetsonoracle",
+      "fh-144604418",
+      "t-oraclesettoreportearningsafterthebellinvestorsarenervousabou"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 12:17:00-05:00",
     "last_spike_at": 1797268689.8371084,
-    "last_checked_bar": "2026-12-14 12:19:00-05:00",
+    "last_checked_bar": "2026-12-14 13:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": [
@@ -5332,9 +5332,9 @@
       "t-aiinferencegpumarketforecasttogrowfrom1487billion2026to5729b"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-11 11:44:00-05:00",
-    "last_spike_at": 1797007532.9127965,
-    "last_checked_bar": "2026-12-14 12:19:00-05:00",
+    "last_spike_bar": "2026-12-14 12:39:00-05:00",
+    "last_spike_at": 1797270036.6983764,
+    "last_checked_bar": "2026-12-14 13:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -5445,7 +5445,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 09:40:00-05:00",
     "last_spike_at": 1797259313.4880629,
-    "last_checked_bar": "2026-12-14 12:19:00-05:00",
+    "last_checked_bar": "2026-12-14 13:10:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-14-pre",
@@ -5647,7 +5647,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-14 12:19:00-05:00",
+    "last_checked_bar": "2026-12-14 13:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
