@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797207922.3092468,
+    "last_insider_check": 1797209764.3462782,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023494,
-    "last_volume_at": 1797208179.5196333,
+    "last_volume_at": 1797211223.7049177,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797206408.898901
+    "last_movers_at": 1797210005.8416502
   },
   "t_c27c6260da38": {
     "news": [
@@ -5246,7 +5246,9 @@
       "fh-144583741",
       "t-lawmakerstargettrumpsequitystakesusarareearthhas16billionrid",
       "fh-144586358",
-      "t-teslassemiconductorambitionscouldunderminesamsungs165billion"
+      "t-teslassemiconductorambitionscouldunderminesamsungs165billion",
+      "fh-144586741",
+      "t-jimcramersendsastrongsignaltointelstockinvestors"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
