@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797204303.0370388,
+    "last_insider_check": 1797207922.3092468,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
-    "tg_offset": 538023493,
-    "last_volume_at": 1797205147.761283,
+    "tg_offset": 538023494,
+    "last_volume_at": 1797208179.5196333,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797204612.4389625
+    "last_movers_at": 1797206408.898901
   },
   "t_c27c6260da38": {
     "news": [
@@ -4479,14 +4479,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144398345",
-      "fh-144398845",
-      "fh-144400363",
-      "fh-144399770",
-      "fh-144400192",
-      "fh-144398411",
-      "fh-144402360",
-      "fh-144402358",
       "fh-144402291",
       "fh-144402098",
       "fh-144402096",
@@ -4978,7 +4970,15 @@
       "fh-144585536",
       "t-aihasalotofwarningsignsofcirculardebtsayssenadamschiffnvidia",
       "fh-144585534",
-      "t-stockfuturespoisedtotradeaheadoforaclemicronearnings"
+      "t-stockfuturespoisedtotradeaheadoforaclemicronearnings",
+      "fh-144585721",
+      "t-noaicompanyistoobigtofailsayssenadamschiffcoreweaveandoracle",
+      "fh-144586342",
+      "t-stockfuturesarerisingaheadoforaclemicronearnings",
+      "fh-144586348",
+      "t-dowjonesfuturesrisecanmarketreboundoraclemicronearningsahead",
+      "fh-144586529",
+      "t-aispendingtriplewithingandotherkeythingstowatchthisweek"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
@@ -5244,7 +5244,9 @@
       "fh-144582820",
       "t-billgatestakesaimattrumpscorporateinterventionsveryunusualfo",
       "fh-144583741",
-      "t-lawmakerstargettrumpsequitystakesusarareearthhas16billionrid"
+      "t-lawmakerstargettrumpsequitystakesusarareearthhas16billionrid",
+      "fh-144586358",
+      "t-teslassemiconductorambitionscouldunderminesamsungs165billion"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
@@ -5547,7 +5549,9 @@
       "fh-144581416",
       "t-openmodelsareanendangeredspeciesinwashingtonsaysdavidsacksth",
       "fh-144585532",
-      "t-opinionthesteroidsofthisaibuildoutwillwearoffperjimchanoscan"
+      "t-opinionthesteroidsofthisaibuildoutwillwearoffperjimchanoscan",
+      "fh-144586340",
+      "t-themarketsaysaicapexisbeingdowngradedfornextyearperdavidrose"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
