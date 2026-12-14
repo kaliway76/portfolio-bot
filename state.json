@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797218876.4567418,
+    "last_insider_check": 1797222531.374408,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023494,
-    "last_volume_at": 1797220313.1671884,
+    "last_volume_at": 1797223329.3769047,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797219007.725242
+    "last_movers_at": 1797222611.6732273
   },
   "t_c27c6260da38": {
     "news": [
@@ -4284,7 +4284,9 @@
       "fh-144583764",
       "t-opinionaiborrowerswillpay1112131415perchamathpalihapitiyacor",
       "fh-144585721",
-      "t-noaicompanyistoobigtofailsayssenadamschiffcoreweaveandoracle"
+      "t-noaicompanyistoobigtofailsayssenadamschiffcoreweaveandoracle",
+      "fh-144588638",
+      "t-coreweavejanestreetgotabetterdealthanitlooks"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4481,12 +4483,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144402096",
-      "fh-144402236",
-      "fh-144402123",
-      "fh-144402095",
-      "fh-144402353",
-      "fh-144402084",
       "fh-144403774",
       "fh-144403897",
       "fh-144403734",
@@ -4980,7 +4976,13 @@
       "fh-144586529",
       "t-aispendingtriplewithingandotherkeythingstowatchthisweek",
       "fh-144587786",
-      "t-stockfuturesriseasoracleearningsputaidebtfearstothetest"
+      "t-stockfuturesriseasoracleearningsputaidebtfearstothetest",
+      "fh-144588345",
+      "t-applevsintelhereswhatrevenuetrendstellinvestorsaboutthesetec",
+      "fh-144588646",
+      "t-oraclemicronearningsputaispendingandmemorychipdemandinfocus",
+      "fh-144588641",
+      "t-nvidiastockwatchlistforaiinfrastructurebeyondtheselloff"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
@@ -5250,7 +5252,9 @@
       "fh-144586358",
       "t-teslassemiconductorambitionscouldunderminesamsungs165billion",
       "fh-144586741",
-      "t-jimcramersendsastrongsignaltointelstockinvestors"
+      "t-jimcramersendsastrongsignaltointelstockinvestors",
+      "fh-144588345",
+      "t-applevsintelhereswhatrevenuetrendstellinvestorsaboutthesetec"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
