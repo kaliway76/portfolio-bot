@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797246372.140872,
+    "last_insider_check": 1797250023.573558,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023495,
-    "last_volume_at": 1797247598.7749844,
+    "last_volume_at": 1797250610.7215948,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797246012.5908103
+    "last_movers_at": 1797249600.6159325
   },
   "t_c27c6260da38": {
     "news": [
@@ -3767,7 +3767,7 @@
     ],
     "last_spike_bar": "2026-12-10 15:08:00-05:00",
     "last_spike_at": 1796933355.306478,
-    "last_checked_bar": "2026-12-14 06:21:00-05:00",
+    "last_checked_bar": "2026-12-14 07:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -3809,7 +3809,7 @@
     ],
     "last_spike_bar": "2026-12-11 11:00:00-05:00",
     "last_spike_at": 1797004871.2683184,
-    "last_checked_bar": "2026-12-14 06:23:32-05:00",
+    "last_checked_bar": "2026-12-14 07:10:51-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4294,7 +4294,11 @@
       "fh-144591347",
       "t-nvidiaevercorecutspricetargetonrisingneocloudfinancingrisks",
       "fh-144593530",
-      "t-tomleereveals7picksfor2027seesanaidemandshockaheadamidcorewe"
+      "t-tomleereveals7picksfor2027seesanaidemandshockaheadamidcorewe",
+      "fh-144599118",
+      "t-oilcollapsesairlinessoarualandchipsbouncebackavgobutwallstre",
+      "fh-144599819",
+      "t-oraclemicronandanthropictestaistocksthisweek"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4313,7 +4317,7 @@
     ],
     "last_spike_bar": "2026-12-11 11:47:00-05:00",
     "last_spike_at": 1797007741.6030598,
-    "last_checked_bar": "2026-12-14 06:25:00-05:00",
+    "last_checked_bar": "2026-12-14 07:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4395,7 +4399,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 15:43:00-05:00",
     "last_spike_at": 1797021886.1723204,
-    "last_checked_bar": "2026-12-14 06:25:18-05:00",
+    "last_checked_bar": "2026-12-14 07:15:15-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4481,7 +4485,7 @@
     ],
     "last_spike_bar": "2026-12-09 15:25:00-05:00",
     "last_spike_at": 1796853745.320858,
-    "last_checked_bar": "2026-12-14 06:15:41-05:00",
+    "last_checked_bar": "2026-12-14 07:09:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -4491,22 +4495,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144416328",
-      "fh-144415405",
-      "fh-144416336",
-      "fh-144416327",
-      "fh-144416326",
-      "fh-144416332",
-      "fh-144416331",
-      "fh-144416176",
-      "fh-144417121",
-      "fh-144418346",
-      "fh-144417792",
-      "fh-144417386",
-      "fh-144417784",
-      "fh-144417783",
-      "fh-144418900",
-      "fh-144417523",
       "fh-144417704",
       "fh-144420533",
       "fh-144420539",
@@ -4990,12 +4978,28 @@
       "fh-144596709",
       "t-stockmarkettodaydowsp500nasdaqfutureswaverwithaitradeinfocus",
       "fh-144596764",
-      "t-oracletoreportg20summittobeginwhatsmovingmarkets"
+      "t-oracletoreportg20summittobeginwhatsmovingmarkets",
+      "fh-144599217",
+      "t-usstockfuturesadvanceaheadoforacleearningscentralbankdecisio",
+      "fh-144598128",
+      "t-stockfuturesrisetokickofflastbigweekof2026",
+      "fh-144598126",
+      "t-fivethingstowatchinmarketsintheweekahead",
+      "fh-144599118",
+      "t-oilcollapsesairlinessoarualandchipsbouncebackavgobutwallstre",
+      "fh-144599819",
+      "t-oraclemicronandanthropictestaistocksthisweek",
+      "fh-144600608",
+      "t-stocksstartweekfirmerontechboost",
+      "fh-144600554",
+      "t-usequityinvestorstofocusonoraclemicrontechnologysearningssec",
+      "fh-144600661",
+      "t-oraclehaslosthalfitsvaluethisyeartodaysearningscouldchangeev"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:33:00-05:00",
     "last_spike_at": 1797006874.295733,
-    "last_checked_bar": "2026-12-14 06:25:00-05:00",
+    "last_checked_bar": "2026-12-14 07:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": [
@@ -5268,12 +5272,14 @@
       "fh-144590672",
       "t-whatisintelintctellinginvestorsaboutallegedgovernmentpressur",
       "fh-144596528",
-      "t-trumponhissupportforjensenhuangtherearealwayslimitsthatsabig"
+      "t-trumponhissupportforjensenhuangtherearealwayslimitsthatsabig",
+      "fh-144600489",
+      "t-aichipsoutgrewtheirownpackagingpersemianalysisitseesintelsem"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 11:44:00-05:00",
     "last_spike_at": 1797007532.9127965,
-    "last_checked_bar": "2026-12-14 06:24:29-05:00",
+    "last_checked_bar": "2026-12-14 07:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
@@ -5580,7 +5586,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-14 06:10:47-05:00",
+    "last_checked_bar": "2026-12-14 07:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-pre",
       "hit": []
