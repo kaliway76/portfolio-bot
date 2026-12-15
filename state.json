@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797324818.0381105,
+    "last_insider_check": 1797328445.6291797,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797326536.8716512,
+    "last_volume_at": 1797329568.428507,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797325215.2158215
+    "last_movers_at": 1797328813.2703514
   },
   "t_c27c6260da38": {
     "news": [
@@ -3803,7 +3803,7 @@
     ],
     "last_spike_bar": "2026-12-14 15:37:00-05:00",
     "last_spike_at": 1797280717.6660058,
-    "last_checked_bar": "2026-12-15 04:20:46-05:00",
+    "last_checked_bar": "2026-12-15 05:11:08-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -3849,7 +3849,7 @@
     ],
     "last_spike_bar": "2026-12-14 14:03:00-05:00",
     "last_spike_at": 1797275062.438691,
-    "last_checked_bar": "2026-12-15 04:16:00-05:00",
+    "last_checked_bar": "2026-12-15 05:09:45-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -4376,7 +4376,7 @@
     ],
     "last_spike_bar": "2026-12-14 13:00:00-05:00",
     "last_spike_at": 1797271295.8651457,
-    "last_checked_bar": "2026-12-15 04:17:20-05:00",
+    "last_checked_bar": "2026-12-15 05:11:29-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -4462,7 +4462,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 14:52:00-05:00",
     "last_spike_at": 1797278008.6801805,
-    "last_checked_bar": "2026-12-15 04:10:00-05:00",
+    "last_checked_bar": "2026-12-15 05:07:02-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -4554,7 +4554,7 @@
     ],
     "last_spike_bar": "2026-12-14 14:44:00-05:00",
     "last_spike_at": 1797277530.7200336,
-    "last_checked_bar": "2026-12-14 19:53:00-05:00",
+    "last_checked_bar": "2026-12-15 04:49:47-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -5068,7 +5068,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 15:26:00-05:00",
     "last_spike_at": 1797280058.5166435,
-    "last_checked_bar": "2026-12-15 04:21:00-05:00",
+    "last_checked_bar": "2026-12-15 05:10:39-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": [
@@ -5376,7 +5376,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 12:39:00-05:00",
     "last_spike_at": 1797270036.6983764,
-    "last_checked_bar": "2026-12-15 04:19:00-05:00",
+    "last_checked_bar": "2026-12-15 05:11:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -5506,7 +5506,7 @@
     "last_checked_bar": "2026-12-14 18:17:00-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-14-post",
+      "key": "2026-12-15-pre",
       "hit": []
     }
   },
@@ -5709,7 +5709,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-15 04:19:23-05:00",
+    "last_checked_bar": "2026-12-15 05:09:08-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
