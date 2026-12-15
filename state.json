@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797306902.843355,
+    "last_insider_check": 1797310529.66507,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797308325.569507,
+    "last_volume_at": 1797311375.591467,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797307209.1366918
+    "last_movers_at": 1797310808.4746814
   },
   "t_c27c6260da38": {
     "news": [
@@ -5489,7 +5489,9 @@
       "fh-144610773",
       "t-worldmarketswatchlistdecember142026",
       "fh-144614502",
-      "t-householdnetworthq32026therealstory"
+      "t-householdnetworthq32026therealstory",
+      "fh-144614803",
+      "t-cumberlandsmondaymemo"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 09:40:00-05:00",
