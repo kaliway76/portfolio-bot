@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797305094.7043343,
+    "last_insider_check": 1797306902.843355,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797305287.9773295,
+    "last_volume_at": 1797308325.569507,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797303610.3661835
+    "last_movers_at": 1797307209.1366918
   },
   "t_c27c6260da38": {
     "news": [
@@ -4562,18 +4562,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144505328",
-      "t-bloomenergysinks14inaweekonaifundingfearsbuythedipbeforeorac",
-      "fh-144505069",
-      "t-whatsgoingtohappenwithoraclestockbymarch",
-      "fh-144505127",
-      "t-15thingstolikeaboutbroadcomsq4",
-      "fh-144505075",
-      "t-decodingthefedratedecisionandsozzisbottomlinesfornvidiaandbr",
-      "fh-144505326",
-      "t-oracleorclfacesnewlocalpushbackoverdatacenterexpansion",
-      "fh-144505072",
-      "t-amdmarvellandtsmccouldbesettingupforamassiveairallybeforeyea",
       "fh-144505062",
       "t-cognitiveanalyticsglobalstrategicbusinessreport20262032awsgo",
       "fh-144505324",
@@ -5061,7 +5049,19 @@
       "fh-144612164",
       "t-whatoracleorclsaidonitsq2earningscall",
       "fh-144613343",
-      "t-oracleorclisoneofthelargecapstockstotakesubstantialbeatingth"
+      "t-oracleorclisoneofthelargecapstockstotakesubstantialbeatingth",
+      "fh-144614693",
+      "t-oraclewrapsabilenedatacenteraheadofscheduleearningpraisefrom",
+      "fh-144614695",
+      "t-inaugustoraclewasthesmallestaispenderitjustdoubledthespendin",
+      "fh-144614727",
+      "t-dowsp500nasdaqfuturesclimbovernightasoracleresultsliftsentim",
+      "fh-144614744",
+      "t-orclstockrisesovernightoraclereassuresonopenaiexposureanalys",
+      "fh-144614694",
+      "t-oraclesnextmovecouldrattlemorethanitsownstock",
+      "fh-144614692",
+      "t-asiastocksfallaschipmakersslideaiconcernsoutweighoraclebeat"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 15:26:00-05:00",
