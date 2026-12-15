@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797288570.556528,
+    "last_insider_check": 1797292271.9103389,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
-    "tg_offset": 538023495,
-    "last_volume_at": 1797290079.8748255,
+    "tg_offset": 538023496,
+    "last_volume_at": 1797293128.7807453,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797289205.8320177
+    "last_movers_at": 1797292813.7708483
   },
   "t_c27c6260da38": {
     "news": [
@@ -3801,7 +3801,7 @@
     ],
     "last_spike_bar": "2026-12-14 15:37:00-05:00",
     "last_spike_at": 1797280717.6660058,
-    "last_checked_bar": "2026-12-14 18:11:32-05:00",
+    "last_checked_bar": "2026-12-14 19:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -3847,7 +3847,7 @@
     ],
     "last_spike_bar": "2026-12-14 14:03:00-05:00",
     "last_spike_at": 1797275062.438691,
-    "last_checked_bar": "2026-12-14 18:05:41-05:00",
+    "last_checked_bar": "2026-12-14 19:00:52-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -3856,8 +3856,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144404171",
-      "fh-144400254",
       "fh-144403774",
       "fh-144403897",
       "fh-144404167",
@@ -4355,7 +4353,9 @@
       "fh-144607064",
       "t-coreweavejustfoundacheaperwaytofunditsaibuildout",
       "fh-144607304",
-      "t-2027techsectoroutlookthisisthetimetobuyai"
+      "t-2027techsectoroutlookthisisthetimetobuyai",
+      "fh-144607407",
+      "t-oraclessecondchanceatbecomingamajorcloudprovider"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4374,7 +4374,7 @@
     ],
     "last_spike_bar": "2026-12-14 13:00:00-05:00",
     "last_spike_at": 1797271295.8651457,
-    "last_checked_bar": "2026-12-14 18:11:45-05:00",
+    "last_checked_bar": "2026-12-14 19:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -4456,7 +4456,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 14:52:00-05:00",
     "last_spike_at": 1797278008.6801805,
-    "last_checked_bar": "2026-12-14 18:04:30-05:00",
+    "last_checked_bar": "2026-12-14 18:59:02-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -4542,7 +4542,7 @@
     ],
     "last_spike_bar": "2026-12-14 14:44:00-05:00",
     "last_spike_at": 1797277530.7200336,
-    "last_checked_bar": "2026-12-14 18:05:52-05:00",
+    "last_checked_bar": "2026-12-14 19:03:21-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -4552,16 +4552,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144480307",
-      "t-whythisanalystsaysoraclestockistoocheaptoignoreindecember202",
-      "fh-144478622",
-      "t-isglobantglobundervaluedfollowingitsnewaiserviceslaunch",
-      "fh-144478620",
-      "t-oracleorclstockseesmodestfairvaluecutasanalystsweighaidemand",
-      "fh-144482174",
-      "t-neocloudstocksfallafterhoursasnscaledelays45blnanthropicproj",
-      "fh-144495745",
-      "t-opinionoraclesrevenuegrowthwillapproach3540pertylerradkeitsc",
       "fh-144500032",
       "t-optionspricea15swinginoracleafterearningsthebiggestsince2011",
       "fh-144496480",
@@ -5051,12 +5041,22 @@
       "fh-144606912",
       "t-oraclefiscalq2earningssnapshot",
       "fh-144607228",
-      "t-whatoraclejusttoldusaboutthefateofai"
+      "t-whatoraclejusttoldusaboutthefateofai",
+      "fh-144607407",
+      "t-oraclessecondchanceatbecomingamajorcloudprovider",
+      "fh-144607392",
+      "t-mostactivesp500stocksintodaysussession",
+      "fh-144607397",
+      "t-sp500afterhoursgainerspostmarketmovers",
+      "fh-144607398",
+      "t-oraclenyseorclpostsstrongcloudgrowthandepsbeatasaiinfrastruc",
+      "fh-144607644",
+      "t-oraclebiggrowthversusgiganticcashburn"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 15:26:00-05:00",
     "last_spike_at": 1797280058.5166435,
-    "last_checked_bar": "2026-12-14 18:11:47-05:00",
+    "last_checked_bar": "2026-12-14 19:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": [
@@ -5352,12 +5352,14 @@
       "fh-144605774",
       "t-intelisdown4todayand16overthepastmontherasingpartofitsbig202",
       "fh-144606770",
-      "t-cathiewoodsarkbought11millionofamdlastweekwhilesellingnvidia"
+      "t-cathiewoodsarkbought11millionofamdlastweekwhilesellingnvidia",
+      "fh-144607392",
+      "t-mostactivesp500stocksintodaysussession"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 12:39:00-05:00",
     "last_spike_at": 1797270036.6983764,
-    "last_checked_bar": "2026-12-14 18:11:53-05:00",
+    "last_checked_bar": "2026-12-14 19:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -5474,7 +5476,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 09:40:00-05:00",
     "last_spike_at": 1797259313.4880629,
-    "last_checked_bar": "2026-12-14 17:21:00-05:00",
+    "last_checked_bar": "2026-12-14 18:17:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-14-post",
@@ -5680,7 +5682,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-14 18:11:46-05:00",
+    "last_checked_bar": "2026-12-14 19:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
