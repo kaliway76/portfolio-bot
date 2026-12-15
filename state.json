@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797346654.4146137,
+    "last_insider_check": 1797350350.0127695,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797347733.086441,
+    "last_volume_at": 1797350766.8215194,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797346807.321391
+    "last_movers_at": 1797350402.398945
   },
   "t_c27c6260da38": {
     "news": [
@@ -3766,7 +3766,9 @@
       "fh-144619413",
       "t-rocketlabsetsannuallaunchrecordwith100missionsuccess",
       "fh-144620769",
-      "t-canplanetlabsstockjump50"
+      "t-canplanetlabsstockjump50",
+      "fh-144622447",
+      "t-viasatdeepenseuropeanspacetieswithnewsatelliteconnectivityde"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3807,9 +3809,9 @@
       "Spice Adam C.|2026-12-02|2026-12-01|-3300|55.3942|S",
       "Ricupati Agostino|2026-12-04|2026-12-02|-655|57.1123|S"
     ],
-    "last_spike_bar": "2026-12-14 15:37:00-05:00",
-    "last_spike_at": 1797280717.6660058,
-    "last_checked_bar": "2026-12-15 10:14:00-05:00",
+    "last_spike_bar": "2026-12-15 10:41:00-05:00",
+    "last_spike_at": 1797349348.7840056,
+    "last_checked_bar": "2026-12-15 11:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -3857,7 +3859,7 @@
     ],
     "last_spike_bar": "2026-12-15 09:40:00-05:00",
     "last_spike_at": 1797345718.9760866,
-    "last_checked_bar": "2026-12-15 10:14:00-05:00",
+    "last_checked_bar": "2026-12-15 11:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -4384,7 +4386,7 @@
     ],
     "last_spike_bar": "2026-12-14 13:00:00-05:00",
     "last_spike_at": 1797271295.8651457,
-    "last_checked_bar": "2026-12-15 10:14:00-05:00",
+    "last_checked_bar": "2026-12-15 11:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -4476,7 +4478,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 14:52:00-05:00",
     "last_spike_at": 1797278008.6801805,
-    "last_checked_bar": "2026-12-15 10:14:00-05:00",
+    "last_checked_bar": "2026-12-15 11:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": [
@@ -4572,9 +4574,9 @@
       "Narayanadas Vivek|2026-12-09|2026-12-07|-224|19.26|S",
       "Narayanadas Vivek|2026-12-11|2026-12-09|-348|20.0278|S"
     ],
-    "last_spike_bar": "2026-12-15 10:12:00-05:00",
-    "last_spike_at": 1797347597.6335714,
-    "last_checked_bar": "2026-12-15 10:14:00-05:00",
+    "last_spike_bar": "2026-12-15 10:49:00-05:00",
+    "last_spike_at": 1797349821.1316247,
+    "last_checked_bar": "2026-12-15 11:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": [
@@ -5088,9 +5090,9 @@
       "t-whyisbroadcomstockgainingtuesday"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-15 10:01:00-05:00",
-    "last_spike_at": 1797346927.5482283,
-    "last_checked_bar": "2026-12-15 10:14:00-05:00",
+    "last_spike_bar": "2026-12-15 10:51:00-05:00",
+    "last_spike_at": 1797349954.797658,
+    "last_checked_bar": "2026-12-15 11:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": [
@@ -5409,7 +5411,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 12:39:00-05:00",
     "last_spike_at": 1797270036.6983764,
-    "last_checked_bar": "2026-12-15 10:14:00-05:00",
+    "last_checked_bar": "2026-12-15 11:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -5537,12 +5539,14 @@
       "fh-144621147",
       "t-margindebtplungedassemiconductorstockscrashedamidforcedselli",
       "fh-144621121",
-      "t-cantheeconomykeepdefyingthepessimists"
+      "t-cantheeconomykeepdefyingthepessimists",
+      "fh-144622635",
+      "t-usppifallsbutstickycorewilldolittletoplacatethehawks"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-15 10:14:00-05:00",
+    "last_checked_bar": "2026-12-15 11:04:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-15-pre",
@@ -5756,7 +5760,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-15 10:14:00-05:00",
+    "last_checked_bar": "2026-12-15 11:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
