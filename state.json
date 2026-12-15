@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797368547.140009,
+    "last_insider_check": 1797370347.2213023,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797369025.732281,
+    "last_volume_at": 1797372046.0473945,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797368412.2718437
+    "last_movers_at": 1797372010.223819
   },
   "t_c27c6260da38": {
     "news": [
@@ -3825,13 +3825,13 @@
     ],
     "last_spike_bar": "2026-12-15 14:40:00-05:00",
     "last_spike_at": 1797363680.9860587,
-    "last_checked_bar": "2026-12-15 16:08:00-05:00",
+    "last_checked_bar": "2026-12-15 16:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-post",
       "hit": []
     },
     "name": "Rocket",
-    "ext_move_at": 1797255522.0812936
+    "ext_move_at": 1797371192.2728722
   },
   "t_d4db71eecc1a": {
     "news": [
@@ -3877,7 +3877,7 @@
     ],
     "last_spike_bar": "2026-12-15 14:43:00-05:00",
     "last_spike_at": 1797363879.9746456,
-    "last_checked_bar": "2026-12-15 16:07:00-05:00",
+    "last_checked_bar": "2026-12-15 16:58:05-05:00",
     "ext_levels": {
       "key": "2026-12-15-post",
       "hit": []
@@ -4404,7 +4404,7 @@
     ],
     "last_spike_bar": "2026-12-15 14:19:00-05:00",
     "last_spike_at": 1797362448.379402,
-    "last_checked_bar": "2026-12-15 16:09:00-05:00",
+    "last_checked_bar": "2026-12-15 16:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-post",
       "hit": []
@@ -4496,7 +4496,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 15:26:00-05:00",
     "last_spike_at": 1797366424.0968223,
-    "last_checked_bar": "2026-12-15 16:08:54-05:00",
+    "last_checked_bar": "2026-12-15 16:59:35-05:00",
     "ext_levels": {
       "key": "2026-12-15-post",
       "hit": []
@@ -4592,7 +4592,7 @@
     ],
     "last_spike_bar": "2026-12-15 10:49:00-05:00",
     "last_spike_at": 1797349821.1316247,
-    "last_checked_bar": "2026-12-15 16:06:08-05:00",
+    "last_checked_bar": "2026-12-15 16:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-post",
       "hit": []
@@ -4602,10 +4602,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144590147",
-      "t-carislifesciencesand2otheraistockstowatch",
-      "fh-144590654",
-      "t-top3dividendstockstowatchindecember2026",
       "fh-144590169",
       "t-morganstanleyand2otheraustraliandividendstockstowatch",
       "fh-144593530",
@@ -5101,12 +5097,16 @@
       "fh-144624375",
       "t-stockmarkettodaydowsinks500pointsonhotinflationbiotechnameva",
       "fh-144624548",
-      "t-whyarmholdingsstockwasmovinghighertoday"
+      "t-whyarmholdingsstockwasmovinghighertoday",
+      "fh-144626438",
+      "t-headinthecloudaseverythingelsecontractsfororacle",
+      "fh-144626730",
+      "t-oraclepostq2noneedtobuythehypetobuythestock"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 15:15:00-05:00",
     "last_spike_at": 1797365812.500522,
-    "last_checked_bar": "2026-12-15 16:09:00-05:00",
+    "last_checked_bar": "2026-12-15 16:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-post",
       "hit": []
@@ -5454,7 +5454,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 14:23:00-05:00",
     "last_spike_at": 1797362649.0192182,
-    "last_checked_bar": "2026-12-15 16:09:00-05:00",
+    "last_checked_bar": "2026-12-15 16:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-post",
       "hit": []
@@ -5593,7 +5593,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-15 16:06:22-05:00",
+    "last_checked_bar": "2026-12-15 16:06:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-15-post",
@@ -5807,7 +5807,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-15 16:09:00-05:00",
+    "last_checked_bar": "2026-12-15 16:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-post",
       "hit": []
