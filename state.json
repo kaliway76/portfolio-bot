@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797314169.0474856,
+    "last_insider_check": 1797319307.6243472,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797314376.8310235,
+    "last_volume_at": 1797320480.9474564,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797314409.3574612
+    "last_movers_at": 1797319812.1403284
   },
   "t_c27c6260da38": {
     "news": [
@@ -3856,8 +3856,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144403774",
-      "fh-144403897",
       "fh-144404167",
       "fh-144404166",
       "fh-144403794",
@@ -4355,7 +4353,9 @@
       "fh-144607304",
       "t-2027techsectoroutlookthisisthetimetobuyai",
       "fh-144607407",
-      "t-oraclessecondchanceatbecomingamajorcloudprovider"
+      "t-oraclessecondchanceatbecomingamajorcloudprovider",
+      "fh-144615802",
+      "t-bigshortsteveeismanseesorclcaughtbetweenbigtechandneocloudsb"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4562,14 +4562,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144505324",
-      "t-procurementsoftwaremarketreportglobalforecast20262036featuri",
-      "fh-144505089",
-      "t-aftercoreweavehalvedin3monthsthiswallstreetanalystsaysitwill",
-      "fh-144506727",
-      "t-spacexseeslineofsightto10gwbloomenergyhas43gigawattsridingon",
-      "fh-144506474",
-      "t-oraclebeforeq2earningsshouldyoubuysellorholdthestock",
       "fh-144506470",
       "t-bankofamericaspotsfamiliardangerinbigtechspending",
       "fh-144507061",
@@ -5061,7 +5053,15 @@
       "fh-144614692",
       "t-asiastocksfallaschipmakersslideaiconcernsoutweighoraclebeat",
       "fh-144615679",
-      "t-oraclecorporationreportsfiscalsecondquarter2027financialresu"
+      "t-oraclecorporationreportsfiscalsecondquarter2027financialresu",
+      "fh-144615777",
+      "t-googleandmetastillneedoraclesgpusoraclecoceosayssharingthatk",
+      "fh-144615802",
+      "t-bigshortsteveeismanseesorclcaughtbetweenbigtechandneocloudsb",
+      "fh-144615801",
+      "t-oraclejustcrushedearningssowhyisntthestockhigher",
+      "fh-144615800",
+      "t-forecasttoppingrevenuefromoracleunabletoeaseaiconcerns"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 15:26:00-05:00",
@@ -5491,7 +5491,11 @@
       "fh-144614502",
       "t-householdnetworthq32026therealstory",
       "fh-144614803",
-      "t-cumberlandsmondaymemo"
+      "t-cumberlandsmondaymemo",
+      "fh-144615916",
+      "t-shortandlongtermfutureviewsweeklyblog971",
+      "fh-144616162",
+      "t-whykevinwarshisrighttoskiprateguidance"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 09:40:00-05:00",
