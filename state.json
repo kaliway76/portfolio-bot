@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797319307.6243472,
+    "last_insider_check": 1797322964.8109548,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797320480.9474564,
+    "last_volume_at": 1797323489.9867644,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797319812.1403284
+    "last_movers_at": 1797323403.013422
   },
   "t_c27c6260da38": {
     "news": [
@@ -3856,8 +3856,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144404167",
-      "fh-144404166",
       "fh-144403794",
       "fh-144403718",
       "fh-144403715",
@@ -4355,7 +4353,9 @@
       "fh-144607407",
       "t-oraclessecondchanceatbecomingamajorcloudprovider",
       "fh-144615802",
-      "t-bigshortsteveeismanseesorclcaughtbetweenbigtechandneocloudsb"
+      "t-bigshortsteveeismanseesorclcaughtbetweenbigtechandneocloudsb",
+      "fh-144616331",
+      "t-nbiscrwvsndkintctumbleover50inq4retailtraderssayaipullbackis"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4562,8 +4562,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144506470",
-      "t-bankofamericaspotsfamiliardangerinbigtechspending",
       "fh-144507061",
       "t-oracleq2earningspreviewapivotalquartertorectifythehighcredit",
       "fh-144506603",
@@ -5061,7 +5059,9 @@
       "fh-144615801",
       "t-oraclejustcrushedearningssowhyisntthestockhigher",
       "fh-144615800",
-      "t-forecasttoppingrevenuefromoracleunabletoeaseaiconcerns"
+      "t-forecasttoppingrevenuefromoracleunabletoeaseaiconcerns",
+      "fh-144616338",
+      "t-oraclesq2earningsbeatestimatesonenumberwentthewrongway"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 15:26:00-05:00",
@@ -5368,7 +5368,9 @@
       "fh-144605749",
       "t-oraclenvidiaanthropicbristolmyersboeingmetadjtandmorestockst",
       "fh-144610825",
-      "t-skhynixreportedlyplansachipplantinohioheresmytakeonmicronsto"
+      "t-skhynixreportedlyplansachipplantinohioheresmytakeonmicronsto",
+      "fh-144616331",
+      "t-nbiscrwvsndkintctumbleover50inq4retailtraderssayaipullbackis"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 12:39:00-05:00",
