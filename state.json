@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797310529.66507,
+    "last_insider_check": 1797314169.0474856,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797311375.591467,
+    "last_volume_at": 1797314376.8310235,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797310808.4746814
+    "last_movers_at": 1797314409.3574612
   },
   "t_c27c6260da38": {
     "news": [
@@ -4562,8 +4562,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144505062",
-      "t-cognitiveanalyticsglobalstrategicbusinessreport20262032awsgo",
       "fh-144505324",
       "t-procurementsoftwaremarketreportglobalforecast20262036featuri",
       "fh-144505089",
@@ -5061,7 +5059,9 @@
       "fh-144614694",
       "t-oraclesnextmovecouldrattlemorethanitsownstock",
       "fh-144614692",
-      "t-asiastocksfallaschipmakersslideaiconcernsoutweighoraclebeat"
+      "t-asiastocksfallaschipmakersslideaiconcernsoutweighoraclebeat",
+      "fh-144615679",
+      "t-oraclecorporationreportsfiscalsecondquarter2027financialresu"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 15:26:00-05:00",
