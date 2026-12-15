@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797295989.080984,
+    "last_insider_check": 1797297817.3555162,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797296188.3052237,
+    "last_volume_at": 1797299234.0973277,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797294615.3934793
+    "last_movers_at": 1797298206.2459497
   },
   "t_c27c6260da38": {
     "news": [
@@ -3801,7 +3801,7 @@
     ],
     "last_spike_bar": "2026-12-14 15:37:00-05:00",
     "last_spike_at": 1797280717.6660058,
-    "last_checked_bar": "2026-12-14 19:51:00-05:00",
+    "last_checked_bar": "2026-12-14 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -3847,7 +3847,7 @@
     ],
     "last_spike_bar": "2026-12-14 14:03:00-05:00",
     "last_spike_at": 1797275062.438691,
-    "last_checked_bar": "2026-12-14 19:53:10-05:00",
+    "last_checked_bar": "2026-12-14 19:53:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -4374,7 +4374,7 @@
     ],
     "last_spike_bar": "2026-12-14 13:00:00-05:00",
     "last_spike_at": 1797271295.8651457,
-    "last_checked_bar": "2026-12-14 19:54:00-05:00",
+    "last_checked_bar": "2026-12-14 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -4451,12 +4451,16 @@
       "fh-144577842",
       "t-nuscalefiresbackatromaniaoversubstantialriskitsstockisdown83",
       "fh-144577432",
-      "t-3nuclearenergystocksforaipowerafterxenergywinsusapproval"
+      "t-3nuclearenergystocksforaipowerafterxenergywinsusapproval",
+      "fh-144611970",
+      "t-oklostockslides20insixsessionsisitworthbuyingnow",
+      "fh-144611998",
+      "t-centrusenergydropped32inamonthevenasitwashittingthegastimeto"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 14:52:00-05:00",
     "last_spike_at": 1797278008.6801805,
-    "last_checked_bar": "2026-12-14 19:50:10-05:00",
+    "last_checked_bar": "2026-12-14 19:56:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -4542,7 +4546,7 @@
     ],
     "last_spike_bar": "2026-12-14 14:44:00-05:00",
     "last_spike_at": 1797277530.7200336,
-    "last_checked_bar": "2026-12-14 19:53:38-05:00",
+    "last_checked_bar": "2026-12-14 19:53:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -4552,26 +4556,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144502991",
-      "t-opinionimnotsureiputopenaiinthelikelysurvivorlistthatsabigpr",
-      "fh-144502754",
-      "t-intelsfoundrybleedswhileamdprints56marginswhoactuallysurvive",
-      "fh-144504151",
-      "t-oracleq2previewwallstreeteyes33revenuegrowthstockdown61fromh",
-      "fh-144504148",
-      "t-vpdefenseatoraclepostsoraclepalantirnatodianaandtaskforcemav",
-      "fh-144504147",
-      "t-oppenheimermaintainsoutperformonoraclelowerspricetargetto225",
-      "fh-144504146",
-      "t-oracles135billiondebtpilesparksaradicalideajimcramerisonboar",
-      "fh-144504145",
-      "t-jefferiesmaintainsbuyonoraclelowerspricetargetto225",
-      "fh-144504143",
-      "t-guggenheimreiteratesbuyonoraclemaintains400pricetarget",
-      "fh-144504544",
-      "t-softwareseparatingthewheatfromthechaffin2027",
-      "fh-144505019",
-      "t-umibenefitingfromtheaibuildoutandveryresistanttoinflation",
       "fh-144505330",
       "t-cerebrassinks13inaweekasopenaireportedlytrailsitsrevenuetarg",
       "fh-144505328",
@@ -5051,12 +5035,32 @@
       "fh-144607853",
       "t-oraclecorpq22027earningscallrecapoforclearningsstockforecast",
       "fh-144608694",
-      "t-oracleq2itsaiopportunityisbiggerthanitsfundingrisk"
+      "t-oracleq2itsaiopportunityisbiggerthanitsfundingrisk",
+      "fh-144610872",
+      "t-oraclecorporation2027q2resultsearningscallpresentation",
+      "fh-144610867",
+      "t-oraclecorporationorclq22027earningscalltranscript",
+      "fh-144607734",
+      "t-oracleearningssuggestitsmassiveaibetispayingoff",
+      "fh-144612171",
+      "t-77upsidefororaclemorganstanleythinkssoandhereshow",
+      "fh-144612170",
+      "t-orclparessomeafterhoursgainsonheavycapexrisingdebtcfowarnsma",
+      "fh-144612169",
+      "t-oraclejumps15ascloudrevenuesurges80positivecashflowforecast",
+      "fh-144612168",
+      "t-oraclethumbsitsnoseataibearssaysitsfullyfundedthrough2030for",
+      "fh-144610981",
+      "t-usstockfuturesadvanceaftertechlossesdentwallstoraclerises",
+      "fh-144612165",
+      "t-oraclesaiditimmediatelysoldmicrosoftsabandonedgpus",
+      "fh-144612164",
+      "t-whatoracleorclsaidonitsq2earningscall"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 15:26:00-05:00",
     "last_spike_at": 1797280058.5166435,
-    "last_checked_bar": "2026-12-14 19:55:00-05:00",
+    "last_checked_bar": "2026-12-14 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": [
@@ -5361,7 +5365,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-14 12:39:00-05:00",
     "last_spike_at": 1797270036.6983764,
-    "last_checked_bar": "2026-12-14 19:55:00-05:00",
+    "last_checked_bar": "2026-12-14 19:58:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
@@ -5473,7 +5477,9 @@
       "fh-144606349",
       "t-financialcrashin2027",
       "fh-144606477",
-      "t-thenextphaseoftheairevolution"
+      "t-thenextphaseoftheairevolution",
+      "fh-144610773",
+      "t-worldmarketswatchlistdecember142026"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 09:40:00-05:00",
@@ -5684,7 +5690,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-14 19:55:27-05:00",
+    "last_checked_bar": "2026-12-14 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-14-post",
       "hit": []
