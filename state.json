@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797333933.5391574,
+    "last_insider_check": 1797337561.7119808,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797335619.3927932,
+    "last_volume_at": 1797338676.5285463,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797334207.2904348
+    "last_movers_at": 1797337804.7333734
   },
   "t_c27c6260da38": {
     "news": [
@@ -3805,7 +3805,7 @@
     ],
     "last_spike_bar": "2026-12-14 15:37:00-05:00",
     "last_spike_at": 1797280717.6660058,
-    "last_checked_bar": "2026-12-15 06:48:00-05:00",
+    "last_checked_bar": "2026-12-15 07:43:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -3851,7 +3851,7 @@
     ],
     "last_spike_bar": "2026-12-14 14:03:00-05:00",
     "last_spike_at": 1797275062.438691,
-    "last_checked_bar": "2026-12-15 06:49:51-05:00",
+    "last_checked_bar": "2026-12-15 07:43:01-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -4378,7 +4378,7 @@
     ],
     "last_spike_bar": "2026-12-14 13:00:00-05:00",
     "last_spike_at": 1797271295.8651457,
-    "last_checked_bar": "2026-12-15 06:50:24-05:00",
+    "last_checked_bar": "2026-12-15 07:43:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -4459,12 +4459,16 @@
       "fh-144611970",
       "t-oklostockslides20insixsessionsisitworthbuyingnow",
       "fh-144611998",
-      "t-centrusenergydropped32inamonthevenasitwashittingthegastimeto"
+      "t-centrusenergydropped32inamonthevenasitwashittingthegastimeto",
+      "fh-144617543",
+      "t-shouldyousellnuscalestockforthetaxlossbefore2026ends",
+      "fh-144617542",
+      "t-whyisnuscalepowerstockfallingtoday"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 14:52:00-05:00",
     "last_spike_at": 1797278008.6801805,
-    "last_checked_bar": "2026-12-15 06:50:45-05:00",
+    "last_checked_bar": "2026-12-15 07:41:05-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -4528,7 +4532,9 @@
       "fh-144611970",
       "t-oklostockslides20insixsessionsisitworthbuyingnow",
       "fh-144611998",
-      "t-centrusenergydropped32inamonthevenasitwashittingthegastimeto"
+      "t-centrusenergydropped32inamonthevenasitwashittingthegastimeto",
+      "fh-144617942",
+      "t-bwxtechnologiesisdown26in2026itsceosaysthepricedoesntreflect"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4556,7 +4562,7 @@
     ],
     "last_spike_bar": "2026-12-14 14:44:00-05:00",
     "last_spike_at": 1797277530.7200336,
-    "last_checked_bar": "2026-12-15 06:52:07-05:00",
+    "last_checked_bar": "2026-12-15 07:43:21-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -4566,32 +4572,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144509027",
-      "t-howthefedjustcrushedthestockmarket",
-      "fh-144509081",
-      "t-12102026fedhikesaifinancingcyberfearsdrive3weeklyslide",
-      "fh-144509045",
-      "t-bloomenergysinks7asnvidiawarnsaibuildersfacetroublesecuringl",
-      "fh-144510162",
-      "t-anotheranalystjustcuttheiroraclestockpricetargetthistimeby15",
-      "fh-144510163",
-      "t-planetlabspbcplsurpassesq3earningsandrevenueestimates",
-      "fh-144511929",
-      "t-fromrotationtoliquidation",
-      "fh-144516332",
-      "t-guggenheims400targetsaysoraclesselloffwenttoofar",
-      "fh-144516331",
-      "t-orclstocknear3yearlowcustomerconcentrationriskisrealsayanaly",
-      "fh-144518723",
-      "t-largecapgrowthoutlookpositioningforstabilization",
-      "fh-144528526",
-      "t-microsoftisdown8inayearisittimetosellorloadup",
-      "fh-144533663",
-      "t-debtfundedaibuildoutismuchmoresensitivetointerestratehikespe",
-      "fh-144536159",
-      "t-everyopenaiwobbleultimatelydoeshitsharesoforacleperdavidfabe",
-      "fh-144532645",
-      "t-3topinsiderstockstowatchwithupto87earningsgrowth",
       "fh-144533857",
       "t-stockfuturesfallasaispendingconcernsrattlemarketspanworclgme",
       "fh-144536022",
@@ -5065,12 +5045,38 @@
       "fh-144616783",
       "t-oraclecloudsalesjumpppiaheadbitcoindropswhatsmovingmarkets",
       "fh-144616831",
-      "t-oraclescreditratingtofallbelowinvestmentgradecryptobettorswa"
+      "t-oraclescreditratingtofallbelowinvestmentgradecryptobettorswa",
+      "fh-144617323",
+      "t-stockssettoreboundafteroracleeasesaijitters",
+      "fh-144617439",
+      "t-oracleintroducesoracleclouduniversalcreditstohelpcustomersac",
+      "fh-144617319",
+      "t-usstockfuturesriseafteroracleearningsbeatasinvestorsawaitinf",
+      "fh-144617437",
+      "t-oraclejustburned24billioninonequartera61yearoldwhobought1000",
+      "fh-144617313",
+      "t-stockfuturesriseaheadofppidatanvdaorclaznzecinfocus",
+      "fh-144617339",
+      "t-oraclesaiboomcomeswitha244billioncashflownightmare",
+      "fh-144617434",
+      "t-5thingsoraclerevealedonitsq2earningscall",
+      "fh-144617338",
+      "t-oracleorclbeatsonaicloudasthevaluationdebategetsharder",
+      "fh-144617432",
+      "t-whyisoraclestockrallyingtoday",
+      "fh-144617335",
+      "t-oraclestockjumpsafterearningsbeatascloudrevenueexplodes80",
+      "fh-144617441",
+      "t-commerzbanksaystreasuriessoftenusequityfutureshigheroilprice",
+      "fh-144617612",
+      "t-orclstockcouldmorethandoublecitisayscitingoraclesexecutiondi",
+      "fh-144617611",
+      "t-oraclesblockbusterearningsrevealonetroublingdetail"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 15:26:00-05:00",
     "last_spike_at": 1797280058.5166435,
-    "last_checked_bar": "2026-12-15 06:52:00-05:00",
+    "last_checked_bar": "2026-12-15 07:43:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": [
@@ -5375,12 +5381,16 @@
       "fh-144616331",
       "t-nbiscrwvsndkintctumbleover50inq4retailtraderssayaipullbackis",
       "fh-144616772",
-      "t-marketchatterinteljoinstorayengineeringintacklingchippackagi"
+      "t-marketchatterinteljoinstorayengineeringintacklingchippackagi",
+      "fh-144617294",
+      "t-applevsintelasaistocksfacegrowingscrutinywhichtechgiantoffer",
+      "fh-144617334",
+      "t-broadcomandmicronleadwallstreetsaichippicksas2027risksbuild"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-14 12:39:00-05:00",
     "last_spike_at": 1797270036.6983764,
-    "last_checked_bar": "2026-12-15 06:51:00-05:00",
+    "last_checked_bar": "2026-12-15 07:43:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
@@ -5710,12 +5720,14 @@
       "fh-144604523",
       "t-dellisundervaluedat885xpehereswhyyoushouldbuythestock",
       "fh-144616774",
-      "t-marketchatteralibabaexecutivesfirmaccessedrestrictednvidiaho"
+      "t-marketchatteralibabaexecutivesfirmaccessedrestrictednvidiaho",
+      "fh-144617309",
+      "t-afirmtiedtoanalibabaexecutiverentedrestrictednvidiachipswhat"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-15 06:50:22-05:00",
+    "last_checked_bar": "2026-12-15 07:43:00-05:00",
     "ext_levels": {
       "key": "2026-12-15-pre",
       "hit": []
