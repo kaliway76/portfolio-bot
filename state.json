@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797421935.9066403,
+    "last_insider_check": 1797425635.9266021,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797423709.8924546,
+    "last_volume_at": 1797426765.5859816,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797422410.6812575
+    "last_movers_at": 1797426011.412448
   },
   "t_c27c6260da38": {
     "news": [
@@ -3835,7 +3835,7 @@
     ],
     "last_spike_bar": "2026-12-15 14:40:00-05:00",
     "last_spike_at": 1797363680.9860587,
-    "last_checked_bar": "2026-12-16 07:20:00-05:00",
+    "last_checked_bar": "2026-12-16 08:11:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
@@ -3880,14 +3880,16 @@
       "fh-144622728",
       "t-hyperautomationmarketforecasttogrowfrom1691billion2026to3940",
       "fh-144624691",
-      "t-datadogvsuipathwhichstockisabetterbuyfor2027"
+      "t-datadogvsuipathwhichstockisabetterbuyfor2027",
+      "fh-144639348",
+      "t-canpathstockbounce30afterthisdrop"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
     "last_spike_bar": "2026-12-15 14:43:00-05:00",
     "last_spike_at": 1797363879.9746456,
-    "last_checked_bar": "2026-12-16 07:19:54-05:00",
+    "last_checked_bar": "2026-12-16 07:54:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
@@ -4415,11 +4417,12 @@
     ],
     "last_spike_bar": "2026-12-15 14:19:00-05:00",
     "last_spike_at": 1797362448.379402,
-    "last_checked_bar": "2026-12-16 07:19:00-05:00",
+    "last_checked_bar": "2026-12-16 08:11:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": [
-        "3"
+        "3",
+        "5"
       ]
     },
     "name": "CoreWeave",
@@ -4517,7 +4520,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 15:26:00-05:00",
     "last_spike_at": 1797366424.0968223,
-    "last_checked_bar": "2026-12-16 07:19:24-05:00",
+    "last_checked_bar": "2026-12-16 08:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
@@ -4627,7 +4630,7 @@
     ],
     "last_spike_bar": "2026-12-15 10:49:00-05:00",
     "last_spike_at": 1797349821.1316247,
-    "last_checked_bar": "2026-12-16 07:17:31-05:00",
+    "last_checked_bar": "2026-12-16 08:09:49-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
@@ -4637,52 +4640,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144603162",
-      "t-stocksreboundaheadofbusyweekanthropicseesnewwaveofbuyratings",
-      "fh-144601350",
-      "t-oraclestockisdown50earningscouldshowwhetheritsmassiveaibetis",
-      "fh-144603280",
-      "t-stockmarkettodaydowupanthropicreverseshighertelecomsoftwares",
-      "fh-144603161",
-      "t-oraclemovesaheadofearningsanthropicsharesedgelowerstockmover",
-      "fh-144604418",
-      "t-oraclesettoreportearningsafterthebellinvestorsarenervousabou",
-      "fh-144604772",
-      "t-techpropelsstockshighertokickoffbusyweek",
-      "fh-144603434",
-      "t-oracleondeckstockralliesaheadofearnings",
-      "fh-144604771",
-      "t-oraclefacescrucialearningstestafter50stockslide",
-      "fh-144604770",
-      "t-weekaheadwallstreetfacesanothertestasaijittersretailsalesand",
-      "fh-144604777",
-      "t-salesforceisnowthecheapeststockinitspeergroupisittimetobuy",
-      "fh-144605378",
-      "t-alookintotheaitradethisweekwithoracleandmicronearningsreport",
-      "fh-144604555",
-      "t-nowisovervaluedat1592xpebuysellorholdthestock",
-      "fh-144604552",
-      "t-intuitscalesmidmarketbusinesscanstrongmomentumlast",
-      "fh-144604549",
-      "t-nebiusrises2ascoreweavesinvestmentgrade43billionloaneasesneo",
-      "fh-144604769",
-      "t-whyimbuyingoraclewhileotherssell",
-      "fh-144604768",
-      "t-oraclestocktradersmakesurprisingbetsbeforeearnings",
-      "fh-144604559",
-      "t-stockmarketmiddaydec14marketsedgehigherastechsteadiesoracleg",
-      "fh-144604766",
-      "t-oraclestocksjump618hoursbeforeitsmakeorbreakaicloudreport",
-      "fh-144605787",
-      "t-3reasonsforaioptimismagentsinflationproductivity",
-      "fh-144604655",
-      "t-stockmarkettodaydowturnslowerasboeingdivesthistoppickclearse",
-      "fh-144605058",
-      "t-theaiboomrunsonborrowedmoneyandthisweekshowswhetherthebillsg",
-      "fh-144605898",
-      "t-updateusequityindexesretreatinmiddaytrading",
-      "fh-144605749",
-      "t-oraclenvidiaanthropicbristolmyersboeingmetadjtandmorestockst",
       "fh-144605750",
       "t-oraclefacesabrutalyearassharestumble49danivessoundsthealarm",
       "fh-144605895",
@@ -5136,12 +5093,58 @@
       "fh-144603148",
       "t-businessapplicationsanddevelopmentmarketforecasttogrowfrom56",
       "fh-144603364",
-      "t-down30isittimetobuythebankofamericastockdip"
+      "t-down30isittimetobuythebankofamericastockdip",
+      "fh-144603146",
+      "t-oraclemicronanthropicbristolmyersboeingandmorestocksthatexpl",
+      "fh-144603162",
+      "t-stocksreboundaheadofbusyweekanthropicseesnewwaveofbuyratings",
+      "fh-144601350",
+      "t-oraclestockisdown50earningscouldshowwhetheritsmassiveaibetis",
+      "fh-144603280",
+      "t-stockmarkettodaydowupanthropicreverseshighertelecomsoftwares",
+      "fh-144603161",
+      "t-oraclemovesaheadofearningsanthropicsharesedgelowerstockmover",
+      "fh-144639526",
+      "t-thedowwipesoutits2026gainashotcoreinflationovershadowsoracle",
+      "fh-144604772",
+      "t-techpropelsstockshighertokickoffbusyweek",
+      "fh-144603434",
+      "t-oracleondeckstockralliesaheadofearnings",
+      "fh-144604771",
+      "t-oraclefacescrucialearningstestafter50stockslide",
+      "fh-144604770",
+      "t-weekaheadwallstreetfacesanothertestasaijittersretailsalesand",
+      "fh-144604777",
+      "t-salesforceisnowthecheapeststockinitspeergroupisittimetobuy",
+      "fh-144639630",
+      "t-oraclethe63billionreinvestmenttestbehinditsearningsbeat",
+      "fh-144604555",
+      "t-nowisovervaluedat1592xpebuysellorholdthestock",
+      "fh-144604552",
+      "t-intuitscalesmidmarketbusinesscanstrongmomentumlast",
+      "fh-144604549",
+      "t-nebiusrises2ascoreweavesinvestmentgrade43billionloaneasesneo",
+      "fh-144604769",
+      "t-whyimbuyingoraclewhileotherssell",
+      "fh-144604768",
+      "t-oraclestocktradersmakesurprisingbetsbeforeearnings",
+      "fh-144604559",
+      "t-stockmarketmiddaydec14marketsedgehigherastechsteadiesoracleg",
+      "fh-144604766",
+      "t-oraclestocksjump618hoursbeforeitsmakeorbreakaicloudreport",
+      "fh-144605787",
+      "t-3reasonsforaioptimismagentsinflationproductivity",
+      "fh-144604655",
+      "t-stockmarkettodaydowturnslowerasboeingdivesthistoppickclearse",
+      "fh-144605058",
+      "t-theaiboomrunsonborrowedmoneyandthisweekshowswhetherthebillsg",
+      "fh-144605898",
+      "t-updateusequityindexesretreatinmiddaytrading"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 15:15:00-05:00",
     "last_spike_at": 1797365812.500522,
-    "last_checked_bar": "2026-12-16 07:20:00-05:00",
+    "last_checked_bar": "2026-12-16 08:11:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
@@ -5503,7 +5506,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 14:23:00-05:00",
     "last_spike_at": 1797362649.0192182,
-    "last_checked_bar": "2026-12-16 07:20:00-05:00",
+    "last_checked_bar": "2026-12-16 08:11:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": [
@@ -5643,12 +5646,14 @@
       "fh-144638033",
       "t-differentbubblesameresults",
       "fh-144638543",
-      "t-theoutlookforsp500dividendsindecember2026"
+      "t-theoutlookforsp500dividendsindecember2026",
+      "fh-144639400",
+      "t-arepeatcouldbeinstorefortheglobaleconomyin2027"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-16 07:01:00-05:00",
+    "last_checked_bar": "2026-12-16 07:45:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-16-pre",
@@ -5866,10 +5871,12 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-16 07:20:00-05:00",
+    "last_checked_bar": "2026-12-16 08:11:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
-      "hit": []
+      "hit": [
+        "3"
+      ]
     },
     "ext_move_at": 1796853745.320858,
     "name": "Super"
