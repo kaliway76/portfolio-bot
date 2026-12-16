@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797397799.8450692,
+    "last_insider_check": 1797401433.2505145,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797399463.3520255,
+    "last_volume_at": 1797402498.4141123,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797399004.8043633
+    "last_movers_at": 1797400803.4034696
   },
   "t_c27c6260da38": {
     "news": [
@@ -3897,8 +3897,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144463287",
-      "t-rosenblattmaintainsbuyoncoreweavelowerspricetargetto130",
       "fh-144463360",
       "t-coreweavetheworstoftheneoclouds",
       "fh-144463548",
@@ -4396,7 +4394,9 @@
       "fh-144634225",
       "t-coreweavejustgotkickedoutofthenasdaq100whilenebiussurvivedel",
       "fh-144634226",
-      "t-dearcoreweavestockfansmarkyourcalendarsfordecember21"
+      "t-dearcoreweavestockfansmarkyourcalendarsfordecember21",
+      "fh-144635522",
+      "t-coreweaveisabouttobedroppedfromthenasdaq100hereswhereistando"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4635,16 +4635,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144601367",
-      "t-equityfuturesmostlyhigherasinvestorsassessaitradeawaitcommer",
-      "fh-144601444",
-      "t-usequityfuturesriseslightlyprebellastradersassesslastweeksai",
-      "fh-144601443",
-      "t-stockmarkettodaydowrisesbutanthropictumblesaheadoffirmsipolo",
-      "fh-144601346",
-      "t-oraclequietlyinstalleditshardwareinside69awsazureandgoogleda",
-      "fh-144601447",
-      "t-updateusequityfuturesriseslightlyprebellastradersassesslastw",
       "fh-144601536",
       "t-skyharbourcompletes40mhangarcampusatbradleyairportnyseconten",
       "fh-144627570",
@@ -5134,7 +5124,17 @@
       "fh-144634151",
       "t-dowjonesfuturesrisetechsjumpafterdownvidiahitnewlowsanthropi",
       "fh-144634339",
-      "t-oraclejumps10onearnings"
+      "t-oraclejumps10onearnings",
+      "fh-144634628",
+      "t-whybnpanalystsloveoraclestockafterearnings",
+      "fh-144634727",
+      "t-dowjonesfuturestechssignalanotherstrongopenafterdownvidiahit",
+      "fh-144637424",
+      "t-whatoraclebearssawbeforethefall",
+      "fh-144637426",
+      "t-cerebrassystemscbrssoars7thistechgiantmayholdthereason",
+      "fh-144637423",
+      "t-oracleorclgets10boostwhatfueledtherally"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 15:15:00-05:00",
