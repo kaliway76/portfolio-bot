@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797395979.622436,
+    "last_insider_check": 1797397799.8450692,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797396428.6528788,
+    "last_volume_at": 1797399463.3520255,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797395409.667906
+    "last_movers_at": 1797399004.8043633
   },
   "t_c27c6260da38": {
     "news": [
@@ -4635,8 +4635,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144601347",
-      "t-danivessaysorclstockfaceswhiteknuckleearningsmomentoraclemay",
       "fh-144601367",
       "t-equityfuturesmostlyhigherasinvestorsassessaitradeawaitcommer",
       "fh-144601444",
@@ -5134,7 +5132,9 @@
       "fh-144629283",
       "t-dowjonesfuturesfallafterdownvidiahitnewlowsanthropicspacexcl",
       "fh-144634151",
-      "t-dowjonesfuturesrisetechsjumpafterdownvidiahitnewlowsanthropi"
+      "t-dowjonesfuturesrisetechsjumpafterdownvidiahitnewlowsanthropi",
+      "fh-144634339",
+      "t-oraclejumps10onearnings"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 15:15:00-05:00",
