@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797383117.4988227,
+    "last_insider_check": 1797386761.271947,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797384189.3297145,
+    "last_volume_at": 1797387282.0069606,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797382800.966657
+    "last_movers_at": 1797386403.9423084
   },
   "t_c27c6260da38": {
     "news": [
@@ -4625,16 +4625,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144601532",
-      "t-oraclesmakeorbreakmomentcanearningssaveitsstockandtheaitrade",
-      "fh-144601531",
-      "t-shouldyouholdoraclestockthroughitsreport",
-      "fh-144601384",
-      "t-aistocksseekasantarallybitcointriestostayinthegreenanthropic",
-      "fh-144601530",
-      "t-usfuturesadvancepremarketmondayasaistocksstabilizeinvestorsb",
-      "fh-144601368",
-      "t-oraclemicronandthekeyhurdlesthreateningasantarally",
       "fh-144601539",
       "t-5thingsinvestorsneedtoknowaboutmondaysmarkets",
       "fh-144601347",
@@ -5124,7 +5114,17 @@
       "fh-144625838",
       "t-oraclesharesjump9asaifundingconcernsease",
       "fh-144627455",
-      "t-amdbuybefore2027"
+      "t-amdbuybefore2027",
+      "fh-144632936",
+      "t-oracleassuresinvestorsitsborrowingdaysareover",
+      "fh-144632934",
+      "t-oracleholderspayaboutthesamemultiplefor30growthinsteadof3per",
+      "fh-144631077",
+      "t-whatisalphabetgooglsignalingwithitsnewaiinfrastructurepartne",
+      "fh-144632295",
+      "t-reviewpreviewwipedout",
+      "fh-144629283",
+      "t-dowjonesfuturesfallafterdownvidiahitnewlowsanthropicspacexcl"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 15:15:00-05:00",
@@ -5622,7 +5622,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-15 19:55:05-05:00",
+    "last_checked_bar": "2026-12-15 19:55:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-15-post",
