@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797392278.4273095,
+    "last_insider_check": 1797395979.622436,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797393357.607113,
+    "last_volume_at": 1797396428.6528788,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797391812.5115347
+    "last_movers_at": 1797395409.667906
   },
   "t_c27c6260da38": {
     "news": [
@@ -3897,10 +3897,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144457935",
-      "t-topvcyoucanberightaboutaiandstillpaythewrongpriceoracleholde",
-      "fh-144463288",
-      "t-adamagedjensenisstillbetterdaniveswarnsnvidiaceosoddscouldfa",
       "fh-144463287",
       "t-rosenblattmaintainsbuyoncoreweavelowerspricetargetto130",
       "fh-144463360",
@@ -4396,7 +4392,11 @@
       "fh-144626955",
       "t-stockmarkettodaydowwipesout2026gainsasnvidiasharesdroponmore",
       "fh-144633334",
-      "t-keybancs27targetsaysapplieddigitalsselloffwenttoofar"
+      "t-keybancs27targetsaysapplieddigitalsselloffwenttoofar",
+      "fh-144634225",
+      "t-coreweavejustgotkickedoutofthenasdaq100whilenebiussurvivedel",
+      "fh-144634226",
+      "t-dearcoreweavestockfansmarkyourcalendarsfordecember21"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4635,8 +4635,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144601539",
-      "t-5thingsinvestorsneedtoknowaboutmondaysmarkets",
       "fh-144601347",
       "t-danivessaysorclstockfaceswhiteknuckleearningsmomentoraclemay",
       "fh-144601367",
@@ -5134,7 +5132,9 @@
       "fh-144632295",
       "t-reviewpreviewwipedout",
       "fh-144629283",
-      "t-dowjonesfuturesfallafterdownvidiahitnewlowsanthropicspacexcl"
+      "t-dowjonesfuturesfallafterdownvidiahitnewlowsanthropicspacexcl",
+      "fh-144634151",
+      "t-dowjonesfuturesrisetechsjumpafterdownvidiahitnewlowsanthropi"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 15:15:00-05:00",
@@ -5488,7 +5488,9 @@
       "fh-144627455",
       "t-amdbuybefore2027",
       "fh-144627578",
-      "t-mostactivesp500stocksondec152026nvidiaoracleandsandisklead"
+      "t-mostactivesp500stocksondec152026nvidiaoracleandsandisklead",
+      "fh-144634181",
+      "t-whysomeinvestorsshouldconsiderbuyingintelstockhere"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 14:23:00-05:00",
