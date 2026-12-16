@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797410515.333631,
+    "last_insider_check": 1797416505.3825853,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797411551.746303,
+    "last_volume_at": 1797417677.9808416,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797411601.3750234
+    "last_movers_at": 1797417007.6766114
   },
   "t_c27c6260da38": {
     "news": [
@@ -3835,9 +3835,9 @@
     ],
     "last_spike_bar": "2026-12-15 14:40:00-05:00",
     "last_spike_at": 1797363680.9860587,
-    "last_checked_bar": "2026-12-15 19:59:00-05:00",
+    "last_checked_bar": "2026-12-16 05:39:57-05:00",
     "ext_levels": {
-      "key": "2026-12-15-post",
+      "key": "2026-12-16-pre",
       "hit": []
     },
     "name": "Rocket",
@@ -3887,9 +3887,9 @@
     ],
     "last_spike_bar": "2026-12-15 14:43:00-05:00",
     "last_spike_at": 1797363879.9746456,
-    "last_checked_bar": "2026-12-15 19:58:00-05:00",
+    "last_checked_bar": "2026-12-16 05:35:40-05:00",
     "ext_levels": {
-      "key": "2026-12-15-post",
+      "key": "2026-12-16-pre",
       "hit": []
     },
     "name": "UiPath",
@@ -4415,10 +4415,12 @@
     ],
     "last_spike_bar": "2026-12-15 14:19:00-05:00",
     "last_spike_at": 1797362448.379402,
-    "last_checked_bar": "2026-12-15 19:59:00-05:00",
+    "last_checked_bar": "2026-12-16 05:40:10-05:00",
     "ext_levels": {
-      "key": "2026-12-15-post",
-      "hit": []
+      "key": "2026-12-16-pre",
+      "hit": [
+        "3"
+      ]
     },
     "name": "CoreWeave",
     "ext_move_at": 1796984799.8931143
@@ -4515,9 +4517,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 15:26:00-05:00",
     "last_spike_at": 1797366424.0968223,
-    "last_checked_bar": "2026-12-15 19:59:00-05:00",
+    "last_checked_bar": "2026-12-16 05:36:22-05:00",
     "ext_levels": {
-      "key": "2026-12-15-post",
+      "key": "2026-12-16-pre",
       "hit": []
     },
     "name": "Nuscale",
@@ -4625,9 +4627,9 @@
     ],
     "last_spike_bar": "2026-12-15 10:49:00-05:00",
     "last_spike_at": 1797349821.1316247,
-    "last_checked_bar": "2026-12-15 19:59:00-05:00",
+    "last_checked_bar": "2026-12-16 05:39:13-05:00",
     "ext_levels": {
-      "key": "2026-12-15-post",
+      "key": "2026-12-16-pre",
       "hit": []
     },
     "ext_move_at": 1797282172.632878,
@@ -4635,26 +4637,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144601536",
-      "t-skyharbourcompletes40mhangarcampusatbradleyairportnyseconten",
-      "fh-144627570",
-      "t-sp500slipsintocorrectionterritoryasoracleorcltriestocalmthea",
-      "fh-144627574",
-      "t-sp500topmoversfordec15oracleleadsgainerscoinbaseleadsdecline",
-      "fh-144627577",
-      "t-mostactiveusstocksfordec152026widepricemovesacrosssmallcapsn",
-      "fh-144627578",
-      "t-mostactivesp500stocksondec152026nvidiaoracleandsandisklead",
-      "fh-144627580",
-      "t-sp500topmoversfordec152026oracleleadsgainerspfizerleadsloser",
-      "fh-144603444",
-      "t-anthropicisnearitshighasitslockupendscitiseesanother52",
-      "fh-144601364",
-      "t-futuresriseaftertheworstdecemberstartsincethe1980s",
-      "fh-144603180",
-      "t-goldmanseesawsearningabout126billionby202841billionfromaitha",
-      "fh-144603442",
-      "t-dowjonesnasdaqsp500previewunsettledinvestorseyemicronoracler",
       "fh-144603143",
       "t-stockmarkettodaydowsp500andnasdaqinfocusattheopeningbell",
       "fh-144603440",
@@ -5134,14 +5116,34 @@
       "fh-144637426",
       "t-cerebrassystemscbrssoars7thistechgiantmayholdthereason",
       "fh-144637423",
-      "t-oracleorclgets10boostwhatfueledtherally"
+      "t-oracleorclgets10boostwhatfueledtherally",
+      "fh-144638195",
+      "t-sellingaibecauseofdemocrattaxhikesisabsurd",
+      "fh-144638444",
+      "t-oraclesceoseesahigherdemandenvironmentthaneverascloudinfrast",
+      "fh-144638467",
+      "t-jimchanosbashesoraclesproformaaccountingtocapexitscashflowsa",
+      "fh-144638392",
+      "t-zacksinvestmentideasfeaturehighlightsanthropicgooglemetamicr",
+      "fh-144638391",
+      "t-amzngooglorclothercloudstocksinfocusaspentagonreportedlyseek",
+      "fh-144627570",
+      "t-sp500slipsintocorrectionterritoryasoracleorcltriestocalmthea",
+      "fh-144627574",
+      "t-sp500topmoversfordec15oracleleadsgainerscoinbaseleadsdecline",
+      "fh-144627577",
+      "t-mostactiveusstocksfordec152026widepricemovesacrosssmallcapsn",
+      "fh-144627578",
+      "t-mostactivesp500stocksondec152026nvidiaoracleandsandisklead",
+      "fh-144627580",
+      "t-sp500topmoversfordec152026oracleleadsgainerspfizerleadsloser"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 15:15:00-05:00",
     "last_spike_at": 1797365812.500522,
-    "last_checked_bar": "2026-12-15 19:59:00-05:00",
+    "last_checked_bar": "2026-12-16 05:39:21-05:00",
     "ext_levels": {
-      "key": "2026-12-15-post",
+      "key": "2026-12-16-pre",
       "hit": []
     },
     "name": "Oracle",
@@ -5499,9 +5501,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 14:23:00-05:00",
     "last_spike_at": 1797362649.0192182,
-    "last_checked_bar": "2026-12-15 19:59:00-05:00",
+    "last_checked_bar": "2026-12-16 05:39:00-05:00",
     "ext_levels": {
-      "key": "2026-12-15-post",
+      "key": "2026-12-16-pre",
       "hit": []
     },
     "name": "Intel",
@@ -5635,7 +5637,9 @@
       "fh-144626197",
       "t-ayearofsurpriseswhat2026taughtinvestorsaboutresilience",
       "fh-144638033",
-      "t-differentbubblesameresults"
+      "t-differentbubblesameresults",
+      "fh-144638543",
+      "t-theoutlookforsp500dividendsindecember2026"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
@@ -5643,7 +5647,7 @@
     "last_checked_bar": "2026-12-15 19:55:00-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-15-post",
+      "key": "2026-12-16-pre",
       "hit": []
     }
   },
@@ -5849,14 +5853,16 @@
       "fh-144620616",
       "t-supermicrocomputerincsmciisattractinginvestorattentionhereis",
       "fh-144620615",
-      "t-whatisthebiggestthreattoyoursupermicrostock"
+      "t-whatisthebiggestthreattoyoursupermicrostock",
+      "fh-144638544",
+      "t-supermicroitalldependsonnvidia"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-15 19:59:00-05:00",
+    "last_checked_bar": "2026-12-16 05:39:44-05:00",
     "ext_levels": {
-      "key": "2026-12-15-post",
+      "key": "2026-12-16-pre",
       "hit": []
     },
     "ext_move_at": 1796853745.320858,
