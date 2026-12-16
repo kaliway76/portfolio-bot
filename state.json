@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797420131.8615935,
+    "last_insider_check": 1797421935.9066403,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797420670.1779318,
+    "last_volume_at": 1797423709.8924546,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797420603.1639843
+    "last_movers_at": 1797422410.6812575
   },
   "t_c27c6260da38": {
     "news": [
@@ -3835,7 +3835,7 @@
     ],
     "last_spike_bar": "2026-12-15 14:40:00-05:00",
     "last_spike_at": 1797363680.9860587,
-    "last_checked_bar": "2026-12-16 06:29:38-05:00",
+    "last_checked_bar": "2026-12-16 07:20:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
@@ -3887,7 +3887,7 @@
     ],
     "last_spike_bar": "2026-12-15 14:43:00-05:00",
     "last_spike_at": 1797363879.9746456,
-    "last_checked_bar": "2026-12-16 05:38:00-05:00",
+    "last_checked_bar": "2026-12-16 07:19:54-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
@@ -4415,7 +4415,7 @@
     ],
     "last_spike_bar": "2026-12-15 14:19:00-05:00",
     "last_spike_at": 1797362448.379402,
-    "last_checked_bar": "2026-12-16 06:29:00-05:00",
+    "last_checked_bar": "2026-12-16 07:19:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": [
@@ -4517,7 +4517,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 15:26:00-05:00",
     "last_spike_at": 1797366424.0968223,
-    "last_checked_bar": "2026-12-16 06:15:04-05:00",
+    "last_checked_bar": "2026-12-16 07:19:24-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
@@ -4627,7 +4627,7 @@
     ],
     "last_spike_bar": "2026-12-15 10:49:00-05:00",
     "last_spike_at": 1797349821.1316247,
-    "last_checked_bar": "2026-12-16 05:52:00-05:00",
+    "last_checked_bar": "2026-12-16 07:17:31-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
@@ -4637,24 +4637,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144603143",
-      "t-stockmarkettodaydowsp500andnasdaqinfocusattheopeningbell",
-      "fh-144603440",
-      "t-russell2000todaywhatsmallcapinvestorsneedtoknowbeforetheopen",
-      "fh-144603156",
-      "t-shouldyoubuysellorholdmicrosoftstockatapeof2027x",
-      "fh-144603447",
-      "t-bigweekofdataandg20newsbutstartingquietly",
-      "fh-144603283",
-      "t-itsabusyweekonwallstreetanysurprisescouldthreatenasantarally",
-      "fh-144603438",
-      "t-oraclestocksetupanalysisintotodaysearnings",
-      "fh-144603148",
-      "t-businessapplicationsanddevelopmentmarketforecasttogrowfrom56",
-      "fh-144603364",
-      "t-down30isittimetobuythebankofamericastockdip",
-      "fh-144603146",
-      "t-oraclemicronanthropicbristolmyersboeingandmorestocksthatexpl",
       "fh-144603162",
       "t-stocksreboundaheadofbusyweekanthropicseesnewwaveofbuyratings",
       "fh-144601350",
@@ -5136,12 +5118,30 @@
       "fh-144627578",
       "t-mostactivesp500stocksondec152026nvidiaoracleandsandisklead",
       "fh-144627580",
-      "t-sp500topmoversfordec152026oracleleadsgainerspfizerleadsloser"
+      "t-sp500topmoversfordec152026oracleleadsgainerspfizerleadsloser",
+      "fh-144638952",
+      "t-themagnificent7areattheirlowestvaluationsince2018perjoshbrow",
+      "fh-144638979",
+      "t-whatsdifferentaboutoraclestockafterearnings",
+      "fh-144638965",
+      "t-michaelburrywarnsaisbiggestbillmaycomeaftertheboom",
+      "fh-144639072",
+      "t-openaimightbeslowingdownandthatsbadnewsfororaclestockin2027",
+      "fh-144639038",
+      "t-2stocksiboughtduringnovembersselloffthatillkeepbuyingin2027",
+      "fh-144603283",
+      "t-itsabusyweekonwallstreetanysurprisescouldthreatenasantarally",
+      "fh-144603438",
+      "t-oraclestocksetupanalysisintotodaysearnings",
+      "fh-144603148",
+      "t-businessapplicationsanddevelopmentmarketforecasttogrowfrom56",
+      "fh-144603364",
+      "t-down30isittimetobuythebankofamericastockdip"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 15:15:00-05:00",
     "last_spike_at": 1797365812.500522,
-    "last_checked_bar": "2026-12-16 06:30:06-05:00",
+    "last_checked_bar": "2026-12-16 07:20:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
@@ -5496,15 +5496,19 @@
       "fh-144637918",
       "t-whatinteldoubtersoverlooked",
       "fh-144637875",
-      "t-nvdaavgomuamdjumpovernightchinareportedlysaystrumpisopentomo"
+      "t-nvdaavgomuamdjumpovernightchinareportedlysaystrumpisopentomo",
+      "fh-144639038",
+      "t-2stocksiboughtduringnovembersselloffthatillkeepbuyingin2027"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 14:23:00-05:00",
     "last_spike_at": 1797362649.0192182,
-    "last_checked_bar": "2026-12-16 06:30:00-05:00",
+    "last_checked_bar": "2026-12-16 07:20:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
-      "hit": []
+      "hit": [
+        "3"
+      ]
     },
     "name": "Intel",
     "ext_move_at": 1796853745.320858
@@ -5644,7 +5648,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-16 05:49:00-05:00",
+    "last_checked_bar": "2026-12-16 07:01:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-16-pre",
@@ -5855,12 +5859,14 @@
       "fh-144620615",
       "t-whatisthebiggestthreattoyoursupermicrostock",
       "fh-144638544",
-      "t-supermicroitalldependsonnvidia"
+      "t-supermicroitalldependsonnvidia",
+      "fh-144638964",
+      "t-updatemarketchatteralibabaexecutivesfirmaccessedrestrictednv"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-16 06:27:59-05:00",
+    "last_checked_bar": "2026-12-16 07:20:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-pre",
       "hit": []
