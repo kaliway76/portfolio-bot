@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797386761.271947,
+    "last_insider_check": 1797388587.7401989,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797387282.0069606,
+    "last_volume_at": 1797390264.2457254,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797386403.9423084
+    "last_movers_at": 1797390007.970061
   },
   "t_c27c6260da38": {
     "news": [
@@ -3790,7 +3790,9 @@
       "fh-144627211",
       "t-rklbirdmstocksedgehigherafterfccclearsrocketlabs8biridiumtak",
       "fh-144627199",
-      "t-3datesin2027thatwilldecidewhererocketlabstockgoesnext"
+      "t-3datesin2027thatwilldecidewhererocketlabstockgoesnext",
+      "fh-144632588",
+      "t-arocketmakeraconglomerateandasnackgiantthebest3stockstobuyfo"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3895,8 +3897,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144462753",
-      "t-boostrunwhythis90crashisavaluetrapnotaturnaroundplay",
       "fh-144457935",
       "t-topvcyoucanberightaboutaiandstillpaythewrongpriceoracleholde",
       "fh-144463288",
@@ -4394,7 +4394,9 @@
       "fh-144626939",
       "t-nebiuslost60inthreemonthsits45billion2027planhastogetfundedf",
       "fh-144626955",
-      "t-stockmarkettodaydowwipesout2026gainsasnvidiasharesdroponmore"
+      "t-stockmarkettodaydowwipesout2026gainsasnvidiasharesdroponmore",
+      "fh-144633334",
+      "t-keybancs27targetsaysapplieddigitalsselloffwenttoofar"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4500,7 +4502,15 @@
       "fh-144617542",
       "t-whyisnuscalepowerstockfallingtoday",
       "fh-144621914",
-      "t-rothschildcoinitiatescoverageonnuscalepowerwithsellratingann"
+      "t-rothschildcoinitiatescoverageonnuscalepowerwithsellratingann",
+      "fh-144620595",
+      "t-nuscalesinks14inaweekasromaniasaysitmissedessentialcondition",
+      "fh-140772140",
+      "t-goldmandowngradedblockupgradedwallstreetstopanalystcalls",
+      "fh-144628802",
+      "t-okloslides5asrothschildcoredburnstartscoveragewithasellratin",
+      "fh-144628803",
+      "t-nuscalefalls2asrothschildlaunchesnuclearcoveragewithasellrat"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 15:26:00-05:00",
