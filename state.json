@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797458568.7012038,
+    "last_insider_check": 1797462253.2292335,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797460143.85286,
+    "last_volume_at": 1797463166.8404777,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797458400.7789097
+    "last_movers_at": 1797462005.8581285
   },
   "t_c27c6260da38": {
     "news": [
@@ -3867,7 +3867,7 @@
     ],
     "last_spike_bar": "2026-12-16 15:51:00-05:00",
     "last_spike_at": 1797454350.7321222,
-    "last_checked_bar": "2026-12-16 17:25:00-05:00",
+    "last_checked_bar": "2026-12-16 18:17:55-05:00",
     "ext_levels": {
       "key": "2026-12-16-post",
       "hit": []
@@ -3923,7 +3923,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-16 17:27:08-05:00",
+    "last_checked_bar": "2026-12-16 18:17:54-05:00",
     "ext_levels": {
       "key": "2026-12-16-post",
       "hit": []
@@ -4451,7 +4451,7 @@
     ],
     "last_spike_bar": "2026-12-16 14:51:00-05:00",
     "last_spike_at": 1797450772.6290462,
-    "last_checked_bar": "2026-12-16 17:28:00-05:00",
+    "last_checked_bar": "2026-12-16 18:18:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-post",
       "hit": []
@@ -4551,7 +4551,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 15:26:00-05:00",
     "last_spike_at": 1797366424.0968223,
-    "last_checked_bar": "2026-12-16 17:25:13-05:00",
+    "last_checked_bar": "2026-12-16 18:13:35-05:00",
     "ext_levels": {
       "key": "2026-12-16-post",
       "hit": []
@@ -4661,7 +4661,7 @@
     ],
     "last_spike_bar": "2026-12-16 14:57:00-05:00",
     "last_spike_at": 1797451109.3803856,
-    "last_checked_bar": "2026-12-16 17:27:28-05:00",
+    "last_checked_bar": "2026-12-16 18:15:02-05:00",
     "ext_levels": {
       "key": "2026-12-16-post",
       "hit": []
@@ -4671,42 +4671,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144619381",
-      "t-stockmarkettodaydowjonessp500nasdaq100futuresriseastrumpmull",
-      "fh-144619825",
-      "t-applovintorallyover27hereare10topanalystforecastsfortuesday",
-      "fh-144619824",
-      "t-theseanalystscuttheirforecastsonoraclefollowingq2results",
-      "fh-144618224",
-      "t-premarketmoversoracleriseskodakcloudflareanddavebustersjump",
-      "fh-144619149",
-      "t-sp500premarketgainersoracleleadswith549rise",
-      "fh-144618461",
-      "t-oracleresultsbolsterconfidenceinabilitytomeetcontracteddeman",
-      "fh-144618545",
-      "t-microsoftwalkedawayfromanoraclegpuclusteroracleresolditfor12",
-      "fh-144620172",
-      "t-europeanboursesdeclinemiddaytuesdayasaijittersremainevenafte",
-      "fh-144619975",
-      "t-thestockmarketpassedtheoracletestanthropicisnext",
-      "fh-144621145",
-      "t-retestingthecorrectionlows",
-      "fh-144620170",
-      "t-oraclejustfell60worsethanthesp500didin2008retiringin2027mean",
-      "fh-144618509",
-      "t-salesforcehas41buyratingsandonlyonesellistheselloffoverdone",
-      "fh-144620169",
-      "t-newsurveyshows94ofitleaderscallpostgresqlstrategicwithexpert",
-      "fh-144621676",
-      "t-strandedgpusunfundedbuildoutsoracleshowsaisscariestrisksfadi",
-      "fh-144622260",
-      "t-whyisbroadcomstockgainingtuesday",
-      "fh-144619770",
-      "t-stockmarkettodaydowrisesaheadofcriticalinflationreportoracle",
-      "fh-144619952",
-      "t-shouldwecenergystocksnewhighstopyoufrombuying",
-      "fh-144624003",
-      "t-janushendersonsrichardclodeonoracleearningsandaitradeconfide",
       "fh-144620167",
       "t-stockfuturesriseasinvestorsassessoracleresultsawaitwholesale",
       "fh-144619969",
@@ -5170,12 +5134,48 @@
       "fh-144619182",
       "t-whattobuyandwhattoavoidin2027",
       "fh-144619828",
-      "t-stifelmaintainsbuyonoraclelowerspricetargetto160"
+      "t-stifelmaintainsbuyonoraclelowerspricetargetto160",
+      "fh-144619827",
+      "t-citizensmaintainsmarketoutperformonoraclelowerspricetargetto",
+      "fh-144619381",
+      "t-stockmarkettodaydowjonessp500nasdaq100futuresriseastrumpmull",
+      "fh-144619825",
+      "t-applovintorallyover27hereare10topanalystforecastsfortuesday",
+      "fh-144619824",
+      "t-theseanalystscuttheirforecastsonoraclefollowingq2results",
+      "fh-144618224",
+      "t-premarketmoversoracleriseskodakcloudflareanddavebustersjump",
+      "fh-144619149",
+      "t-sp500premarketgainersoracleleadswith549rise",
+      "fh-144618461",
+      "t-oracleresultsbolsterconfidenceinabilitytomeetcontracteddeman",
+      "fh-144618545",
+      "t-microsoftwalkedawayfromanoraclegpuclusteroracleresolditfor12",
+      "fh-144620172",
+      "t-europeanboursesdeclinemiddaytuesdayasaijittersremainevenafte",
+      "fh-144619975",
+      "t-thestockmarketpassedtheoracletestanthropicisnext",
+      "fh-144621145",
+      "t-retestingthecorrectionlows",
+      "fh-144620170",
+      "t-oraclejustfell60worsethanthesp500didin2008retiringin2027mean",
+      "fh-144618509",
+      "t-salesforcehas41buyratingsandonlyonesellistheselloffoverdone",
+      "fh-144620169",
+      "t-newsurveyshows94ofitleaderscallpostgresqlstrategicwithexpert",
+      "fh-144621676",
+      "t-strandedgpusunfundedbuildoutsoracleshowsaisscariestrisksfadi",
+      "fh-144622260",
+      "t-whyisbroadcomstockgainingtuesday",
+      "fh-144619770",
+      "t-stockmarkettodaydowrisesaheadofcriticalinflationreportoracle",
+      "fh-144619952",
+      "t-shouldwecenergystocksnewhighstopyoufrombuying"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-16 13:48:00-05:00",
     "last_spike_at": 1797446949.8296654,
-    "last_checked_bar": "2026-12-16 17:27:00-05:00",
+    "last_checked_bar": "2026-12-16 18:18:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-post",
       "hit": []
@@ -5583,7 +5583,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-16 15:37:00-05:00",
     "last_spike_at": 1797453517.1523395,
-    "last_checked_bar": "2026-12-16 17:27:00-05:00",
+    "last_checked_bar": "2026-12-16 18:17:00-05:00",
     "ext_levels": {
       "key": "2026-12-16-post",
       "hit": []
@@ -5732,7 +5732,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-16 16:37:00-05:00",
+    "last_checked_bar": "2026-12-16 17:55:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-16-post",
@@ -5964,7 +5964,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-16 17:22:00-05:00",
+    "last_checked_bar": "2026-12-16 18:18:29-05:00",
     "ext_levels": {
       "key": "2026-12-16-post",
       "hit": []
