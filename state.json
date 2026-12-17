@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797511592.7712934,
+    "last_insider_check": 1797513442.858502,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797511725.210766,
+    "last_volume_at": 1797514747.551172,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797510603.372074
+    "last_movers_at": 1797514210.0191905
   },
   "t_c27c6260da38": {
     "news": [
@@ -3836,7 +3836,9 @@
       "fh-144669500",
       "t-shouldyoubuyrocketlabstocknowthatitsiridiumdealhasclearedits",
       "fh-144683838",
-      "t-wallstreetextendstechrallyasallthreeindexfuturesadvancemubbr"
+      "t-wallstreetextendstechrallyasallthreeindexfuturesadvancemubbr",
+      "fh-144689442",
+      "t-spacestocksmegacapmiragespacexgainsmaskabroadpullbackasiridi"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3879,7 +3881,7 @@
     ],
     "last_spike_bar": "2026-12-16 15:51:00-05:00",
     "last_spike_at": 1797454350.7321222,
-    "last_checked_bar": "2026-12-17 07:47:00-05:00",
+    "last_checked_bar": "2026-12-17 08:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-pre",
       "hit": [
@@ -3937,7 +3939,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-17 07:46:07-05:00",
+    "last_checked_bar": "2026-12-17 08:27:44-05:00",
     "ext_levels": {
       "key": "2026-12-17-pre",
       "hit": []
@@ -4466,7 +4468,7 @@
     ],
     "last_spike_bar": "2026-12-16 14:51:00-05:00",
     "last_spike_at": 1797450772.6290462,
-    "last_checked_bar": "2026-12-17 07:47:00-05:00",
+    "last_checked_bar": "2026-12-17 08:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-pre",
       "hit": [
@@ -4591,7 +4593,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 15:26:00-05:00",
     "last_spike_at": 1797366424.0968223,
-    "last_checked_bar": "2026-12-17 07:47:00-05:00",
+    "last_checked_bar": "2026-12-17 08:36:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-pre",
       "hit": [
@@ -4717,7 +4719,7 @@
     ],
     "last_spike_bar": "2026-12-16 14:57:00-05:00",
     "last_spike_at": 1797451109.3803856,
-    "last_checked_bar": "2026-12-17 07:47:00-05:00",
+    "last_checked_bar": "2026-12-17 08:37:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-pre",
       "hit": [
@@ -4729,58 +4731,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144646181",
-      "t-thesecloosenedtherulesfordatacenterbondsmoredebtiscomingforo",
-      "fh-144679456",
-      "t-oraclesbalancesheetisgoingtolooklikeamessperbrentthill263bil",
-      "fh-144675339",
-      "t-amzngooglnvdamuinfocusaicapexgrowthtoslowsubstantiallynextye",
-      "fh-144679589",
-      "t-predictionoraclestockwilltradeatthispricebytheendof2027hinti",
-      "fh-144639861",
-      "t-microntechnologystockissurgingwednesdaywhatsgoingon",
-      "fh-144640056",
-      "t-generalmotorstorallyaround30hereare10topanalystforecastsforw",
-      "fh-144617323",
-      "t-stockssettoreboundafteroracleeasesaijitters",
-      "fh-144617439",
-      "t-oracleintroducesoracleclouduniversalcreditstohelpcustomersac",
-      "fh-144617319",
-      "t-usstockfuturesriseafteroracleearningsbeatasinvestorsawaitinf",
-      "fh-144617437",
-      "t-oraclejustburned24billioninonequartera61yearoldwhobought1000",
-      "fh-144617313",
-      "t-stockfuturesriseaheadofppidatanvdaorclaznzecinfocus",
-      "fh-144617339",
-      "t-oraclesaiboomcomeswitha244billioncashflownightmare",
-      "fh-144617434",
-      "t-5thingsoraclerevealedonitsq2earningscall",
-      "fh-144617338",
-      "t-oracleorclbeatsonaicloudasthevaluationdebategetsharder",
-      "fh-144617432",
-      "t-whyisoraclestockrallyingtoday",
-      "fh-144641473",
-      "t-theaibottomisinthemarketdoesntknowityet",
-      "fh-144641893",
-      "t-bairdmaintainsoutperformonoraclelowerspricetargetto150",
-      "fh-144617335",
-      "t-oraclestockjumpsafterearningsbeatascloudrevenueexplodes80",
-      "fh-144617441",
-      "t-commerzbanksaystreasuriessoftenusequityfutureshigheroilprice",
-      "fh-144627884",
-      "t-whatwilltheaitradelooklikein2027oracleoffersclues",
-      "fh-144627882",
-      "t-democraticsenatorsintroducebilltotaxaidatacentersonpowerusag",
-      "fh-144660448",
-      "t-orclstocknewsa133billionoraclecatalysttowatchtoday",
-      "fh-144660368",
-      "t-cerebrascbrssharestakeoff17asanalystgoesbullish",
-      "fh-144660447",
-      "t-oraclejustshoweditshandonitsriskiestbetyet",
-      "fh-144641892",
-      "t-ubsmaintainsbuyonoraclelowerspricetargetto215",
-      "fh-144641891",
-      "t-bmocapitalmaintainsoutperformonoraclelowerspricetargetto135",
       "fh-144628003",
       "t-openaiimpresseswithreleaseofskydiveaibuildoutspendingnotover",
       "fh-144627645",
@@ -5228,12 +5178,64 @@
       "fh-144646173",
       "t-oracleisrisingafterearningsistheworstoverforastockdown46this",
       "fh-144645375",
-      "t-sp500facesashockingrealityas2026gainsshrinktojust1"
+      "t-sp500facesashockingrealityas2026gainsshrinktojust1",
+      "fh-144645954",
+      "t-microsoftssatyanadellajustpokedaholeinwallstreetstrilliondol",
+      "fh-144646255",
+      "t-cerebrasistherealwinnerofopenaisipoplansitsbacklogridesonone",
+      "fh-144646266",
+      "t-topstockreportsforgeaerospaceoracleamericanexpress",
+      "fh-144646172",
+      "t-oracleisdown42thisyearevenaftera15reboundinthepastweekwhatwi",
+      "fh-144646193",
+      "t-paloaltonetworksvszscaleronecybersecuritystockisthebetterbuy",
+      "fh-144646187",
+      "t-alphabetsaichipbusinesscouldsendgooglstockbackabove400",
+      "fh-144639861",
+      "t-microntechnologystockissurgingwednesdaywhatsgoingon",
+      "fh-144640056",
+      "t-generalmotorstorallyaround30hereare10topanalystforecastsforw",
+      "fh-144646181",
+      "t-thesecloosenedtherulesfordatacenterbondsmoredebtiscomingforo",
+      "fh-144679456",
+      "t-oraclesbalancesheetisgoingtolooklikeamessperbrentthill263bil",
+      "fh-144675339",
+      "t-amzngooglnvdamuinfocusaicapexgrowthtoslowsubstantiallynextye",
+      "fh-144679589",
+      "t-predictionoraclestockwilltradeatthispricebytheendof2027hinti",
+      "fh-144617437",
+      "t-oraclejustburned24billioninonequartera61yearoldwhobought1000",
+      "fh-144617313",
+      "t-stockfuturesriseaheadofppidatanvdaorclaznzecinfocus",
+      "fh-144617339",
+      "t-oraclesaiboomcomeswitha244billioncashflownightmare",
+      "fh-144617434",
+      "t-5thingsoraclerevealedonitsq2earningscall",
+      "fh-144617338",
+      "t-oracleorclbeatsonaicloudasthevaluationdebategetsharder",
+      "fh-144617432",
+      "t-whyisoraclestockrallyingtoday",
+      "fh-144617335",
+      "t-oraclestockjumpsafterearningsbeatascloudrevenueexplodes80",
+      "fh-144641473",
+      "t-theaibottomisinthemarketdoesntknowityet",
+      "fh-144617441",
+      "t-commerzbanksaystreasuriessoftenusequityfutureshigheroilprice",
+      "fh-144627884",
+      "t-whatwilltheaitradelooklikein2027oracleoffersclues",
+      "fh-144627882",
+      "t-democraticsenatorsintroducebilltotaxaidatacentersonpowerusag",
+      "fh-144660448",
+      "t-orclstocknewsa133billionoraclecatalysttowatchtoday",
+      "fh-144660368",
+      "t-cerebrascbrssharestakeoff17asanalystgoesbullish",
+      "fh-144660447",
+      "t-oraclejustshoweditshandonitsriskiestbetyet"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-16 13:48:00-05:00",
     "last_spike_at": 1797446949.8296654,
-    "last_checked_bar": "2026-12-17 07:47:00-05:00",
+    "last_checked_bar": "2026-12-17 08:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-pre",
       "hit": [
@@ -5657,7 +5659,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-16 15:37:00-05:00",
     "last_spike_at": 1797453517.1523395,
-    "last_checked_bar": "2026-12-17 07:47:00-05:00",
+    "last_checked_bar": "2026-12-17 08:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-pre",
       "hit": [
@@ -6052,7 +6054,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-11 14:29:00-05:00",
     "last_spike_at": 1797017562.1745472,
-    "last_checked_bar": "2026-12-17 07:47:00-05:00",
+    "last_checked_bar": "2026-12-17 08:37:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-pre",
       "hit": [
