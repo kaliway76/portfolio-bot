@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797475147.5221777,
+    "last_insider_check": 1797476970.5032663,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797475339.118156,
+    "last_volume_at": 1797478353.9496157,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797474615.0677288
+    "last_movers_at": 1797478206.9589407
   },
   "t_c27c6260da38": {
     "news": [
@@ -4716,22 +4716,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144623054",
-      "t-oraclejustdeliveredgreatnewsfornvidia",
-      "fh-144623060",
-      "t-cloudflaresoars6on86billionaicomputedealthatcfocallssignific",
-      "fh-144618576",
-      "t-stocksslideonpersistentaiworries",
-      "fh-144623052",
-      "t-oraclesoars9on80cloudgrowthsaysaibuildoutisfullyfunded",
-      "fh-144623051",
-      "t-outagemanagementsystemsmarketforecasttogrowfrom348billion202",
-      "fh-144623050",
-      "t-marvellrises3asoraclesaysitsaibuildoutisfullyfunded",
-      "fh-144623049",
-      "t-clinicaltrialmanagementsystemsmarketforecasttogrowfrom265bil",
-      "fh-144624001",
-      "t-oraclewillbecashflowpositiveagaininfourquarterscitizenswalra",
       "fh-144623056",
       "t-isoraclecorporationjapantse4716tradingatadiscounttoitsearnin",
       "fh-144623048",
@@ -5215,7 +5199,23 @@
       "fh-144620163",
       "t-orclvsnetbalancesheetandvaluationcompared",
       "fh-144622909",
-      "t-sp500todaywhatinvestorsneedtoknowasthestockmarketopens"
+      "t-sp500todaywhatinvestorsneedtoknowasthestockmarketopens",
+      "fh-144623364",
+      "t-oraclesorderbookdippedonacommerceruleandcustomersrefilledthe",
+      "fh-144623054",
+      "t-oraclejustdeliveredgreatnewsfornvidia",
+      "fh-144623060",
+      "t-cloudflaresoars6on86billionaicomputedealthatcfocallssignific",
+      "fh-144618576",
+      "t-stocksslideonpersistentaiworries",
+      "fh-144623052",
+      "t-oraclesoars9on80cloudgrowthsaysaibuildoutisfullyfunded",
+      "fh-144623051",
+      "t-outagemanagementsystemsmarketforecasttogrowfrom348billion202",
+      "fh-144623050",
+      "t-marvellrises3asoraclesaysitsaibuildoutisfullyfunded",
+      "fh-144623049",
+      "t-clinicaltrialmanagementsystemsmarketforecasttogrowfrom265bil"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-16 13:48:00-05:00",
