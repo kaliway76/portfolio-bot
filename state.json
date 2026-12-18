@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797592161.5710337,
+    "last_insider_check": 1797595828.949347,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797593755.916013,
+    "last_volume_at": 1797596819.5528908,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797593404.2669106
+    "last_movers_at": 1797595213.9218261
   },
   "t_c27c6260da38": {
     "news": [
@@ -3927,7 +3927,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-18 06:30:12-05:00",
+    "last_checked_bar": "2026-12-18 07:25:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -3985,7 +3985,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-18 06:18:51-05:00",
+    "last_checked_bar": "2026-12-18 07:23:17-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -4514,7 +4514,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-18 06:33:00-05:00",
+    "last_checked_bar": "2026-12-18 07:25:51-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -4635,12 +4635,14 @@
       "fh-144646375",
       "t-okloisdown74thisyearandrothschildnowratesitasellwitha12targe",
       "fh-144695196",
-      "t-onthisdayin1938ottohahnsplittheuraniumatomandreleased100mill"
+      "t-onthisdayin1938ottohahnsplittheuraniumatomandreleased100mill",
+      "fh-144724835",
+      "t-nuscalepowersmrdrawsfreshattentionfromcentralasiansmragreeme"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-17 15:49:00-05:00",
     "last_spike_at": 1797540653.9759052,
-    "last_checked_bar": "2026-12-18 06:33:13-05:00",
+    "last_checked_bar": "2026-12-18 07:24:55-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -4752,7 +4754,9 @@
       "fh-144700778",
       "t-sectorupdateenergystocksgainlateafternoon",
       "fh-144711035",
-      "t-oklooklostockfairvaluefallsasanalystsreworkgrowthandexecutio"
+      "t-oklooklostockfairvaluefallsasanalystsreworkgrowthandexecutio",
+      "fh-144725731",
+      "t-oklostockclocksbestdayinmorethanamonthonexpandedcollaboratio"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4782,7 +4786,7 @@
     ],
     "last_spike_bar": "2026-12-17 10:56:00-05:00",
     "last_spike_at": 1797523052.107935,
-    "last_checked_bar": "2026-12-18 06:10:00-05:00",
+    "last_checked_bar": "2026-12-18 07:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -4792,22 +4796,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144624459",
-      "t-armsoars6asoraclebeatsandsaysitsaibuildoutisfullyfunded",
-      "fh-144624554",
-      "t-oraclestocksjump817aftercloudinfrastructurerevenuesurges146",
-      "fh-144624560",
-      "t-nebiuswinsnewstreetbuyifitcanfundthebuildout",
-      "fh-144624553",
-      "t-oraclesharesrallyasstrongcloudgrowtheasesaispendingconcerns",
-      "fh-144647426",
-      "t-oraclesorclaigamblenolongerneedsahomerunasq2easesfundingfear",
-      "fh-144647432",
-      "t-stockmarkettodaydec16oraclestockjumpsnearly4extendingitsrall",
-      "fh-144647431",
-      "t-oraclewantstohelppaypowerbillsnearitsnewdatacenter",
-      "fh-144624341",
-      "t-irenrises4onbullishnewstreetcallasoraclesaysitsaibuildisfull",
       "fh-144624336",
       "t-oracleresoldmicrosoftsgpuclusterata12premiumittookjust65hour",
       "fh-144624559",
@@ -5291,12 +5279,28 @@
       "fh-144654915",
       "t-westgoldappointsdavidgollanasindependentnonexecutivedirector",
       "fh-144719911",
-      "t-oraclemicronresultsboostaisentimentnvidiastillunderscanneras"
+      "t-oraclemicronresultsboostaisentimentnvidiastillunderscanneras",
+      "fh-144720787",
+      "t-oraclestockisdownby38in2026isitabuyfor2027",
+      "fh-144725549",
+      "t-fercclearsthegaspipelinefororaclesprojectjupiterthatsonefewe",
+      "fh-144724566",
+      "t-jimcramersayswallstreetgottoonegativeonoracleasthestocksurge",
+      "fh-144725559",
+      "t-oraclehasdisappointedforayearwhydbsstillsees50upsideafterata",
+      "fh-144725556",
+      "t-socgenwarnsfedcouldderailaistockrallyin2027",
+      "fh-144647426",
+      "t-oraclesorclaigamblenolongerneedsahomerunasq2easesfundingfear",
+      "fh-144647432",
+      "t-stockmarkettodaydec16oraclestockjumpsnearly4extendingitsrall",
+      "fh-144647431",
+      "t-oraclewantstohelppaypowerbillsnearitsnewdatacenter"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-17 12:55:00-05:00",
     "last_spike_at": 1797530202.9406931,
-    "last_checked_bar": "2026-12-18 06:34:00-05:00",
+    "last_checked_bar": "2026-12-18 07:26:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -5777,12 +5781,20 @@
       "fh-144709166",
       "t-chipstocksenterbullmarketcrdolscccohrmrvlleadyearendrebound",
       "fh-144721095",
-      "t-wellsfargojustcutitsinteltargetfrom80to50"
+      "t-wellsfargojustcutitsinteltargetfrom80to50",
+      "fh-144716918",
+      "t-germansemiconductorstocksfallaftermicronspostearningsslump",
+      "fh-144725540",
+      "t-utmvsparallelsonapplesilicon2026comparingx86appcompatibility",
+      "fh-144725554",
+      "t-nvidiavsbroadcomvsmicronwhichisthebestchipstocktobuyfor2027",
+      "fh-144725615",
+      "t-asmlholdingvsdelltechnologieswhichaidrivencompanyisseeingstr"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-17 15:13:00-05:00",
     "last_spike_at": 1797538451.7723026,
-    "last_checked_bar": "2026-12-18 06:32:00-05:00",
+    "last_checked_bar": "2026-12-18 07:25:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -5942,7 +5954,9 @@
       "fh-144714307",
       "t-globaleconomicoutlookdecember2026",
       "fh-144714244",
-      "t-developedeconomygrowthslowdowndeepensindecember"
+      "t-developedeconomygrowthslowdowndeepensindecember",
+      "fh-144725902",
+      "t-thinkemergingmarketsisjustasiathinkagain"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
@@ -6209,7 +6223,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 10:53:00-05:00",
     "last_spike_at": 1797522853.2774656,
-    "last_checked_bar": "2026-12-18 06:32:34-05:00",
+    "last_checked_bar": "2026-12-18 07:24:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
