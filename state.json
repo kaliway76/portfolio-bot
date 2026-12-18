@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797581206.460763,
+    "last_insider_check": 1797583038.389417,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797581599.382255,
+    "last_volume_at": 1797584641.517997,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797580821.1878443
+    "last_movers_at": 1797584412.1498864
   },
   "t_c27c6260da38": {
     "news": [
@@ -3882,7 +3882,9 @@
       "fh-144696215",
       "t-stockmarketselloff3spaceevandairtaxistocksdown60ormorethatid",
       "fh-144697282",
-      "t-stockmarkettodaydec17spacexrisesasceoelonmuskdeniesaichiprep"
+      "t-stockmarkettodaydec17spacexrisesasceoelonmuskdeniesaichiprep",
+      "fh-144710258",
+      "t-spcxoutrunsplandrklbbutcantcatchastsinthisweeksspaceraceysst"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4514,7 +4516,7 @@
     "last_spike_at": 1797541502.843953,
     "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-17-post",
+      "key": "2026-12-18-pre",
       "hit": [
         "-3"
       ]
@@ -4640,7 +4642,7 @@
     "last_spike_at": 1797540653.9759052,
     "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-17-post",
+      "key": "2026-12-18-pre",
       "hit": []
     },
     "name": "Nuscale",
@@ -5298,7 +5300,7 @@
     "last_spike_at": 1797530202.9406931,
     "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-17-post",
+      "key": "2026-12-18-pre",
       "hit": []
     },
     "name": "Oracle",
@@ -5773,17 +5775,17 @@
       "fh-144705318",
       "t-micronneededamuchbiggernumberbuybackjimcramersaysasmustocksl",
       "fh-144705366",
-      "t-cgclandraninauguratesagenticailabincollaborationwithintelind"
+      "t-cgclandraninauguratesagenticailabincollaborationwithintelind",
+      "fh-144709166",
+      "t-chipstocksenterbullmarketcrdolscccohrmrvlleadyearendrebound"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-17 15:13:00-05:00",
     "last_spike_at": 1797538451.7723026,
     "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-17-post",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-18-pre",
+      "hit": []
     },
     "name": "Intel",
     "ext_move_at": 1796853745.320858
@@ -5934,7 +5936,11 @@
       "fh-144689281",
       "t-2027marketoutlooknobodyiscomingtosavewallstreet",
       "fh-144705019",
-      "t-initialjoblessclaimsdown14klowerthanexpected"
+      "t-initialjoblessclaimsdown14klowerthanexpected",
+      "fh-144714307",
+      "t-globaleconomicoutlookdecember2026",
+      "fh-144714244",
+      "t-developedeconomygrowthslowdowndeepensindecember"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
@@ -6203,7 +6209,7 @@
     "last_spike_at": 1797522853.2774656,
     "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-17-post",
+      "key": "2026-12-18-pre",
       "hit": [
         "-3"
       ]
