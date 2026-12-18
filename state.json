@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797564790.895784,
+    "last_insider_check": 1797568447.398281,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797566386.4492602,
+    "last_volume_at": 1797569488.0826561,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797566404.5272274
+    "last_movers_at": 1797568204.223716
   },
   "t_c27c6260da38": {
     "news": [
@@ -5767,7 +5767,11 @@
       "fh-144699288",
       "t-nvidiasold65billionofintelstockandboughtmorespacexstockheres",
       "fh-144703554",
-      "t-top5debtfreestockstobuyfor2027"
+      "t-top5debtfreestockstobuyfor2027",
+      "fh-144705318",
+      "t-micronneededamuchbiggernumberbuybackjimcramersaysasmustocksl",
+      "fh-144705366",
+      "t-cgclandraninauguratesagenticailabincollaborationwithintelind"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-17 15:13:00-05:00",
