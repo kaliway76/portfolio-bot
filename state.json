@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797610863.5427685,
+    "last_insider_check": 1797614501.040307,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797612006.0342734,
+    "last_volume_at": 1797615039.5979078,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797611404.0688417
+    "last_movers_at": 1797615003.3879368
   },
   "t_c27c6260da38": {
     "news": [
@@ -3937,9 +3937,9 @@
       "Spice Adam C.|2026-12-02|2026-12-01|-3300|55.3942|S",
       "Ricupati Agostino|2026-12-04|2026-12-02|-655|57.1123|S"
     ],
-    "last_spike_bar": "2026-12-17 16:03:00-05:00",
-    "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-18 11:39:00-05:00",
+    "last_spike_bar": "2026-12-18 11:56:00-05:00",
+    "last_spike_at": 1797613035.15329,
+    "last_checked_bar": "2026-12-18 12:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -3997,7 +3997,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-18 11:39:00-05:00",
+    "last_checked_bar": "2026-12-18 12:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -4526,7 +4526,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-18 11:39:00-05:00",
+    "last_checked_bar": "2026-12-18 12:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -4652,9 +4652,9 @@
       "t-nuscalepowersmrdrawsfreshattentionfromcentralasiansmragreeme"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-18 10:31:00-05:00",
-    "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 11:39:00-05:00",
+    "last_spike_bar": "2026-12-18 12:19:00-05:00",
+    "last_spike_at": 1797614431.6500225,
+    "last_checked_bar": "2026-12-18 12:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -4800,9 +4800,9 @@
       "Renner Alexandra|2026-12-15|2026-12-14|-504|18.9225|S",
       "Hanson John|2026-12-15|2026-12-14|-489|18.9225|S"
     ],
-    "last_spike_bar": "2026-12-18 10:49:00-05:00",
-    "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 11:39:00-05:00",
+    "last_spike_bar": "2026-12-18 12:16:00-05:00",
+    "last_spike_at": 1797614231.4347332,
+    "last_checked_bar": "2026-12-18 12:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -5316,7 +5316,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 11:39:00-05:00",
+    "last_checked_bar": "2026-12-18 12:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -5830,7 +5830,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 11:39:00-05:00",
+    "last_checked_bar": "2026-12-18 12:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -5997,7 +5997,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-18 11:39:00-05:00",
+    "last_checked_bar": "2026-12-18 12:29:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-18-pre",
@@ -6269,7 +6269,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 10:53:00-05:00",
     "last_spike_at": 1797522853.2774656,
-    "last_checked_bar": "2026-12-18 11:39:00-05:00",
+    "last_checked_bar": "2026-12-18 12:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
