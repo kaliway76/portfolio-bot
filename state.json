@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797590327.060108,
+    "last_insider_check": 1797592161.5710337,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797590718.0663059,
+    "last_volume_at": 1797593755.916013,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797589803.2947533
+    "last_movers_at": 1797593404.2669106
   },
   "t_c27c6260da38": {
     "news": [
@@ -3927,7 +3927,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-18 05:43:01-05:00",
+    "last_checked_bar": "2026-12-18 06:30:12-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -3985,7 +3985,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-18 05:17:00-05:00",
+    "last_checked_bar": "2026-12-18 06:18:51-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -3995,10 +3995,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144505778",
-      "t-coreweavejoinsfontainebleaudigitalandwarfield18onplanneddeve",
-      "fh-144505143",
-      "t-mustbecoreweavesaysmichaelburryofnvidiasyearlongpaymentterms",
       "fh-144505774",
       "t-elonmusksaicashcrunchwarningcomesamonthearlywithanthropichit",
       "fh-144505127",
@@ -4494,7 +4490,11 @@
       "fh-144719707",
       "t-neocloudstocksstrugglewithaidoubtsbutanalystsdontcare",
       "fh-144719678",
-      "t-applieddigitaljustdropped19inamonthdespitea54billionleasetim"
+      "t-applieddigitaljustdropped19inamonthdespitea54billionleasetim",
+      "fh-144723715",
+      "t-awswillendupover1trillioninannualrevenuesaysamazonceoandyjas",
+      "fh-144716918",
+      "t-germansemiconductorstocksfallaftermicronspostearningsslump"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4514,7 +4514,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-18 05:43:42-05:00",
+    "last_checked_bar": "2026-12-18 06:33:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -4640,7 +4640,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 15:49:00-05:00",
     "last_spike_at": 1797540653.9759052,
-    "last_checked_bar": "2026-12-18 05:36:58-05:00",
+    "last_checked_bar": "2026-12-18 06:33:13-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -4782,7 +4782,7 @@
     ],
     "last_spike_bar": "2026-12-17 10:56:00-05:00",
     "last_spike_at": 1797523052.107935,
-    "last_checked_bar": "2026-12-18 05:28:44-05:00",
+    "last_checked_bar": "2026-12-18 06:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -5296,7 +5296,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 12:55:00-05:00",
     "last_spike_at": 1797530202.9406931,
-    "last_checked_bar": "2026-12-18 05:42:19-05:00",
+    "last_checked_bar": "2026-12-18 06:34:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -5782,7 +5782,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 15:13:00-05:00",
     "last_spike_at": 1797538451.7723026,
-    "last_checked_bar": "2026-12-18 05:43:00-05:00",
+    "last_checked_bar": "2026-12-18 06:32:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -6209,7 +6209,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 10:53:00-05:00",
     "last_spike_at": 1797522853.2774656,
-    "last_checked_bar": "2026-12-18 05:42:58-05:00",
+    "last_checked_bar": "2026-12-18 06:32:34-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
