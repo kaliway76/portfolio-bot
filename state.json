@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797595828.949347,
+    "last_insider_check": 1797599514.4689803,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797596819.5528908,
+    "last_volume_at": 1797599846.7304184,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797595213.9218261
+    "last_movers_at": 1797598800.7085116
   },
   "t_c27c6260da38": {
     "news": [
@@ -3927,7 +3927,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-18 07:25:00-05:00",
+    "last_checked_bar": "2026-12-18 08:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -3985,7 +3985,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-18 07:23:17-05:00",
+    "last_checked_bar": "2026-12-18 08:10:19-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -4514,7 +4514,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-18 07:25:51-05:00",
+    "last_checked_bar": "2026-12-18 08:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -4642,10 +4642,12 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 15:49:00-05:00",
     "last_spike_at": 1797540653.9759052,
-    "last_checked_bar": "2026-12-18 07:24:55-05:00",
+    "last_checked_bar": "2026-12-18 08:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
-      "hit": []
+      "hit": [
+        "-3"
+      ]
     },
     "name": "Nuscale",
     "ext_move_at": 1797455014.7093658
@@ -4786,7 +4788,7 @@
     ],
     "last_spike_bar": "2026-12-17 10:56:00-05:00",
     "last_spike_at": 1797523052.107935,
-    "last_checked_bar": "2026-12-18 07:23:00-05:00",
+    "last_checked_bar": "2026-12-18 08:14:51-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -5300,7 +5302,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 12:55:00-05:00",
     "last_spike_at": 1797530202.9406931,
-    "last_checked_bar": "2026-12-18 07:26:00-05:00",
+    "last_checked_bar": "2026-12-18 08:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -5789,12 +5791,16 @@
       "fh-144725554",
       "t-nvidiavsbroadcomvsmicronwhichisthebestchipstocktobuyfor2027",
       "fh-144725615",
-      "t-asmlholdingvsdelltechnologieswhichaidrivencompanyisseeingstr"
+      "t-asmlholdingvsdelltechnologieswhichaidrivencompanyisseeingstr",
+      "fh-144726157",
+      "t-micronnikesandiskandmorestocksthatexplaintodaysmarkets",
+      "fh-144726264",
+      "t-micronnikecryptoexposedstocksslippremarketaccenturerises"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-17 15:13:00-05:00",
     "last_spike_at": 1797538451.7723026,
-    "last_checked_bar": "2026-12-18 07:25:00-05:00",
+    "last_checked_bar": "2026-12-18 08:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -6223,7 +6229,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 10:53:00-05:00",
     "last_spike_at": 1797522853.2774656,
-    "last_checked_bar": "2026-12-18 07:24:00-05:00",
+    "last_checked_bar": "2026-12-18 08:15:45-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
