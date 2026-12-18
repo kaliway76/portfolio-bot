@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797553835.0451546,
+    "last_insider_check": 1797555635.6142287,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797554229.605812,
+    "last_volume_at": 1797557282.7429483,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797553814.8171027
+    "last_movers_at": 1797555615.2952697
   },
   "t_c27c6260da38": {
     "news": [
@@ -3925,7 +3925,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-17 19:35:00-05:00",
+    "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-post",
       "hit": []
@@ -3983,7 +3983,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-17 19:29:00-05:00",
+    "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-post",
       "hit": []
@@ -4512,7 +4512,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-17 19:35:00-05:00",
+    "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-post",
       "hit": [
@@ -4631,12 +4631,14 @@
       "fh-144646376",
       "t-rothschildsfredhillratesnuscaleasellwitha160targeteventhough",
       "fh-144646375",
-      "t-okloisdown74thisyearandrothschildnowratesitasellwitha12targe"
+      "t-okloisdown74thisyearandrothschildnowratesitasellwitha12targe",
+      "fh-144695196",
+      "t-onthisdayin1938ottohahnsplittheuraniumatomandreleased100mill"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-17 15:49:00-05:00",
     "last_spike_at": 1797540653.9759052,
-    "last_checked_bar": "2026-12-17 19:32:04-05:00",
+    "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-post",
       "hit": []
@@ -4762,7 +4764,7 @@
     ],
     "last_spike_bar": "2026-12-17 10:56:00-05:00",
     "last_spike_at": 1797523052.107935,
-    "last_checked_bar": "2026-12-17 19:25:00-05:00",
+    "last_checked_bar": "2026-12-17 19:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-post",
       "hit": [
@@ -4774,14 +4776,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144623057",
-      "t-redstonetestsquantumresistantdatafeedsforblackrocksbuidlfund",
-      "fh-144626438",
-      "t-headinthecloudaseverythingelsecontractsfororacle",
-      "fh-144654839",
-      "t-canthesantaclausrallysurviveaispendingfearsdannilespointstom",
-      "fh-144624562",
-      "t-regionsbankcioalanmcknightdeliversoutlookforuseconomyin2027",
       "fh-144624557",
       "t-oraclescloudinfrastructureoutperformancedrivesstrongfiscalq2",
       "fh-144654915",
@@ -5273,12 +5267,20 @@
       "fh-144689881",
       "t-nvidiaandotherchipmakerstocksgainasinvestorseyelutnickhearin",
       "fh-144690099",
-      "t-oraclecancelsclouddealsandfaces133billionincustomerrefunds"
+      "t-oraclecancelsclouddealsandfaces133billionincustomerrefunds",
+      "fh-144700291",
+      "t-michaelburrybetagainstoraclelarryellisonjustdelivereda1billi",
+      "fh-144700286",
+      "t-predictionevenafterrallyoraclestockhasthepotentialtodoubleby",
+      "fh-144700285",
+      "t-onemistakenassumptioncouldsignalanopportunityinoraclestock",
+      "fh-144654839",
+      "t-canthesantaclausrallysurviveaispendingfearsdannilespointstom"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-17 12:55:00-05:00",
     "last_spike_at": 1797530202.9406931,
-    "last_checked_bar": "2026-12-17 19:35:59-05:00",
+    "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-post",
       "hit": []
@@ -5752,7 +5754,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 15:13:00-05:00",
     "last_spike_at": 1797538451.7723026,
-    "last_checked_bar": "2026-12-17 19:35:00-05:00",
+    "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-post",
       "hit": [
@@ -6173,7 +6175,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 10:53:00-05:00",
     "last_spike_at": 1797522853.2774656,
-    "last_checked_bar": "2026-12-17 19:36:00-05:00",
+    "last_checked_bar": "2026-12-17 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-17-post",
       "hit": [
