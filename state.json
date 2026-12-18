@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797586676.2103584,
+    "last_insider_check": 1797590327.060108,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797587697.2504637,
+    "last_volume_at": 1797590718.0663059,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797586211.1151826
+    "last_movers_at": 1797589803.2947533
   },
   "t_c27c6260da38": {
     "news": [
@@ -3927,7 +3927,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-18 04:49:59-05:00",
+    "last_checked_bar": "2026-12-18 05:43:01-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -3985,7 +3985,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-17 19:59:00-05:00",
+    "last_checked_bar": "2026-12-18 05:17:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -3995,12 +3995,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144505183",
-      "t-coreweaveandnebiusstocksdropblamemuskandthislittleknownbriti",
-      "fh-144501859",
-      "t-chipstocksmixedasmarketdigestsaifinancingconcernshawkishfeds",
-      "fh-144505784",
-      "t-tensormeshexpandsitsplatformwithenhancedkvcachefeaturesinteg",
       "fh-144505778",
       "t-coreweavejoinsfontainebleaudigitalandwarfield18onplanneddeve",
       "fh-144505143",
@@ -4494,7 +4488,13 @@
       "fh-144696207",
       "t-theaitradeisbackasfundingfearsease",
       "fh-144708686",
-      "t-edyardenistickstosp500targetof7500assantarallyhopesreturnnvd"
+      "t-edyardenistickstosp500targetof7500assantarallyhopesreturnnvd",
+      "fh-144720495",
+      "t-coreweaveisdownmorethan70heresthepricewhereidbeabuyerin2027",
+      "fh-144719707",
+      "t-neocloudstocksstrugglewithaidoubtsbutanalystsdontcare",
+      "fh-144719678",
+      "t-applieddigitaljustdropped19inamonthdespitea54billionleasetim"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4514,7 +4514,7 @@
     ],
     "last_spike_bar": "2026-12-17 16:03:00-05:00",
     "last_spike_at": 1797541502.843953,
-    "last_checked_bar": "2026-12-18 04:53:42-05:00",
+    "last_checked_bar": "2026-12-18 05:43:42-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -4640,7 +4640,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 15:49:00-05:00",
     "last_spike_at": 1797540653.9759052,
-    "last_checked_bar": "2026-12-18 04:52:18-05:00",
+    "last_checked_bar": "2026-12-18 05:36:58-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -4782,7 +4782,7 @@
     ],
     "last_spike_bar": "2026-12-17 10:56:00-05:00",
     "last_spike_at": 1797523052.107935,
-    "last_checked_bar": "2026-12-18 04:46:31-05:00",
+    "last_checked_bar": "2026-12-18 05:28:44-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -4792,8 +4792,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144624452",
-      "t-micronrises4asoraclesearningsbeatrevivesaichiptradeaheadofit",
       "fh-144624459",
       "t-armsoars6asoraclebeatsandsaysitsaibuildoutisfullyfunded",
       "fh-144624554",
@@ -5291,12 +5289,14 @@
       "fh-144707055",
       "t-richtvfourstockstowatchheadinginto2027",
       "fh-144654915",
-      "t-westgoldappointsdavidgollanasindependentnonexecutivedirector"
+      "t-westgoldappointsdavidgollanasindependentnonexecutivedirector",
+      "fh-144719911",
+      "t-oraclemicronresultsboostaisentimentnvidiastillunderscanneras"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-17 12:55:00-05:00",
     "last_spike_at": 1797530202.9406931,
-    "last_checked_bar": "2026-12-18 04:53:23-05:00",
+    "last_checked_bar": "2026-12-18 05:42:19-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": []
@@ -5775,12 +5775,14 @@
       "fh-144705366",
       "t-cgclandraninauguratesagenticailabincollaborationwithintelind",
       "fh-144709166",
-      "t-chipstocksenterbullmarketcrdolscccohrmrvlleadyearendrebound"
+      "t-chipstocksenterbullmarketcrdolscccohrmrvlleadyearendrebound",
+      "fh-144721095",
+      "t-wellsfargojustcutitsinteltargetfrom80to50"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-17 15:13:00-05:00",
     "last_spike_at": 1797538451.7723026,
-    "last_checked_bar": "2026-12-18 04:53:00-05:00",
+    "last_checked_bar": "2026-12-18 05:43:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
@@ -6207,7 +6209,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-17 10:53:00-05:00",
     "last_spike_at": 1797522853.2774656,
-    "last_checked_bar": "2026-12-18 04:46:00-05:00",
+    "last_checked_bar": "2026-12-18 05:42:58-05:00",
     "ext_levels": {
       "key": "2026-12-18-pre",
       "hit": [
