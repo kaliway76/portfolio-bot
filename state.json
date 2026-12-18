@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797626091.5535157,
+    "last_insider_check": 1797629733.1785913,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797627214.8370373,
+    "last_volume_at": 1797630249.0913727,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797625802.3119628
+    "last_movers_at": 1797629410.4212348
   },
   "t_c27c6260da38": {
     "news": [
@@ -3945,11 +3945,11 @@
       "Spice Adam C.|2026-12-02|2026-12-01|-3300|55.3942|S",
       "Ricupati Agostino|2026-12-04|2026-12-02|-655|57.1123|S"
     ],
-    "last_spike_bar": "2026-12-18 14:03:00-05:00",
-    "last_spike_at": 1797620698.5664701,
-    "last_checked_bar": "2026-12-18 15:52:00-05:00",
+    "last_spike_bar": "2026-12-18 16:01:00-05:00",
+    "last_spike_at": 1797627775.201498,
+    "last_checked_bar": "2026-12-18 16:43:00-05:00",
     "ext_levels": {
-      "key": "2026-12-18-pre",
+      "key": "2026-12-18-post",
       "hit": []
     },
     "name": "Rocket",
@@ -4005,9 +4005,9 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-18 15:52:00-05:00",
+    "last_checked_bar": "2026-12-18 16:41:57-05:00",
     "ext_levels": {
-      "key": "2026-12-18-pre",
+      "key": "2026-12-18-post",
       "hit": []
     },
     "name": "UiPath",
@@ -4532,17 +4532,15 @@
       "Agrawal Nitin|2026-12-03|2026-12-01|-600|49.1767|S",
       "Agrawal Nitin|2026-12-15|2026-12-11|-64857|42.2664|S"
     ],
-    "last_spike_bar": "2026-12-18 15:03:00-05:00",
-    "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-18 15:52:00-05:00",
+    "last_spike_bar": "2026-12-18 16:00:00-05:00",
+    "last_spike_at": 1797627707.3305075,
+    "last_checked_bar": "2026-12-18 16:42:00-05:00",
     "ext_levels": {
-      "key": "2026-12-18-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-18-post",
+      "hit": []
     },
     "name": "CoreWeave",
-    "ext_move_at": 1797542126.3701637
+    "ext_move_at": 1797627907.6902936
   },
   "t_f67c2069ed36": {
     "news": [
@@ -4662,15 +4660,13 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:45:00-05:00",
     "last_spike_at": 1797626816.2878826,
-    "last_checked_bar": "2026-12-18 15:52:00-05:00",
+    "last_checked_bar": "2026-12-18 16:43:00-05:00",
     "ext_levels": {
-      "key": "2026-12-18-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-18-post",
+      "hit": []
     },
     "name": "Nuscale",
-    "ext_move_at": 1797455014.7093658
+    "ext_move_at": 1797628236.9869351
   },
   "t_c95abd93dc8c": {
     "news": [
@@ -4810,9 +4806,9 @@
     ],
     "last_spike_bar": "2026-12-18 15:52:00-05:00",
     "last_spike_at": 1797627214.8370373,
-    "last_checked_bar": "2026-12-18 15:52:00-05:00",
+    "last_checked_bar": "2026-12-18 16:40:34-05:00",
     "ext_levels": {
-      "key": "2026-12-18-pre",
+      "key": "2026-12-18-post",
       "hit": []
     },
     "ext_move_at": 1797282172.632878,
@@ -5324,9 +5320,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 15:52:00-05:00",
+    "last_checked_bar": "2026-12-18 16:42:00-05:00",
     "ext_levels": {
-      "key": "2026-12-18-pre",
+      "key": "2026-12-18-post",
       "hit": []
     },
     "name": "Oracle",
@@ -5838,12 +5834,10 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 15:52:00-05:00",
+    "last_checked_bar": "2026-12-18 16:43:00-05:00",
     "ext_levels": {
-      "key": "2026-12-18-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-18-post",
+      "hit": []
     },
     "name": "Intel",
     "ext_move_at": 1796853745.320858
@@ -6009,10 +6003,10 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-18 15:52:00-05:00",
+    "last_checked_bar": "2026-12-18 16:16:00-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-18-pre",
+      "key": "2026-12-18-post",
       "hit": []
     }
   },
@@ -6285,12 +6279,10 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
     "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-18 15:52:00-05:00",
+    "last_checked_bar": "2026-12-18 16:42:00-05:00",
     "ext_levels": {
-      "key": "2026-12-18-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-18-post",
+      "hit": []
     },
     "ext_move_at": 1797541966.3772392,
     "name": "Super"
