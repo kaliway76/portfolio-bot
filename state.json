@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797642449.3269894,
+    "last_insider_check": 1797644263.7989202,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797642467.9833326,
+    "last_volume_at": 1797645498.2371006,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797642014.5313804
+    "last_movers_at": 1797643813.307725
   },
   "t_c27c6260da38": {
     "news": [
@@ -3951,7 +3951,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:01:00-05:00",
     "last_spike_at": 1797627775.201498,
-    "last_checked_bar": "2026-12-18 19:59:49-05:00",
+    "last_checked_bar": "2026-12-18 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4009,7 +4009,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-18 19:59:52-05:00",
+    "last_checked_bar": "2026-12-18 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4538,7 +4538,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-18 19:59:55-05:00",
+    "last_checked_bar": "2026-12-18 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4659,12 +4659,16 @@
       "fh-144695196",
       "t-onthisdayin1938ottohahnsplittheuraniumatomandreleased100mill",
       "fh-144724835",
-      "t-nuscalepowersmrdrawsfreshattentionfromcentralasiansmragreeme"
+      "t-nuscalepowersmrdrawsfreshattentionfromcentralasiansmragreeme",
+      "fh-144737188",
+      "t-okloexpandsnuclearfuelalliancecanitfuellongtermgrowth",
+      "fh-144734113",
+      "t-nuscalesoars15asnuclearstocksrallywhitehouseadviserhailsthen"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 15:45:00-05:00",
     "last_spike_at": 1797626816.2878826,
-    "last_checked_bar": "2026-12-18 19:59:54-05:00",
+    "last_checked_bar": "2026-12-18 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4810,7 +4814,7 @@
     ],
     "last_spike_bar": "2026-12-18 15:52:00-05:00",
     "last_spike_at": 1797627214.8370373,
-    "last_checked_bar": "2026-12-18 19:58:02-05:00",
+    "last_checked_bar": "2026-12-18 19:58:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -5324,7 +5328,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 19:59:56-05:00",
+    "last_checked_bar": "2026-12-18 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -5838,7 +5842,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 19:59:49-05:00",
+    "last_checked_bar": "2026-12-18 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -6007,7 +6011,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-18 19:48:52-05:00",
+    "last_checked_bar": "2026-12-18 19:48:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-18-post",
@@ -6285,7 +6289,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
     "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-18 19:59:49-05:00",
+    "last_checked_bar": "2026-12-18 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
