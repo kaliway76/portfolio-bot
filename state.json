@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797671734.4672072,
+    "last_insider_check": 1797675368.3293476,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797672838.4404855,
+    "last_volume_at": 1797675819.9211326,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797672611.2926843
+    "last_movers_at": 1797674408.792297
   },
   "t_c27c6260da38": {
     "news": [
@@ -4830,8 +4830,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144642542",
-      "t-nasdaqcompositetodaywhatinvestorsneedtoknowbeforetheopeningb",
       "fh-144642318",
       "t-cerebrassharesjump8assusquehannasees38upside",
       "fh-144642329",
@@ -5329,7 +5327,9 @@
       "fh-144742896",
       "t-whyoraclesnextdividendraisecouldbemuchsmallerthanbefore",
       "fh-144742944",
-      "t-weekinreviewdec182026airoarsbackoilspikessilvermerges"
+      "t-weekinreviewdec182026airoarsbackoilspikessilvermerges",
+      "fh-144743282",
+      "t-oraclehasthemostridingonopenaisipoopenaiisabouthalfoftheback"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
