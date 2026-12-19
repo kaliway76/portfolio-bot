@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797675368.3293476,
+    "last_insider_check": 1797677201.481391,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797675819.9211326,
+    "last_volume_at": 1797678872.1778522,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797674408.792297
+    "last_movers_at": 1797678005.3105798
   },
   "t_c27c6260da38": {
     "news": [
@@ -6290,7 +6290,9 @@
       "fh-144732445",
       "t-supermicrocomputerdeepvaluemeetsgrossmarginuncertainty",
       "fh-144733910",
-      "t-chipsreachedmegaspeedviaapackagerlikedellorsupermicrosaystru"
+      "t-chipsreachedmegaspeedviaapackagerlikedellorsupermicrosaystru",
+      "fh-144743453",
+      "t-supermicrocomputernasdaqsmciisacheapvaluestockbackedbystrong"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
