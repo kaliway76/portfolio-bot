@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797693711.1673977,
+    "last_insider_check": 1797695521.275926,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797694096.967397,
+    "last_volume_at": 1797697136.937833,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797692411.2069921
+    "last_movers_at": 1797696001.519053
   },
   "t_c27c6260da38": {
     "news": [
@@ -4846,8 +4846,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144691583",
-      "t-analyststickswithoracledespitetherisksseesbigupsidein2027",
       "fh-144643920",
       "t-globalsportsanalyticsmarket20262034bysportcomponentdeploymen",
       "fh-144643756",
@@ -5345,7 +5343,9 @@
       "fh-144746064",
       "t-culperhighlightedchinaproblemsfornvidiainmayhereswhytheyrest",
       "fh-144746150",
-      "t-4idealsaferdividogsleadbarronspixpackof2627"
+      "t-4idealsaferdividogsleadbarronspixpackof2627",
+      "fh-144746314",
+      "t-thepentagonreportedlywantsa50billioncomputeinfusionamazonmic"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
