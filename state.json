@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797635189.8568895,
+    "last_insider_check": 1797638824.531157,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797636383.5278912,
+    "last_volume_at": 1797639439.2440424,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797634813.1708374
+    "last_movers_at": 1797638404.8412285
   },
   "t_c27c6260da38": {
     "news": [
@@ -3949,7 +3949,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:01:00-05:00",
     "last_spike_at": 1797627775.201498,
-    "last_checked_bar": "2026-12-18 18:25:00-05:00",
+    "last_checked_bar": "2026-12-18 19:16:08-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4007,7 +4007,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-18 18:10:39-05:00",
+    "last_checked_bar": "2026-12-18 19:11:33-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4536,7 +4536,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-18 18:25:00-05:00",
+    "last_checked_bar": "2026-12-18 19:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4662,7 +4662,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:45:00-05:00",
     "last_spike_at": 1797626816.2878826,
-    "last_checked_bar": "2026-12-18 18:23:30-05:00",
+    "last_checked_bar": "2026-12-18 19:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4808,7 +4808,7 @@
     ],
     "last_spike_bar": "2026-12-18 15:52:00-05:00",
     "last_spike_at": 1797627214.8370373,
-    "last_checked_bar": "2026-12-18 18:23:00-05:00",
+    "last_checked_bar": "2026-12-18 19:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4818,14 +4818,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144643446",
-      "t-aitradesellofflooksoverdonesaysdeepwatersgenemunster",
-      "fh-144643445",
-      "t-postmarketwrapdecember152026",
-      "fh-144642192",
-      "t-thecreditmarketsspeakthetruth",
-      "fh-144643444",
-      "t-optionsactionneocloudoptionsvolumesspike",
       "fh-144639526",
       "t-thedowwipesoutits2026gainashotcoreinflationovershadowsoracle",
       "fh-144642520",
@@ -5317,12 +5309,20 @@
       "fh-144694968",
       "t-hasgotroomtogosayscitizensanalystpatwalravensoforaclestocksh",
       "fh-144694976",
-      "t-istheaiboomover"
+      "t-istheaiboomover",
+      "fh-144734991",
+      "t-rentinggpusnowmeanspayingasmuchas40or50upfrontthatsbadnewsfo",
+      "fh-144734945",
+      "t-thismarketbounceisforrealactaccordingly",
+      "fh-144734988",
+      "t-3trendingstocksanalystsarewatchingtodaydecember18",
+      "fh-144734875",
+      "t-appleand4morestocksgetanalystattention"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 18:21:00-05:00",
+    "last_checked_bar": "2026-12-18 19:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -5332,8 +5332,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144423526",
-      "fh-144424018",
       "fh-144424157",
       "fh-144424156",
       "fh-144424751",
@@ -5831,12 +5829,14 @@
       "fh-144733884",
       "t-americaisontracktomanufacture4050ofitsadvancedchipssaystrump",
       "fh-144734023",
-      "t-cathiewoodsarktrimmeditsjobystakeinthethirdquarternowthestoc"
+      "t-cathiewoodsarktrimmeditsjobystakeinthethirdquarternowthestoc",
+      "fh-144734968",
+      "t-whatintelintctoldubsaboutserverchipdemand"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 18:25:00-05:00",
+    "last_checked_bar": "2026-12-18 19:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -6005,7 +6005,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-18 18:05:42-05:00",
+    "last_checked_bar": "2026-12-18 18:05:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-18-post",
@@ -6283,7 +6283,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
     "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-18 18:23:00-05:00",
+    "last_checked_bar": "2026-12-18 19:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
