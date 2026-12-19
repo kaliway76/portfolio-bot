@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797649744.5878503,
+    "last_insider_check": 1797653483.1489882,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797651542.2750611,
+    "last_volume_at": 1797654571.1912825,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797651014.2583313
+    "last_movers_at": 1797654604.401679
   },
   "t_c27c6260da38": {
     "news": [
@@ -4830,8 +4830,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144639526",
-      "t-thedowwipesoutits2026gainashotcoreinflationovershadowsoracle",
       "fh-144642520",
       "t-bloomenergyhas12gwridingonoraclesfullyfundedaibuildout",
       "fh-144642543",
@@ -5329,7 +5327,9 @@
       "fh-144734988",
       "t-3trendingstocksanalystsarewatchingtodaydecember18",
       "fh-144734875",
-      "t-appleand4morestocksgetanalystattention"
+      "t-appleand4morestocksgetanalystattention",
+      "fh-144740846",
+      "t-oraclestockisdownnearly40in2026butthisanalystsaysitisatopbuy"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
