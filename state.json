@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797708249.2508924,
+    "last_insider_check": 1797711901.082608,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797709289.0966415,
+    "last_volume_at": 1797712303.9949512,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797708606.3705678
+    "last_movers_at": 1797712207.5176644
   },
   "t_c27c6260da38": {
     "news": [
@@ -3918,7 +3918,9 @@
       "fh-144745460",
       "t-benzingasstockwhisperindexfivestocksinvestorssecretlymonitor",
       "fh-144745747",
-      "t-rocketlablaunchbottleneckandconnectivitytailwindsunderscorec"
+      "t-rocketlablaunchbottleneckandconnectivitytailwindsunderscorec",
+      "fh-144747507",
+      "t-intuitivemachinesisdown33in2026deadmoneyordueforabounce"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4031,14 +4033,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144511929",
-      "t-fromrotationtoliquidation",
-      "fh-144515420",
-      "t-99upsidefornvidiacantorfitzgeraldthinkssoandhereshow",
-      "fh-144515418",
-      "t-jimcramerneocloudsarethemostendangeredinaicoreweaveandnebius",
-      "fh-144516125",
-      "t-coreweaveneedstothreadtheneedle",
       "fh-144516256",
       "t-msftstockhasthemostatstakeasopenaissalesstallsamaltmanwarned",
       "fh-144516380",
@@ -4530,7 +4524,15 @@
       "fh-144745339",
       "t-nvidiareportedlywantsthefirst5anhourfromcloudpartnersgpustha",
       "fh-144746930",
-      "t-goldmansees225billionofshellfinancingnextyearchipsareeasytob"
+      "t-goldmansees225billionofshellfinancingnextyearchipsareeasytob",
+      "fh-144747511",
+      "t-attractiveentrypointkevinmahns10stockstobuybefore2027",
+      "fh-144747380",
+      "t-blackrockblkhasanewailendingriskinvestorsmaynotignore",
+      "fh-144747384",
+      "t-rumorssaysammightgetreplacedatopenaipergarymarcusmicrosoftho",
+      "fh-144747508",
+      "t-coreweavesoars36inaweekasaifundingfearseasetakeprofitsorbuym"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4846,14 +4848,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144643728",
-      "t-nvidiastockisdown43sincethefedsfirsthiketechspendingsurvived",
-      "fh-144643774",
-      "t-howopenaisdelayedipocouldbecomeariskfororaclestock",
-      "fh-144643724",
-      "t-marketchatteropenaisbidforadditionalcreditfacespushbackfromb",
-      "fh-144643926",
-      "t-whyarmholdingsstockjumpedtoday",
       "fh-144643931",
       "t-rareearthsamericasceodonswartzhomerafootprintgrew193sincesep",
       "fh-144643918",
@@ -5345,7 +5339,15 @@
       "fh-144746874",
       "t-oracleisdownby50thisyearbutnowmightbethebesttimetobuy",
       "fh-144746931",
-      "t-armsoars24inaweekonanthropicsroboticstieupandachipreboundtim"
+      "t-armsoars24inaweekonanthropicsroboticstieupandachipreboundtim",
+      "fh-144747382",
+      "t-cerebrasjustgained51inamonthcanitreallytriplerevenuein2027",
+      "fh-144747432",
+      "t-whatdoesoracleorclneedtofixafterthe24yearoracle24shellflaw",
+      "fh-144747431",
+      "t-oraclesstockcollapsedin2026isitabuyfor2027",
+      "fh-144747384",
+      "t-rumorssaysammightgetreplacedatopenaipergarymarcusmicrosoftho"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
