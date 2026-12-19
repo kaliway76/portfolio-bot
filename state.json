@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797684498.210702,
+    "last_insider_check": 1797686362.196573,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797684974.233681,
+    "last_volume_at": 1797687999.1233847,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797683413.3685954
+    "last_movers_at": 1797687018.12724
   },
   "t_c27c6260da38": {
     "news": [
@@ -4794,7 +4794,9 @@
       "fh-144737188",
       "t-okloexpandsnuclearfuelalliancecanitfuellongtermgrowth",
       "fh-144734113",
-      "t-nuscalesoars15asnuclearstocksrallywhitehouseadviserhailsthen"
+      "t-nuscalesoars15asnuclearstocksrallywhitehouseadviserhailsthen",
+      "fh-144740824",
+      "t-bwxtechnologiesvsoklowhichnuclearstockisthebetterbuyafternus"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4834,10 +4836,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144642506",
-      "t-financialautomationcapitalizeon151cagranda195billionglobalma",
-      "fh-144642431",
-      "t-pfizerstockfalls4isthe64dividendsaferthanin2009",
       "fh-144642328",
       "t-didoraclejustsavetheaitrade",
       "fh-144643730",
@@ -5333,7 +5331,11 @@
       "fh-144743731",
       "t-oraclesjupiterpipelineapprovalisbiggernewsforbloomenergythan",
       "fh-144743885",
-      "t-marketbeatweekinreview12141218"
+      "t-marketbeatweekinreview12141218",
+      "fh-144744447",
+      "t-oracleopenaidebtrefinancingrisksaheadtoocheaptoignore",
+      "fh-144744618",
+      "t-whatmovedmarketsthisweek"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
@@ -6016,7 +6018,9 @@
       "fh-144732444",
       "t-americas40trillionproblemiscomingforyourportfolio",
       "fh-144733280",
-      "t-sp500andbankingstocksanunusual2026divergenceandour2027outloo"
+      "t-sp500andbankingstocksanunusual2026divergenceandour2027outloo",
+      "fh-144744448",
+      "t-weeklyindicatorsashousingtanksandstockswobblewealtheffectspe"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
