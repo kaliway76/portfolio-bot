@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797638824.531157,
+    "last_insider_check": 1797642449.3269894,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797639439.2440424,
+    "last_volume_at": 1797642467.9833326,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797638404.8412285
+    "last_movers_at": 1797642014.5313804
   },
   "t_c27c6260da38": {
     "news": [
@@ -3906,7 +3906,9 @@
       "fh-144732272",
       "t-spacexplanstenstarshiplaunchpadsinlouisianasaysspacexspresid",
       "fh-144734062",
-      "t-rocketlabisdown61fromitsmayhighismorganstanleys103targettota"
+      "t-rocketlabisdown61fromitsmayhighismorganstanleys103targettota",
+      "fh-144735378",
+      "t-rocketlabsoars6asspacestocksrallyintospacexsweekendstarshipl"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3949,7 +3951,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:01:00-05:00",
     "last_spike_at": 1797627775.201498,
-    "last_checked_bar": "2026-12-18 19:16:08-05:00",
+    "last_checked_bar": "2026-12-18 19:59:49-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4007,7 +4009,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-18 19:11:33-05:00",
+    "last_checked_bar": "2026-12-18 19:59:52-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4017,10 +4019,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144509066",
-      "t-coreweavesinks5asnvidiaflagsneocloudfinancingdelayscramercal",
-      "fh-144509027",
-      "t-howthefedjustcrushedthestockmarket",
       "fh-144509356",
       "t-coreweavenebiusandirensharesfallasnvidiaflagsneocloudrisks",
       "fh-144509294",
@@ -4516,7 +4514,11 @@
       "fh-144733899",
       "t-irenstocksmassiveselloffmaybeoverlookingonekeydetail",
       "fh-144734119",
-      "t-whattoexpectfromthenewstocksjoiningthesp500andnasdaq100"
+      "t-whattoexpectfromthenewstocksjoiningthesp500andnasdaq100",
+      "fh-144735395",
+      "t-coreweavestockisdownmorethan50sincejoiningthenasdaq100indexf",
+      "fh-144734991",
+      "t-rentinggpusnowmeanspayingasmuchas40or50upfrontthatsbadnewsfo"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4536,7 +4538,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-18 19:15:00-05:00",
+    "last_checked_bar": "2026-12-18 19:59:55-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4662,7 +4664,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:45:00-05:00",
     "last_spike_at": 1797626816.2878826,
-    "last_checked_bar": "2026-12-18 19:15:00-05:00",
+    "last_checked_bar": "2026-12-18 19:59:54-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -4808,7 +4810,7 @@
     ],
     "last_spike_bar": "2026-12-18 15:52:00-05:00",
     "last_spike_at": 1797627214.8370373,
-    "last_checked_bar": "2026-12-18 19:15:00-05:00",
+    "last_checked_bar": "2026-12-18 19:58:02-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -5322,7 +5324,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 19:16:00-05:00",
+    "last_checked_bar": "2026-12-18 19:59:56-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -5836,7 +5838,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-18 19:15:00-05:00",
+    "last_checked_bar": "2026-12-18 19:59:49-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
@@ -6005,7 +6007,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-18 18:05:00-05:00",
+    "last_checked_bar": "2026-12-18 19:48:52-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-18-post",
@@ -6283,7 +6285,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
     "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-18 19:16:00-05:00",
+    "last_checked_bar": "2026-12-18 19:59:49-05:00",
     "ext_levels": {
       "key": "2026-12-18-post",
       "hit": []
