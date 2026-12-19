@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797686362.196573,
+    "last_insider_check": 1797690039.6091192,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797687999.1233847,
+    "last_volume_at": 1797691020.6630876,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797687018.12724
+    "last_movers_at": 1797690611.3878002
   },
   "t_c27c6260da38": {
     "news": [
@@ -3910,7 +3910,13 @@
       "fh-144735378",
       "t-rocketlabsoars6asspacestocksrallyintospacexsweekendstarshipl",
       "fh-144743885",
-      "t-marketbeatweekinreview12141218"
+      "t-marketbeatweekinreview12141218",
+      "fh-144744913",
+      "t-benzingabullsandbearsmicronnikeiridium",
+      "fh-144745183",
+      "t-spacestocktrackerbillackmanbacksspacexrocketlabclosesiridium",
+      "fh-144745460",
+      "t-benzingasstockwhisperindexfivestocksinvestorssecretlymonitor"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4021,10 +4027,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144509294",
-      "t-riotplatformsfalls5maradown7asbitcoinslipsbelow50000afterhaw",
-      "fh-144509044",
-      "t-vertivsinks8nebiusdownasnvidiawarnsofdelaysataidatacenterbui",
       "fh-144510047",
       "t-nvidiasendswarningoncoreweavestockafterbankofamericanod",
       "fh-144511929",
@@ -4520,7 +4522,11 @@
       "fh-144734991",
       "t-rentinggpusnowmeanspayingasmuchas40or50upfrontthatsbadnewsfo",
       "fh-144743004",
-      "t-coreweaveburningcashbutborrowingsmarter"
+      "t-coreweaveburningcashbutborrowingsmarter",
+      "fh-144744915",
+      "t-whatisgoingonwithnvidiastockonfriday",
+      "fh-144745339",
+      "t-nvidiareportedlywantsthefirst5anhourfromcloudpartnersgpustha"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4836,20 +4842,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144642328",
-      "t-didoraclejustsavetheaitrade",
-      "fh-144643730",
-      "t-spyrsledjraisecuresbarbadoshotelcontractandprovidescorporate",
-      "fh-144643729",
-      "t-oraclesq2revenuestopestimatesonclouddemandholdthestocknow",
-      "fh-144643725",
-      "t-oraclejuststruckararechipswapdealwithgooglewhyicantstopbuyin",
-      "fh-144643720",
-      "t-oracleresoldmicrosoftsreturnedgpusata12premiumoraclesopenair",
-      "fh-144643777",
-      "t-oraclestockjumped10to108itslast10bigjumpsallfadedwillthisone",
-      "fh-144641103",
-      "t-oraclethebearswillbeprovenwrongin2027",
       "fh-144691587",
       "t-oraclehas3rolesinopenaisbusinessitscoceojustspelledthemout",
       "fh-144644661",
@@ -5335,7 +5327,21 @@
       "fh-144744447",
       "t-oracleopenaidebtrefinancingrisksaheadtoocheaptoignore",
       "fh-144744618",
-      "t-whatmovedmarketsthisweek"
+      "t-whatmovedmarketsthisweek",
+      "fh-144744902",
+      "t-11of11sectorsriseinfridaytradingasgrowthsectorsprovideleader",
+      "fh-144744901",
+      "t-11of11sectorsriseinfridaytradingascommunicationservicesleads",
+      "fh-144744914",
+      "t-anthropictops2trillionnikestockeyesitsworstyeareverthisweeko",
+      "fh-144744913",
+      "t-benzingabullsandbearsmicronnikeiridium",
+      "fh-144745181",
+      "t-microsoftisntwaitinguntil2029forquantumsafeencryptionspeedsu",
+      "fh-144745179",
+      "t-anthropicmicronoracleandmore5stocksinvestorscouldntstopbuzzi",
+      "fh-144745483",
+      "t-threesectorsofthemarketiamavoidingandoneiambuying"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
