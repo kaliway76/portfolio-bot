@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797690039.6091192,
+    "last_insider_check": 1797693711.1673977,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797691020.6630876,
+    "last_volume_at": 1797694096.967397,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797690611.3878002
+    "last_movers_at": 1797692411.2069921
   },
   "t_c27c6260da38": {
     "news": [
@@ -3916,7 +3916,9 @@
       "fh-144745183",
       "t-spacestocktrackerbillackmanbacksspacexrocketlabclosesiridium",
       "fh-144745460",
-      "t-benzingasstockwhisperindexfivestocksinvestorssecretlymonitor"
+      "t-benzingasstockwhisperindexfivestocksinvestorssecretlymonitor",
+      "fh-144745747",
+      "t-rocketlablaunchbottleneckandconnectivitytailwindsunderscorec"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4010,7 +4012,9 @@
       "fh-144643029",
       "t-aipoweredsoftwaretestingtoolmarketforecasttogrowfrom373billi",
       "fh-144691123",
-      "t-mizuhomaintainsneutralonuipathlowerspricetargetto9"
+      "t-mizuhomaintainsneutralonuipathlowerspricetargetto9",
+      "fh-144746134",
+      "t-wellsfargomaintainsequalweightonuipathlowerspricetargetto10"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
@@ -4842,10 +4846,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144691587",
-      "t-oraclehas3rolesinopenaisbusinessitscoceojustspelledthemout",
-      "fh-144644661",
-      "t-oraclewerefinallychangingouropinionratingupgrade",
       "fh-144691583",
       "t-analyststickswithoracledespitetherisksseesbigupsidein2027",
       "fh-144643920",
@@ -5341,7 +5341,11 @@
       "fh-144745179",
       "t-anthropicmicronoracleandmore5stocksinvestorscouldntstopbuzzi",
       "fh-144745483",
-      "t-threesectorsofthemarketiamavoidingandoneiambuying"
+      "t-threesectorsofthemarketiamavoidingandoneiambuying",
+      "fh-144746064",
+      "t-culperhighlightedchinaproblemsfornvidiainmayhereswhytheyrest",
+      "fh-144746150",
+      "t-4idealsaferdividogsleadbarronspixpackof2627"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
