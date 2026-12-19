@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797668080.808044,
+    "last_insider_check": 1797671734.4672072,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797669790.6045618,
+    "last_volume_at": 1797672838.4404855,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797669014.908705
+    "last_movers_at": 1797672611.2926843
   },
   "t_c27c6260da38": {
     "news": [
@@ -4019,8 +4019,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144509356",
-      "t-coreweavenebiusandirensharesfallasnvidiaflagsneocloudrisks",
       "fh-144509294",
       "t-riotplatformsfalls5maradown7asbitcoinslipsbelow50000afterhaw",
       "fh-144509044",
@@ -4518,7 +4516,9 @@
       "fh-144735395",
       "t-coreweavestockisdownmorethan50sincejoiningthenasdaq100indexf",
       "fh-144734991",
-      "t-rentinggpusnowmeanspayingasmuchas40or50upfrontthatsbadnewsfo"
+      "t-rentinggpusnowmeanspayingasmuchas40or50upfrontthatsbadnewsfo",
+      "fh-144743004",
+      "t-coreweaveburningcashbutborrowingsmarter"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5344,12 +5344,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144424157",
-      "fh-144424156",
-      "fh-144424751",
-      "fh-144436329",
-      "fh-144454242",
-      "t-davidtepperand108otherbigfundspiledintochipstockssitimeis56b",
       "fh-144458342",
       "t-bigtechaispendingontracktotop1trillionrivalingdotcomtelecomb",
       "fh-144463288",
@@ -5843,7 +5837,13 @@
       "fh-144734023",
       "t-cathiewoodsarktrimmeditsjobystakeinthethirdquarternowthestoc",
       "fh-144734968",
-      "t-whatintelintctoldubsaboutserverchipdemand"
+      "t-whatintelintctoldubsaboutserverchipdemand",
+      "fh-144743126",
+      "t-sp500stocksgappingdownandfallingintodayssession",
+      "fh-144743132",
+      "t-mostactivestocksintodaysussessionnivfnvdaandcdtleadvolume",
+      "fh-144743133",
+      "t-mostactivesp500stocksondecember18semiconductorandconsumernam"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
