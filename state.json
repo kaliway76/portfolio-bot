@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797702770.5194411,
+    "last_insider_check": 1797704578.3389306,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797703178.279794,
+    "last_volume_at": 1797706217.4244525,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797703211.5882723
+    "last_movers_at": 1797705005.5834885
   },
   "t_c27c6260da38": {
     "news": [
@@ -4031,8 +4031,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144510047",
-      "t-nvidiasendswarningoncoreweavestockafterbankofamericanod",
       "fh-144511929",
       "t-fromrotationtoliquidation",
       "fh-144515420",
@@ -4530,7 +4528,9 @@
       "fh-144744915",
       "t-whatisgoingonwithnvidiastockonfriday",
       "fh-144745339",
-      "t-nvidiareportedlywantsthefirst5anhourfromcloudpartnersgpustha"
+      "t-nvidiareportedlywantsthefirst5anhourfromcloudpartnersgpustha",
+      "fh-144746930",
+      "t-goldmansees225billionofshellfinancingnextyearchipsareeasytob"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4846,10 +4846,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144643756",
-      "t-replitacquiresclinetoaccelerateenterpriseaisoftwaredevelopme",
-      "fh-144691582",
-      "t-forgettheearningsbeatoraclebondsarestillflashinga9warning",
       "fh-144643728",
       "t-nvidiastockisdown43sincethefedsfirsthiketechspendingsurvived",
       "fh-144643774",
@@ -5345,7 +5341,11 @@
       "fh-144746314",
       "t-thepentagonreportedlywantsa50billioncomputeinfusionamazonmic",
       "fh-144746738",
-      "t-jimcramersguidetoinvestingwhyangerisoneofaninvestorsworstene"
+      "t-jimcramersguidetoinvestingwhyangerisoneofaninvestorsworstene",
+      "fh-144746874",
+      "t-oracleisdownby50thisyearbutnowmightbethebesttimetobuy",
+      "fh-144746931",
+      "t-armsoars24inaweekonanthropicsroboticstieupandachipreboundtim"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
@@ -5360,8 +5360,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144463277",
-      "t-usexaminingawsmicrosoftroleinenablingchineseaccesstoadvanced",
       "fh-144463644",
       "t-whatsgoingonwithintelstocktuesday",
       "fh-144463797",
@@ -5859,7 +5857,9 @@
       "fh-144743674",
       "t-3aiinfrastructurestocksinvestorsarewatchingafternvidiastockf",
       "fh-144743828",
-      "t-a12billionfundboughtthese3stockslastquarter"
+      "t-a12billionfundboughtthese3stockslastquarter",
+      "fh-144746924",
+      "t-formersecbranchchiefwhoregulatesthegovernmentwhenitbuysstock"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
