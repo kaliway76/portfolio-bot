@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797726537.6371078,
+    "last_insider_check": 1797730193.041913,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797727505.767621,
+    "last_volume_at": 1797730520.417703,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797726607.8518345
+    "last_movers_at": 1797730212.365997
   },
   "t_c27c6260da38": {
     "news": [
@@ -4683,7 +4683,11 @@
       "fh-144734113",
       "t-nuscalesoars15asnuclearstocksrallywhitehouseadviserhailsthen",
       "fh-144740824",
-      "t-bwxtechnologiesvsoklowhichnuclearstockisthebetterbuyafternus"
+      "t-bwxtechnologiesvsoklowhichnuclearstockisthebetterbuyafternus",
+      "fh-144745166",
+      "t-thenewamericannuclearrenaissanceishereoklojustgained21inawee",
+      "fh-144749148",
+      "t-nuclearstocknewcleosoars61inaday"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 15:45:00-05:00",
@@ -4856,8 +4860,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144643918",
-      "t-theywerelaidoffintheaiboombuttheyrestillbettingontech",
       "fh-144643722",
       "t-whatdoesoracleorclresellingagpuclustersoquicklysayaboutaidem",
       "fh-144693730",
@@ -5355,7 +5357,9 @@
       "fh-144747384",
       "t-rumorssaysammightgetreplacedatopenaipergarymarcusmicrosoftho",
       "fh-144748778",
-      "t-cramersopenaiwarningsendsasignaltooraclestockinvestors"
+      "t-cramersopenaiwarningsendsasignaltooraclestockinvestors",
+      "fh-144749855",
+      "t-cerebrascbrsgetsamassivedoubledigitgainthisdevelopmentbolste"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
