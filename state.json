@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797766411.0338974,
+    "last_insider_check": 1797768251.2263443,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797766937.4886372,
+    "last_volume_at": 1797770014.9276257,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797766201.857179
+    "last_movers_at": 1797769803.637665
   },
   "t_c27c6260da38": {
     "news": [
@@ -3926,7 +3926,9 @@
       "fh-144748799",
       "t-lockheedmartinstockand2defensecontractorswithlongtermrevenue",
       "fh-144751166",
-      "t-spacexisrewritingtherulesofthespaceindustrywhichstockscouldb"
+      "t-spacexisrewritingtherulesofthespaceindustrywhichstockscouldb",
+      "fh-144766547",
+      "t-rocketlabhasfallen14in2026whatwillittaketogetbackto65"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4039,8 +4041,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144519064",
-      "t-crwvnbisireninfocusbroadcomsaysitwontpursuestandaloneneoclou",
       "fh-144528150",
       "t-wallstreetdrops3onahawkishfedandaifundingfearsasbirkenstockb",
       "fh-144533663",
@@ -4538,7 +4538,9 @@
       "fh-144750570",
       "t-inspotlightcoreweavecrwvgets36boostfromthismajordevelopment",
       "fh-144764823",
-      "t-oracleisdown33inayearwhatwillittaketogetorclstockbackto175"
+      "t-oracleisdown33inayearwhatwillittaketogetorclstockbackto175",
+      "fh-144768150",
+      "t-wallstreetweekahead"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4864,8 +4866,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144693943",
-      "t-gaspipefororacleopenainewmexicodatacenterwinsapproval",
       "fh-144693738",
       "t-txnvscbrswhichsemiconductorstockisabetterbuynow",
       "fh-144693843",
@@ -5363,7 +5363,9 @@
       "fh-144762305",
       "t-oracleriskrewarddynamicstillfavorsthebuyers",
       "fh-144764823",
-      "t-oracleisdown33inayearwhatwillittaketogetorclstockbackto175"
+      "t-oracleisdown33inayearwhatwillittaketogetorclstockbackto175",
+      "fh-144768280",
+      "t-oraclehasjustdeliveredincrediblenewsfornvidiainvestorsmaking"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
@@ -6328,7 +6330,9 @@
       "fh-144733910",
       "t-chipsreachedmegaspeedviaapackagerlikedellorsupermicrosaystru",
       "fh-144743453",
-      "t-supermicrocomputernasdaqsmciisacheapvaluestockbackedbystrong"
+      "t-supermicrocomputernasdaqsmciisacheapvaluestockbackedbystrong",
+      "fh-144768326",
+      "t-supermicrosoars21inaweekevenaslutnicksayssmuggledchipslikely"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
