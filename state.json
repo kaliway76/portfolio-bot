@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797777439.0987334,
+    "last_insider_check": 1797781085.002132,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797779113.0900433,
+    "last_volume_at": 1797782119.3680458,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797778803.6928818
+    "last_movers_at": 1797780606.8529935
   },
   "t_c27c6260da38": {
     "news": [
@@ -4866,8 +4866,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144693843",
-      "t-micronmayjustlightthewayforsantawhodoesntwantchipsinsteadofc",
       "fh-144693737",
       "t-susquehannaseescerebrasstockat150andcienaat350",
       "fh-144693942",
@@ -5365,7 +5363,9 @@
       "fh-144768280",
       "t-oraclehasjustdeliveredincrediblenewsfornvidiainvestorsmaking",
       "fh-144768902",
-      "t-oracleandopenaisprojectjupitergaspipelineisdelayedagaintomay"
+      "t-oracleandopenaisprojectjupitergaspipelineisdelayedagaintomay",
+      "fh-144769263",
+      "t-hyperscalerspendingcouldreach33ofgdpin2027whatdoaistockinves"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
