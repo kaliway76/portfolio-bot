@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797722872.5360024,
+    "last_insider_check": 1797726537.6371078,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797724446.728582,
+    "last_volume_at": 1797727505.767621,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797723006.0260913
+    "last_movers_at": 1797726607.8518345
   },
   "t_c27c6260da38": {
     "news": [
@@ -3922,7 +3922,9 @@
       "fh-144747507",
       "t-intuitivemachinesisdown33in2026deadmoneyordueforabounce",
       "fh-144748096",
-      "t-techbillionairemarcandreessensfirmhas92ofits1989billionstock"
+      "t-techbillionairemarcandreessensfirmhas92ofits1989billionstock",
+      "fh-144748799",
+      "t-lockheedmartinstockand2defensecontractorswithlongtermrevenue"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4810,7 +4812,11 @@
       "fh-144734113",
       "t-nuscalesoars15asnuclearstocksrallywhitehouseadviserhailsthen",
       "fh-144740824",
-      "t-bwxtechnologiesvsoklowhichnuclearstockisthebetterbuyafternus"
+      "t-bwxtechnologiesvsoklowhichnuclearstockisthebetterbuyafternus",
+      "fh-144745166",
+      "t-thenewamericannuclearrenaissanceishereoklojustgained21inawee",
+      "fh-144749148",
+      "t-nuclearstocknewcleosoars61inaday"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4850,8 +4856,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144643931",
-      "t-rareearthsamericasceodonswartzhomerafootprintgrew193sincesep",
       "fh-144643918",
       "t-theywerelaidoffintheaiboombuttheyrestillbettingontech",
       "fh-144643722",
@@ -5349,7 +5353,9 @@
       "fh-144747431",
       "t-oraclesstockcollapsedin2026isitabuyfor2027",
       "fh-144747384",
-      "t-rumorssaysammightgetreplacedatopenaipergarymarcusmicrosoftho"
+      "t-rumorssaysammightgetreplacedatopenaipergarymarcusmicrosoftho",
+      "fh-144748778",
+      "t-cramersopenaiwarningsendsasignaltooraclestockinvestors"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
