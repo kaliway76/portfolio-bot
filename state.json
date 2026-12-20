@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797786528.4427464,
+    "last_insider_check": 1797790200.5282717,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797788226.3368495,
+    "last_volume_at": 1797791252.6877325,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797787804.5953565
+    "last_movers_at": 1797789608.7451935
   },
   "t_c27c6260da38": {
     "news": [
@@ -3928,7 +3928,9 @@
       "fh-144751166",
       "t-spacexisrewritingtherulesofthespaceindustrywhichstockscouldb",
       "fh-144766547",
-      "t-rocketlabhasfallen14in2026whatwillittaketogetbackto65"
+      "t-rocketlabhasfallen14in2026whatwillittaketogetbackto65",
+      "fh-144770437",
+      "t-rocketlabreached100launchesjustbeforejimcramerreconsideredth"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4041,8 +4043,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144533663",
-      "t-debtfundedaibuildoutismuchmoresensitivetointerestratehikespe",
       "fh-144532813",
       "t-aistocksaregettinghammereddatacenterdelaysandpowergridfearsa",
       "fh-144533672",
@@ -4540,7 +4540,9 @@
       "fh-144768150",
       "t-wallstreetweekahead",
       "fh-144769579",
-      "t-coreweavestockisup40in4daysshortsellersarestillcircling"
+      "t-coreweavestockisup40in4daysshortsellersarestillcircling",
+      "fh-144770372",
+      "t-insidersarepouringmillionsintothese3techstocksaftermajorsell"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5380,8 +5382,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144463796",
-      "t-canintelstockhit72",
       "fh-144463645",
       "t-nvidiastockpoisedtosnap5daylosingstreakasinvestorsawaitfinan",
       "fh-144464931",
@@ -5879,7 +5879,9 @@
       "fh-144750172",
       "t-intelstockhasralliedabout15in3dayshereswhereistandonitnow",
       "fh-144769655",
-      "t-tsmcs226billiontexasbetcouldreshapeamericaschipmakinglandsca"
+      "t-tsmcs226billiontexasbetcouldreshapeamericaschipmakinglandsca",
+      "fh-144770297",
+      "t-5stocksjimcramerchangedhismindaboutin2026"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
@@ -6336,7 +6338,9 @@
       "fh-144743453",
       "t-supermicrocomputernasdaqsmciisacheapvaluestockbackedbystrong",
       "fh-144768326",
-      "t-supermicrosoars21inaweekevenaslutnicksayssmuggledchipslikely"
+      "t-supermicrosoars21inaweekevenaslutnicksayssmuggledchipslikely",
+      "fh-144770427",
+      "t-nvidiavssupermicrocomputerwhichbeatendownartificialintellige"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
