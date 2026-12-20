@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797730193.041913,
+    "last_insider_check": 1797732056.2177846,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797730520.417703,
+    "last_volume_at": 1797733575.1689503,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797730212.365997
+    "last_movers_at": 1797732008.046558
   },
   "t_c27c6260da38": {
     "news": [
@@ -4037,8 +4037,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144516256",
-      "t-msftstockhasthemostatstakeasopenaissalesstallsamaltmanwarned",
       "fh-144516380",
       "t-applieddigitalapldistakinganotherhithereswhathappened",
       "fh-144519064",
@@ -4536,7 +4534,9 @@
       "fh-144747384",
       "t-rumorssaysammightgetreplacedatopenaipergarymarcusmicrosoftho",
       "fh-144747508",
-      "t-coreweavesoars36inaweekasaifundingfearseasetakeprofitsorbuym"
+      "t-coreweavesoars36inaweekasaifundingfearseasetakeprofitsorbuym",
+      "fh-144750570",
+      "t-inspotlightcoreweavecrwvgets36boostfromthismajordevelopment"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5374,8 +5374,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144463644",
-      "t-whatsgoingonwithintelstocktuesday",
       "fh-144463797",
       "t-marvellpushesscaleupopticswhileintelchasesa73breboundwiringb",
       "fh-144463796",
@@ -5873,7 +5871,9 @@
       "fh-144743828",
       "t-a12billionfundboughtthese3stockslastquarter",
       "fh-144746924",
-      "t-formersecbranchchiefwhoregulatesthegovernmentwhenitbuysstock"
+      "t-formersecbranchchiefwhoregulatesthegovernmentwhenitbuysstock",
+      "fh-144750172",
+      "t-intelstockhasralliedabout15in3dayshereswhereistandonitnow"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
