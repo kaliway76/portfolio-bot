@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797757643.1204836,
+    "last_insider_check": 1797762772.8877907,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797757849.9115736,
+    "last_volume_at": 1797763936.339296,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797757214.012477
+    "last_movers_at": 1797762611.7370212
   },
   "t_c27c6260da38": {
     "news": [
@@ -4039,8 +4039,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144516380",
-      "t-applieddigitalapldistakinganotherhithereswhathappened",
       "fh-144519064",
       "t-crwvnbisireninfocusbroadcomsaysitwontpursuestandaloneneoclou",
       "fh-144528150",
@@ -4538,7 +4536,9 @@
       "fh-144747508",
       "t-coreweavesoars36inaweekasaifundingfearseasetakeprofitsorbuym",
       "fh-144750570",
-      "t-inspotlightcoreweavecrwvgets36boostfromthismajordevelopment"
+      "t-inspotlightcoreweavecrwvgets36boostfromthismajordevelopment",
+      "fh-144764823",
+      "t-oracleisdown33inayearwhatwillittaketogetorclstockbackto175"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4689,7 +4689,9 @@
       "fh-144745166",
       "t-thenewamericannuclearrenaissanceishereoklojustgained21inawee",
       "fh-144749148",
-      "t-nuclearstocknewcleosoars61inaday"
+      "t-nuclearstocknewcleosoars61inaday",
+      "fh-144761955",
+      "t-3nuclearpowerstockswithrealsmrprojectsinvestorscanwatch"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 15:45:00-05:00",
@@ -4862,8 +4864,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144643722",
-      "t-whatdoesoracleorclresellingagpuclustersoquicklysayaboutaidem",
       "fh-144693730",
       "t-predictiveandprescriptiveanalyticsmarketsizeshareandgrowthfo",
       "fh-144693943",
@@ -5361,7 +5361,9 @@
       "fh-144748778",
       "t-cramersopenaiwarningsendsasignaltooraclestockinvestors",
       "fh-144749855",
-      "t-cerebrascbrsgetsamassivedoubledigitgainthisdevelopmentbolste"
+      "t-cerebrascbrsgetsamassivedoubledigitgainthisdevelopmentbolste",
+      "fh-144762305",
+      "t-oracleriskrewarddynamicstillfavorsthebuyers"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
