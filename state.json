@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797771904.614979,
+    "last_insider_check": 1797775597.162361,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797773044.197389,
+    "last_volume_at": 1797776064.009938,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797771609.3105814
+    "last_movers_at": 1797775202.881233
   },
   "t_c27c6260da38": {
     "news": [
@@ -4866,8 +4866,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144693738",
-      "t-txnvscbrswhichsemiconductorstockisabetterbuynow",
       "fh-144693843",
       "t-micronmayjustlightthewayforsantawhodoesntwantchipsinsteadofc",
       "fh-144693737",
@@ -5365,7 +5363,9 @@
       "fh-144764823",
       "t-oracleisdown33inayearwhatwillittaketogetorclstockbackto175",
       "fh-144768280",
-      "t-oraclehasjustdeliveredincrediblenewsfornvidiainvestorsmaking"
+      "t-oraclehasjustdeliveredincrediblenewsfornvidiainvestorsmaking",
+      "fh-144768902",
+      "t-oracleandopenaisprojectjupitergaspipelineisdelayedagaintomay"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
@@ -6050,7 +6050,9 @@
       "fh-144733280",
       "t-sp500andbankingstocksanunusual2026divergenceandour2027outloo",
       "fh-144744448",
-      "t-weeklyindicatorsashousingtanksandstockswobblewealtheffectspe"
+      "t-weeklyindicatorsashousingtanksandstockswobblewealtheffectspe",
+      "fh-144768807",
+      "t-ataleoftwomarketsmy2027outlook"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
