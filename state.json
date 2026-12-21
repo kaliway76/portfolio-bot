@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797851002.084009,
+    "last_insider_check": 1797854686.400748,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797852234.3021803,
+    "last_volume_at": 1797855261.8045886,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797850814.9202027
+    "last_movers_at": 1797854409.084196
   },
   "t_c27c6260da38": {
     "news": [
@@ -3977,7 +3977,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:01:00-05:00",
     "last_spike_at": 1797627775.201498,
-    "last_checked_bar": "2026-12-21 06:22:00-05:00",
+    "last_checked_bar": "2026-12-21 07:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4041,7 +4041,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-21 06:14:49-05:00",
+    "last_checked_bar": "2026-12-21 07:13:13-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -4570,7 +4570,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-21 06:22:37-05:00",
+    "last_checked_bar": "2026-12-21 07:12:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4716,7 +4716,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:45:00-05:00",
     "last_spike_at": 1797626816.2878826,
-    "last_checked_bar": "2026-12-21 06:21:00-05:00",
+    "last_checked_bar": "2026-12-21 07:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -4848,7 +4848,9 @@
       "fh-144767825",
       "t-nuscaleisdown21inamonthwhatwillittaketogetsmrstockbackto391",
       "fh-144773392",
-      "t-centrusenergyisdown67in2026deadmoneyordueforabounce"
+      "t-centrusenergyisdown67in2026deadmoneyordueforabounce",
+      "fh-144778619",
+      "t-oils2026rallyleftnuclearrenewablestocksbehindin2026bdcocneye"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4878,10 +4880,12 @@
     ],
     "last_spike_bar": "2026-12-18 15:52:00-05:00",
     "last_spike_at": 1797627214.8370373,
-    "last_checked_bar": "2026-12-21 06:22:49-05:00",
+    "last_checked_bar": "2026-12-21 07:12:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
-      "hit": []
+      "hit": [
+        "3"
+      ]
     },
     "ext_move_at": 1797282172.632878,
     "name": "Oklo"
@@ -5392,7 +5396,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 06:22:00-05:00",
+    "last_checked_bar": "2026-12-21 07:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -5405,8 +5409,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144463645",
-      "t-nvidiastockpoisedtosnap5daylosingstreakasinvestorsawaitfinan",
       "fh-144464931",
       "t-trumpsaysnvidiaiswasperhapsthemostimportantcompanyintheworld",
       "fh-144464930",
@@ -5904,12 +5906,14 @@
       "fh-144769655",
       "t-tsmcs226billiontexasbetcouldreshapeamericaschipmakinglandsca",
       "fh-144770297",
-      "t-5stocksjimcramerchangedhismindaboutin2026"
+      "t-5stocksjimcramerchangedhismindaboutin2026",
+      "fh-144782469",
+      "t-ownansp500fundyouownnvidiasfall"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 06:22:00-05:00",
+    "last_checked_bar": "2026-12-21 07:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -6370,7 +6374,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
     "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-21 06:21:00-05:00",
+    "last_checked_bar": "2026-12-21 07:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
