@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797860137.8615267,
+    "last_insider_check": 1797863784.052104,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797861368.527461,
+    "last_volume_at": 1797864373.898381,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797859813.2003615
+    "last_movers_at": 1797863409.0715482
   },
   "t_c27c6260da38": {
     "news": [
@@ -3936,7 +3936,15 @@
       "fh-144771855",
       "t-redwireisdown75fromitsmayhighdespitearecord620millionbacklog",
       "fh-144782891",
-      "t-jefferiesseesgrowingopportunitiesindefensespaceaseuropeadvan"
+      "t-jefferiesseesgrowingopportunitiesindefensespaceaseuropeadvan",
+      "fh-144783371",
+      "t-rocketlabexecutesfirstmissionunderitslargestlaunchcontractev",
+      "fh-144783785",
+      "t-jimcramersawaspeculativebubbleinplanetlabsitsdown74fromitsma",
+      "fh-144783666",
+      "t-canrklbs591mcontractexpanditssatellitemanufacturingbusiness",
+      "fh-144783783",
+      "t-rocketlabshedmorethan45ofitsvalueover6monthshereswhyonerespe"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3979,7 +3987,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:01:00-05:00",
     "last_spike_at": 1797627775.201498,
-    "last_checked_bar": "2026-12-21 08:54:00-05:00",
+    "last_checked_bar": "2026-12-21 09:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4043,7 +4051,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-21 08:50:00-05:00",
+    "last_checked_bar": "2026-12-21 09:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -4572,7 +4580,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-21 08:55:00-05:00",
+    "last_checked_bar": "2026-12-21 09:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4713,12 +4721,14 @@
       "fh-144771743",
       "t-nuscalestockhaslostabout80in2026heresthepriceiexpectattheend",
       "fh-144778619",
-      "t-oils2026rallyleftnuclearrenewablestocksbehindin2026bdcocneye"
+      "t-oils2026rallyleftnuclearrenewablestocksbehindin2026bdcocneye",
+      "fh-144783355",
+      "t-reporteddecember20usexpandscivilnuclearcooperationwithkazakh"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-18 15:45:00-05:00",
-    "last_spike_at": 1797626816.2878826,
-    "last_checked_bar": "2026-12-21 08:55:00-05:00",
+    "last_spike_bar": "2026-12-21 09:30:00-05:00",
+    "last_spike_at": 1797863516.2203503,
+    "last_checked_bar": "2026-12-21 09:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4855,7 +4865,9 @@
       "fh-144773392",
       "t-centrusenergyisdown67in2026deadmoneyordueforabounce",
       "fh-144778619",
-      "t-oils2026rallyleftnuclearrenewablestocksbehindin2026bdcocneye"
+      "t-oils2026rallyleftnuclearrenewablestocksbehindin2026bdcocneye",
+      "fh-144783355",
+      "t-reporteddecember20usexpandscivilnuclearcooperationwithkazakh"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4883,9 +4895,9 @@
       "Renner Alexandra|2026-12-15|2026-12-14|-504|18.9225|S",
       "Hanson John|2026-12-15|2026-12-14|-489|18.9225|S"
     ],
-    "last_spike_bar": "2026-12-18 15:52:00-05:00",
-    "last_spike_at": 1797627214.8370373,
-    "last_checked_bar": "2026-12-21 08:55:00-05:00",
+    "last_spike_bar": "2026-12-21 09:31:00-05:00",
+    "last_spike_at": 1797863516.2203503,
+    "last_checked_bar": "2026-12-21 09:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4893,31 +4905,11 @@
         "5"
       ]
     },
-    "ext_move_at": 1797860657.0802047,
+    "ext_move_at": 1797863444.8174183,
     "name": "Oklo"
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144690842",
-      "t-nvidiawillrisetotheoccasionwithorwithoutjensenhuangsaysedyar",
-      "fh-144691092",
-      "t-dpgmixedutilityandmidstreamportfoliocouldbegoodincurrentcond",
-      "fh-144645098",
-      "t-nikestockdown47taxlossorjanuarybounce",
-      "fh-144645094",
-      "t-oraclestocksclimb539evenasfilingreveals133billioncustomerref",
-      "fh-144644939",
-      "t-muskagentswilluse1000xmoretokensthanhumanswithin2to3yearstha",
-      "fh-144645040",
-      "t-wednesdayrallytrimsweeklylossesassemiconductorgaugejumpsover",
-      "fh-144645096",
-      "t-muskifspacexonlyachieved80growththatwouldbeadisappointmenthe",
-      "fh-144639861",
-      "t-microntechnologystockissurgingwednesdaywhatsgoingon",
-      "fh-144640056",
-      "t-generalmotorstorallyaround30hereare10topanalystforecastsforw",
-      "fh-144645390",
-      "t-oraclestillaholdasthebalancingactcontinues",
       "fh-144646315",
       "t-hasoraclestockfinallyhitbottomwhatthechartstellus",
       "fh-144645092",
@@ -5397,12 +5389,32 @@
       "fh-144782100",
       "t-hyperscalercapexgrowthcouldslowmorethanconsensusexpectssayss",
       "fh-144783236",
-      "t-sp500premarketgainersondecember212026vistraoracleandalphabet"
+      "t-sp500premarketgainersondecember212026vistraoracleandalphabet",
+      "fh-144783390",
+      "t-dowjonesandsp500weeklyoutlookwillthesantaclausrallycontinue",
+      "fh-144783461",
+      "t-aigiantsarerushingtorecruitenergyexpertstomeetmassivepowerne",
+      "fh-144783457",
+      "t-whybroadcomissteppinginaslenderstightentheleashonopenai",
+      "fh-144783612",
+      "t-cognizantbringsopenaitoenterprisefinanceteamswiththelaunchof",
+      "fh-144783611",
+      "t-nuclearstocksrallyasaifundingfearseasewedbushsays",
+      "fh-144783467",
+      "t-canoraclestockhit170",
+      "fh-144783453",
+      "t-palantirstockisabout3asharefrom500billiontimetotakeprofits",
+      "fh-144783437",
+      "t-googlescloudbusinesscouldchangehowinvestorsvaluealphabet",
+      "fh-144783609",
+      "t-oraclecoceosays500peoplecouldrunitscloudbusiness93fewerthano",
+      "fh-144783792",
+      "t-oracle15xisagift"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 08:55:00-05:00",
+    "last_checked_bar": "2026-12-21 09:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -5415,10 +5427,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144464931",
-      "t-trumpsaysnvidiaiswasperhapsthemostimportantcompanyintheworld",
-      "fh-144464930",
-      "t-kevinolearysaysyoucantpardonthecompanyastrumpweighsagovernme",
       "fh-144465019",
       "t-intelwarnspcindustryfacesitsworst2yearseverasaidrivesupmemor",
       "fh-144466134",
@@ -5914,12 +5922,16 @@
       "fh-144770297",
       "t-5stocksjimcramerchangedhismindaboutin2026",
       "fh-144782469",
-      "t-ownansp500fundyouownnvidiasfall"
+      "t-ownansp500fundyouownnvidiasfall",
+      "fh-144783587",
+      "t-cerenceaiaddstechnologyindustryleaderchristinebolestoitsboar",
+      "fh-144783528",
+      "t-intelsvolatilitytestsretireeswhoboughtitforthedividends"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 08:55:00-05:00",
+    "last_checked_bar": "2026-12-21 09:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -6098,7 +6110,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
     "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-21 08:02:00-05:00",
+    "last_checked_bar": "2026-12-21 09:45:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-21-pre",
@@ -6381,12 +6393,18 @@
       "fh-144780326",
       "t-jimcramereverystockthatscutinhalfhashadenoughpunishmenttimet",
       "fh-144782824",
-      "t-trumpsattorneygeneralwontruleoutnvidiachargesihaventsaidther"
+      "t-trumpsattorneygeneralwontruleoutnvidiachargesihaventsaidther",
+      "fh-144783768",
+      "t-washingtontightensthechiprulesagainnvidiacanstillgrowbecause",
+      "fh-144783526",
+      "t-dellstockisup181andstilltradesat10timesforwardearningsbuyort",
+      "fh-144783447",
+      "t-chinaimported314billionmoreaichipsthantaiwanexportedprobably"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
     "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-21 08:54:00-05:00",
+    "last_checked_bar": "2026-12-21 09:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
