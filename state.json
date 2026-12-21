@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797887631.639343,
+    "last_insider_check": 1797891274.468766,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797888759.6212888,
+    "last_volume_at": 1797891805.2645574,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797888608.2018976
+    "last_movers_at": 1797890416.0171628
   },
   "t_c27c6260da38": {
     "news": [
@@ -3966,7 +3966,9 @@
       "fh-144786386",
       "t-whatcouldrocketlabrklbloxsatmissionmeanforitsspaceinfrastruc",
       "fh-144785968",
-      "t-astspacemobilestockjumps26afterattverizonandtmobilepickitast"
+      "t-astspacemobilestockjumps26afterattverizonandtmobilepickitast",
+      "fh-144788555",
+      "t-muskmovedstarshiptotomorrowspacexthendisclosedasignificantle"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4009,7 +4011,7 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-21 16:31:00-05:00",
+    "last_checked_bar": "2026-12-21 17:22:19-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -4073,7 +4075,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-21 16:24:35-05:00",
+    "last_checked_bar": "2026-12-21 17:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -4083,8 +4085,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144542747",
-      "t-ifitsnot1ofthe5wearenotinterestedsaysbroadcomscharliekawwaso",
       "fh-144543269",
       "t-coreweavenebiusandirenwhichaicloudstockismostvulnerabletothe",
       "fh-144542746",
@@ -4582,7 +4582,9 @@
       "fh-144786391",
       "t-anthropicslides7onitsfirstdayinthenasdaq100snappingasixdaywi",
       "fh-144787521",
-      "t-cantorraisescoreweavestocktargetto104onthedayitleavesthenasd"
+      "t-cantorraisescoreweavestocktargetto104onthedayitleavesthenasd",
+      "fh-144788566",
+      "t-nebiussinks6oncantordowngradeovercapacitydelaysanalystcalls2"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4602,7 +4604,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-21 16:31:00-05:00",
+    "last_checked_bar": "2026-12-21 17:20:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -4748,7 +4750,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 15:30:00-05:00",
     "last_spike_at": 1797885061.6781957,
-    "last_checked_bar": "2026-12-21 16:29:00-05:00",
+    "last_checked_bar": "2026-12-21 17:20:55-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -4914,7 +4916,7 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-21 16:28:00-05:00",
+    "last_checked_bar": "2026-12-21 17:14:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -4924,16 +4926,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144628003",
-      "t-openaiimpresseswithreleaseofskydiveaibuildoutspendingnotover",
-      "fh-144627645",
-      "t-stockmarkettodaydec15oraclejumpsonstrongfiscalq2resultsandra",
-      "fh-144689695",
-      "t-technologyleadssectorsinwednesdaytradingasgrowthtrails",
-      "fh-144689710",
-      "t-armholdingsstocksoarswhatsgoingon",
-      "fh-144689708",
-      "t-jeffriesreleasesaibillofrightslayingoutdemocratsplantoregula",
       "fh-144641876",
       "t-oraclebondyieldsretreatfromrecordasearningseasecreditfears",
       "fh-144627868",
@@ -5423,12 +5415,22 @@
       "fh-144787593",
       "t-oraclewhytheaiinfrastructureboomstillwarrantsabuy",
       "fh-144787960",
-      "t-2027marketpredictiontheendofbigtechsinvincibility"
+      "t-2027marketpredictiontheendofbigtechsinvincibility",
+      "fh-144788357",
+      "t-anthropicinflationandsanta3thingstowatch",
+      "fh-144788305",
+      "t-canfedhikesstopamazonsaibuildout",
+      "fh-144788304",
+      "t-oraclesoffbookpromisesequal69yearsofcash",
+      "fh-144788411",
+      "t-someoracleexecutiveswanttoshrinkworkforcebelow100000reportsa",
+      "fh-144788413",
+      "t-anotherpipelinedelayjusthittheaiprojectbloomenergyiscounting"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 16:30:00-05:00",
+    "last_checked_bar": "2026-12-21 17:21:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -5438,12 +5440,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144469524",
-      "t-addinganotherbignametomyfirstaicasualtieslist",
-      "fh-144467636",
-      "t-googlesays13quantumcomputerscouldbreakabitcoinkeyin21seconds",
-      "fh-144468653",
-      "t-amdhasmorethandoubledin2026andjustclimbedanother4onastrongda",
       "fh-144469963",
       "t-hownvidiaschipsmoveacrosstheworld",
       "fh-144470546",
@@ -5937,12 +5933,18 @@
       "fh-144787236",
       "t-cathiewoodsarkboosteditsamdstakeby14intwoweeksthechipstockju",
       "fh-144787287",
-      "t-whatdoesintelintcneedtoproveafteritslawsuitandfab28disruptio"
+      "t-whatdoesintelintcneedtoproveafteritslawsuitandfab28disruptio",
+      "fh-144784774",
+      "t-bcmostactivestocks",
+      "fh-144788397",
+      "t-glassmaterialsforadvancedsemiconductorpackagingreport2027203",
+      "fh-144788396",
+      "t-3inteletfsthatholditverydifferently"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-21 15:47:00-05:00",
     "last_spike_at": 1797886109.9952002,
-    "last_checked_bar": "2026-12-21 16:31:00-05:00",
+    "last_checked_bar": "2026-12-21 17:21:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -6425,7 +6427,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 16:02:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-21 16:30:00-05:00",
+    "last_checked_bar": "2026-12-21 17:18:56-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
