@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797854686.400748,
+    "last_insider_check": 1797858314.9612565,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797855261.8045886,
+    "last_volume_at": 1797858314.9612565,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797854409.084196
+    "last_movers_at": 1797858001.0712392
   },
   "t_c27c6260da38": {
     "news": [
@@ -3934,7 +3934,9 @@
       "fh-144771744",
       "t-2spacestocksthathavelostmorethanhalftheirvaluesincemayithink",
       "fh-144771855",
-      "t-redwireisdown75fromitsmayhighdespitearecord620millionbacklog"
+      "t-redwireisdown75fromitsmayhighdespitearecord620millionbacklog",
+      "fh-144782891",
+      "t-jefferiesseesgrowingopportunitiesindefensespaceaseuropeadvan"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3977,7 +3979,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:01:00-05:00",
     "last_spike_at": 1797627775.201498,
-    "last_checked_bar": "2026-12-21 07:13:00-05:00",
+    "last_checked_bar": "2026-12-21 08:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4041,7 +4043,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-21 07:13:13-05:00",
+    "last_checked_bar": "2026-12-21 08:04:09-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -4051,16 +4053,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144538404",
-      "t-nvidiawarnscustomerfinancingstrugglescouldhurtgrowthwhatdopr",
-      "fh-144538403",
-      "t-whyisanthropicantstocktrendingovernight",
-      "fh-144538386",
-      "t-whyisdelltechnologiesstockfallingfriday",
-      "fh-144538401",
-      "t-whatsgoingonwithnvidiastockfriday",
-      "fh-144538353",
-      "t-amazoncouldbeabigwinnerasaicloudrivalsfacea515billionspendin",
       "fh-144536853",
       "t-coreweavecrwvandthe45billiondatacenterpauseshakingaifunding",
       "fh-144538068",
@@ -4550,7 +4542,17 @@
       "fh-144776365",
       "t-bigshortsteveeismansayscoreweavecouldgobankrupthereshowwalls",
       "fh-144779462",
-      "t-wallstreetstretchesitsrallytothreedaysaswashingtontightensth"
+      "t-wallstreetstretchesitsrallytothreedaysaswashingtontightensth",
+      "fh-144781639",
+      "t-coreweaveistherealloserinopenaislendersqueeze224billionsaysw",
+      "fh-144781637",
+      "t-nvidiastockjustadded700billioninsixdaysandthebullshaveanewar",
+      "fh-144781636",
+      "t-globalchipstocksclimbasasiangainssparkhopesforairebound",
+      "fh-144782893",
+      "t-opinionpossessionofdatacentersisninetenthsofthecomputepersco",
+      "fh-144782892",
+      "t-anthropicssurprisenasdaq100entrycouldtriggermillionsinetfbuy"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4570,7 +4572,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-21 07:12:00-05:00",
+    "last_checked_bar": "2026-12-21 08:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4716,7 +4718,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:45:00-05:00",
     "last_spike_at": 1797626816.2878826,
-    "last_checked_bar": "2026-12-21 07:13:00-05:00",
+    "last_checked_bar": "2026-12-21 08:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -4880,7 +4882,7 @@
     ],
     "last_spike_bar": "2026-12-18 15:52:00-05:00",
     "last_spike_at": 1797627214.8370373,
-    "last_checked_bar": "2026-12-21 07:12:00-05:00",
+    "last_checked_bar": "2026-12-21 08:02:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4892,10 +4894,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144639865",
-      "t-whatsgoingonwithnvidiastockwednesday",
-      "fh-144645014",
-      "t-whatthelatestvixspikemaybetryingtotellinvestors",
       "fh-144644198",
       "t-willthemarketbottombychristmasorisanotherwaveofsellingahead",
       "fh-144690842",
@@ -5391,12 +5389,16 @@
       "fh-144780360",
       "t-oraclestockand2aicloudsharesfacingthenextcybersecurityspendi",
       "fh-144780312",
-      "t-orclamznstocksinfocusaslendersreportedlyimposetermsonopenaib"
+      "t-orclamznstocksinfocusaslendersreportedlyimposetermsonopenaib",
+      "fh-144781639",
+      "t-coreweaveistherealloserinopenaislendersqueeze224billionsaysw",
+      "fh-144782100",
+      "t-hyperscalercapexgrowthcouldslowmorethanconsensusexpectssayss"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 07:13:00-05:00",
+    "last_checked_bar": "2026-12-21 08:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -5913,7 +5915,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 07:13:00-05:00",
+    "last_checked_bar": "2026-12-21 08:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -6083,7 +6085,11 @@
       "fh-144768807",
       "t-ataleoftwomarketsmy2027outlook",
       "fh-144770033",
-      "t-themarketcorrectionispricingaslowdownnotarecession"
+      "t-themarketcorrectionispricingaslowdownnotarecession",
+      "fh-144782902",
+      "t-sp500ralliesasaitechstocksrebound",
+      "fh-144783026",
+      "t-thestocksinthisindustrywillthrivein2027"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-15 09:52:00-05:00",
@@ -6369,12 +6375,14 @@
       "fh-144770427",
       "t-nvidiavssupermicrocomputerwhichbeatendownartificialintellige",
       "fh-144780326",
-      "t-jimcramereverystockthatscutinhalfhashadenoughpunishmenttimet"
+      "t-jimcramereverystockthatscutinhalfhashadenoughpunishmenttimet",
+      "fh-144782824",
+      "t-trumpsattorneygeneralwontruleoutnvidiachargesihaventsaidther"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
     "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-21 07:13:00-05:00",
+    "last_checked_bar": "2026-12-21 08:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
