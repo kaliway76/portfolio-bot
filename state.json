@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797883869.3392658,
+    "last_insider_check": 1797887631.639343,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797885665.634236,
+    "last_volume_at": 1797888759.6212888,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797885011.1918628
+    "last_movers_at": 1797888608.2018976
   },
   "t_c27c6260da38": {
     "news": [
@@ -4007,14 +4007,12 @@
       "Spice Adam C.|2026-12-02|2026-12-01|-3300|55.3942|S",
       "Ricupati Agostino|2026-12-04|2026-12-02|-655|57.1123|S"
     ],
-    "last_spike_bar": "2026-12-21 11:41:00-05:00",
-    "last_spike_at": 1797871339.4275434,
-    "last_checked_bar": "2026-12-21 15:40:00-05:00",
+    "last_spike_bar": "2026-12-21 16:01:00-05:00",
+    "last_spike_at": 1797887034.5890396,
+    "last_checked_bar": "2026-12-21 16:31:00-05:00",
     "ext_levels": {
-      "key": "2026-12-21-pre",
-      "hit": [
-        "3"
-      ]
+      "key": "2026-12-21-post",
+      "hit": []
     },
     "name": "Rocket",
     "ext_move_at": 1797371192.2728722
@@ -4075,9 +4073,9 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-21 15:40:00-05:00",
+    "last_checked_bar": "2026-12-21 16:24:35-05:00",
     "ext_levels": {
-      "key": "2026-12-21-pre",
+      "key": "2026-12-21-post",
       "hit": []
     },
     "name": "UiPath",
@@ -4604,12 +4602,10 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-21 15:40:00-05:00",
+    "last_checked_bar": "2026-12-21 16:31:00-05:00",
     "ext_levels": {
-      "key": "2026-12-21-pre",
-      "hit": [
-        "3"
-      ]
+      "key": "2026-12-21-post",
+      "hit": []
     },
     "name": "CoreWeave",
     "ext_move_at": 1797627907.6902936
@@ -4752,16 +4748,13 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 15:30:00-05:00",
     "last_spike_at": 1797885061.6781957,
-    "last_checked_bar": "2026-12-21 15:40:00-05:00",
+    "last_checked_bar": "2026-12-21 16:29:00-05:00",
     "ext_levels": {
-      "key": "2026-12-21-pre",
-      "hit": [
-        "3",
-        "5"
-      ]
+      "key": "2026-12-21-post",
+      "hit": []
     },
     "name": "Nuscale",
-    "ext_move_at": 1797861368.527461
+    "ext_move_at": 1797887304.8015594
   },
   "t_c95abd93dc8c": {
     "news": [
@@ -4921,21 +4914,16 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-21 15:40:00-05:00",
+    "last_checked_bar": "2026-12-21 16:28:00-05:00",
     "ext_levels": {
-      "key": "2026-12-21-pre",
-      "hit": [
-        "3",
-        "5"
-      ]
+      "key": "2026-12-21-post",
+      "hit": []
     },
     "ext_move_at": 1797863444.8174183,
     "name": "Oklo"
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144679589",
-      "t-predictionoraclestockwilltradeatthispricebytheendof2027hinti",
       "fh-144628003",
       "t-openaiimpresseswithreleaseofskydiveaibuildoutspendingnotover",
       "fh-144627645",
@@ -5433,18 +5421,17 @@
       "fh-144787185",
       "t-anthropicsaihiringspreesendssignaltostockinvestors",
       "fh-144787593",
-      "t-oraclewhytheaiinfrastructureboomstillwarrantsabuy"
+      "t-oraclewhytheaiinfrastructureboomstillwarrantsabuy",
+      "fh-144787960",
+      "t-2027marketpredictiontheendofbigtechsinvincibility"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 15:40:00-05:00",
+    "last_checked_bar": "2026-12-21 16:30:00-05:00",
     "ext_levels": {
-      "key": "2026-12-21-pre",
-      "hit": [
-        "3",
-        "5"
-      ]
+      "key": "2026-12-21-post",
+      "hit": []
     },
     "name": "Oracle",
     "ext_move_at": 1797633008.73544
@@ -5953,11 +5940,11 @@
       "t-whatdoesintelintcneedtoproveafteritslawsuitandfab28disruptio"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-21 12:41:00-05:00",
-    "last_spike_at": 1797874969.9072297,
-    "last_checked_bar": "2026-12-21 15:40:00-05:00",
+    "last_spike_bar": "2026-12-21 15:47:00-05:00",
+    "last_spike_at": 1797886109.9952002,
+    "last_checked_bar": "2026-12-21 16:31:00-05:00",
     "ext_levels": {
-      "key": "2026-12-21-pre",
+      "key": "2026-12-21-post",
       "hit": []
     },
     "name": "Intel",
@@ -6134,10 +6121,10 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-21 15:40:00-05:00",
+    "last_checked_bar": "2026-12-21 16:05:00-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-21-pre",
+      "key": "2026-12-21-post",
       "hit": []
     }
   },
@@ -6436,11 +6423,11 @@
       "t-whatsupermicrospetascalestoragelaunchmeansforshareholders"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-21 14:19:00-05:00",
-    "last_spike_at": 1797880813.2950377,
-    "last_checked_bar": "2026-12-21 15:40:00-05:00",
+    "last_spike_bar": "2026-12-21 16:02:00-05:00",
+    "last_spike_at": 1797887034.5890396,
+    "last_checked_bar": "2026-12-21 16:30:00-05:00",
     "ext_levels": {
-      "key": "2026-12-21-pre",
+      "key": "2026-12-21-post",
       "hit": []
     },
     "ext_move_at": 1797541966.3772392,
