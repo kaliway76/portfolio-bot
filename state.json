@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797830956.5169346,
+    "last_insider_check": 1797832788.858979,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797830956.5169346,
+    "last_volume_at": 1797834027.53617,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797829208.4959877
+    "last_movers_at": 1797832808.3518443
   },
   "t_c27c6260da38": {
     "news": [
@@ -4049,8 +4049,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144538406",
-      "t-nvidiasjensenhuanghasbeenthefedchairofaiwillthespyscandaltur",
       "fh-144538405",
       "t-nasdaq100meltsdownaswallofworrybuildsonlythese6stocksaregree",
       "fh-144538404",
@@ -4548,7 +4546,9 @@
       "fh-144773772",
       "t-3aiinfrastructurestockstowatchafteranthropictightensclaudetr",
       "fh-144774657",
-      "t-lastweeksnvidiatradepostmortemandmyapproachforthisweek"
+      "t-lastweeksnvidiatradepostmortemandmyapproachforthisweek",
+      "fh-144776365",
+      "t-bigshortsteveeismansayscoreweavecouldgobankrupthereshowwalls"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
