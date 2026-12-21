@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797865605.061161,
+    "last_insider_check": 1797869365.2853172,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797867402.4508438,
+    "last_volume_at": 1797870483.4028676,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797867008.6612253
+    "last_movers_at": 1797868806.8002002
   },
   "t_c27c6260da38": {
     "news": [
@@ -3987,7 +3987,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:01:00-05:00",
     "last_spike_at": 1797627775.201498,
-    "last_checked_bar": "2026-12-21 10:35:00-05:00",
+    "last_checked_bar": "2026-12-21 11:27:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4051,7 +4051,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-21 10:35:00-05:00",
+    "last_checked_bar": "2026-12-21 11:27:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -4580,7 +4580,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-21 10:35:00-05:00",
+    "last_checked_bar": "2026-12-21 11:27:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4726,9 +4726,9 @@
       "t-reporteddecember20usexpandscivilnuclearcooperationwithkazakh"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-21 10:01:00-05:00",
-    "last_spike_at": 1797865328.5363681,
-    "last_checked_bar": "2026-12-21 10:35:00-05:00",
+    "last_spike_bar": "2026-12-21 10:50:00-05:00",
+    "last_spike_at": 1797868297.896317,
+    "last_checked_bar": "2026-12-21 11:27:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4895,9 +4895,9 @@
       "Renner Alexandra|2026-12-15|2026-12-14|-504|18.9225|S",
       "Hanson John|2026-12-15|2026-12-14|-489|18.9225|S"
     ],
-    "last_spike_bar": "2026-12-21 10:16:00-05:00",
-    "last_spike_at": 1797866273.756941,
-    "last_checked_bar": "2026-12-21 10:35:00-05:00",
+    "last_spike_bar": "2026-12-21 10:53:00-05:00",
+    "last_spike_at": 1797868495.425116,
+    "last_checked_bar": "2026-12-21 11:27:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4910,36 +4910,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144645092",
-      "t-bloomenergysoars7gevernovaup8asaipowerstocksreboundfromsello",
-      "fh-144627884",
-      "t-whatwilltheaitradelooklikein2027oracleoffersclues",
-      "fh-144644952",
-      "t-volatilityandstagflationaheadformarketsnvidiaparesbackallgai",
-      "fh-144646173",
-      "t-oracleisrisingafterearningsistheworstoverforastockdown46this",
-      "fh-144645375",
-      "t-sp500facesashockingrealityas2026gainsshrinktojust1",
-      "fh-144645954",
-      "t-microsoftssatyanadellajustpokedaholeinwallstreetstrilliondol",
-      "fh-144627882",
-      "t-democraticsenatorsintroducebilltotaxaidatacentersonpowerusag",
-      "fh-144646255",
-      "t-cerebrasistherealwinnerofopenaisipoplansitsbacklogridesonone",
-      "fh-144646266",
-      "t-topstockreportsforgeaerospaceoracleamericanexpress",
-      "fh-144646172",
-      "t-oracleisdown42thisyearevenaftera15reboundinthepastweekwhatwi",
-      "fh-144646193",
-      "t-paloaltonetworksvszscaleronecybersecuritystockisthebetterbuy",
-      "fh-144641473",
-      "t-theaibottomisinthemarketdoesntknowityet",
-      "fh-144689716",
-      "t-openaihasapproachedbanksinrecentweeksforbiggerlineofcreditan",
-      "fh-144689715",
-      "t-broadcomstockisgainingwednesdaywhatsgoingon",
-      "fh-144646187",
-      "t-alphabetsaichipbusinesscouldsendgooglstockbackabove400",
       "fh-144646181",
       "t-thesecloosenedtherulesfordatacenterbondsmoredebtiscomingforo",
       "fh-144689844",
@@ -5409,12 +5379,42 @@
       "fh-144783792",
       "t-oracle15xisagift",
       "fh-144784380",
-      "t-michaelburrysaysoraclecouldfailifopenaifalters"
+      "t-michaelburrysaysoraclecouldfailifopenaifalters",
+      "fh-144784821",
+      "t-forgetmicrosoftcloudflarehasmoretolosefromopenaistougherlend",
+      "fh-144783749",
+      "t-sailannouncesexpansionofleadershipandmembershipwiththreelead",
+      "fh-144784999",
+      "t-oracles70billionaispendingplanfacesanewtest",
+      "fh-144784816",
+      "t-broadcomstockwaversafterreportrevealsdeeperfinancialtiestoop",
+      "fh-144785002",
+      "t-openaismomentumisdistinctlynegativeafterlosingno1toanthropic",
+      "fh-144785009",
+      "t-michaelburrysayshesgettingclosetoshortinganthropicaftera27we",
+      "fh-144784798",
+      "t-oraclestockrisesonaitradeoptimismusgovernmentdatainitiative",
+      "fh-144785008",
+      "t-whatwasquantinuumtellingyoubeforeitsstockran",
+      "fh-144784763",
+      "t-waystosurvivetheaitradein2027catalyststonvidiarally",
+      "fh-144784794",
+      "t-aicanreallyreallytakeyourjobandcrippletheeconomy",
+      "fh-144784830",
+      "t-whytheairallyisaccelerating",
+      "fh-144784998",
+      "t-successionandleadershipplanningsoftwaremarketforecasttogrowf",
+      "fh-144784997",
+      "t-permitcompliancesoftwaremarketforecasttogrowfrom14billion202",
+      "fh-144784912",
+      "t-dellisup181thisyearandbloomenergy143onlyonesolvesthedatacent",
+      "fh-144784996",
+      "t-michaelburrysaysoraclecouldfailoraclestockrises13anyway"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 10:35:00-05:00",
+    "last_checked_bar": "2026-12-21 11:27:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -5427,12 +5427,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144465019",
-      "t-intelwarnspcindustryfacesitsworst2yearseverasaidrivesupmemor",
-      "fh-144466134",
-      "t-photronicsstocksinksasongoingmemorycrunchclaimsanothervictim",
-      "fh-144466147",
-      "t-asmlvsintcwhichsemiconductorstockholdsmorepromise",
       "fh-144466055",
       "t-gpufordeeplearningmarketforecasttogrowfrom1001billion2026to1",
       "fh-144465983",
@@ -5926,12 +5920,18 @@
       "fh-144783587",
       "t-cerenceaiaddstechnologyindustryleaderchristinebolestoitsboar",
       "fh-144783528",
-      "t-intelsvolatilitytestsretireeswhoboughtitforthedividends"
+      "t-intelsvolatilitytestsretireeswhoboughtitforthedividends",
+      "fh-144784737",
+      "t-intelanawkward2027beforeastrong2028",
+      "fh-144784970",
+      "t-cantsmstexasinvestmentboostitsglobalchipindustryposition",
+      "fh-144784969",
+      "t-flipchiptechnologymarketforecasttogrowfrom274billion2026to39"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 10:35:00-05:00",
+    "last_checked_bar": "2026-12-21 11:27:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -6110,7 +6110,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-21 10:35:00-05:00",
+    "last_checked_bar": "2026-12-21 11:26:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-21-pre",
@@ -6399,12 +6399,16 @@
       "fh-144783526",
       "t-dellstockisup181andstilltradesat10timesforwardearningsbuyort",
       "fh-144783447",
-      "t-chinaimported314billionmoreaichipsthantaiwanexportedprobably"
+      "t-chinaimported314billionmoreaichipsthantaiwanexportedprobably",
+      "fh-144785220",
+      "t-5lowpricetobookvaluestockstobuyas2026nearsclose",
+      "fh-144784901",
+      "t-companiesarentgoingtobethefirsttoknowwhenmemoryturnspermikes"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
     "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-21 10:35:00-05:00",
+    "last_checked_bar": "2026-12-21 11:27:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
