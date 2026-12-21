@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797811586.802567,
+    "last_insider_check": 1797817692.1523032,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797812699.1462352,
+    "last_volume_at": 1797818780.8639066,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797811211.2652426
+    "last_movers_at": 1797818413.7759929
   },
   "t_c27c6260da38": {
     "news": [
@@ -3930,7 +3930,11 @@
       "fh-144766547",
       "t-rocketlabhasfallen14in2026whatwillittaketogetbackto65",
       "fh-144770437",
-      "t-rocketlabreached100launchesjustbeforejimcramerreconsideredth"
+      "t-rocketlabreached100launchesjustbeforejimcramerreconsideredth",
+      "fh-144771744",
+      "t-2spacestocksthathavelostmorethanhalftheirvaluesincemayithink",
+      "fh-144771855",
+      "t-redwireisdown75fromitsmayhighdespitearecord620millionbacklog"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4026,7 +4030,9 @@
       "fh-144691123",
       "t-mizuhomaintainsneutralonuipathlowerspricetargetto9",
       "fh-144746134",
-      "t-wellsfargomaintainsequalweightonuipathlowerspricetargetto10"
+      "t-wellsfargomaintainsequalweightonuipathlowerspricetargetto10",
+      "fh-144771891",
+      "t-3softwarestockswithstickyairevenuebeyondthehype"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
@@ -4043,10 +4049,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144532813",
-      "t-aistocksaregettinghammereddatacenterdelaysandpowergridfearsa",
-      "fh-144533672",
-      "t-fedratehikelandsattheworstpossiblemomentfortheanxiousaitrade",
       "fh-144536022",
       "t-coreweavestockfalls6asabuilderpauseswhosnext",
       "fh-144535419",
@@ -4542,7 +4544,11 @@
       "fh-144769579",
       "t-coreweavestockisup40in4daysshortsellersarestillcircling",
       "fh-144770372",
-      "t-insidersarepouringmillionsintothese3techstocksaftermajorsell"
+      "t-insidersarepouringmillionsintothese3techstocksaftermajorsell",
+      "fh-144771751",
+      "t-closetoatrilliondollarsofaidebtiscomingoracleandcoreweavewil",
+      "fh-144771850",
+      "t-stockfuturesbegintradingafterbestmarketrallysinceapril2025"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4695,7 +4701,11 @@
       "fh-144749148",
       "t-nuclearstocknewcleosoars61inaday",
       "fh-144761955",
-      "t-3nuclearpowerstockswithrealsmrprojectsinvestorscanwatch"
+      "t-3nuclearpowerstockswithrealsmrprojectsinvestorscanwatch",
+      "fh-144767825",
+      "t-nuscaleisdown21inamonthwhatwillittaketogetsmrstockbackto391",
+      "fh-144771743",
+      "t-nuscalestockhaslostabout80in2026heresthepriceiexpectattheend"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 15:45:00-05:00",
@@ -4828,7 +4838,11 @@
       "fh-144745166",
       "t-thenewamericannuclearrenaissanceishereoklojustgained21inawee",
       "fh-144749148",
-      "t-nuclearstocknewcleosoars61inaday"
+      "t-nuclearstocknewcleosoars61inaday",
+      "fh-144767825",
+      "t-nuscaleisdown21inamonthwhatwillittaketogetsmrstockbackto391",
+      "fh-144773392",
+      "t-centrusenergyisdown67in2026deadmoneyordueforabounce"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4868,12 +4882,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144693732",
-      "t-5aistockstoconsiderbefore2026ends",
-      "fh-144693941",
-      "t-whyoraclestockkeepsgaining",
-      "fh-144693929",
-      "t-whygoldmansachsremainsbullishonoraclecorporationorcldespitel",
       "fh-144693938",
       "t-oraclestockrisesonopenaidatacentergaspipelineapproval",
       "fh-144693725",
@@ -5367,7 +5375,13 @@
       "fh-144768887",
       "t-a160yearoldparadoxbehindtheaiboommaybebreakingchartoftheday",
       "fh-144769669",
-      "t-oraclesjupiterpipelineisthreemonthslatebloomenergyhasupto245"
+      "t-oraclesjupiterpipelineisthreemonthslatebloomenergyhasupto245",
+      "fh-144770770",
+      "t-oraclebuyfullyfundeddisbelief",
+      "fh-144771734",
+      "t-holidaylightsafterallwallstreeteyesoddsofasantaclausrallyami",
+      "fh-144771751",
+      "t-closetoatrilliondollarsofaidebtiscomingoracleandcoreweavewil"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
