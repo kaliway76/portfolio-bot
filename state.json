@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797863784.052104,
+    "last_insider_check": 1797865605.061161,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797864373.898381,
+    "last_volume_at": 1797867402.4508438,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797863409.0715482
+    "last_movers_at": 1797867008.6612253
   },
   "t_c27c6260da38": {
     "news": [
@@ -3987,7 +3987,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:01:00-05:00",
     "last_spike_at": 1797627775.201498,
-    "last_checked_bar": "2026-12-21 09:45:00-05:00",
+    "last_checked_bar": "2026-12-21 10:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4051,7 +4051,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-21 09:45:00-05:00",
+    "last_checked_bar": "2026-12-21 10:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -4061,8 +4061,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144536853",
-      "t-coreweavecrwvandthe45billiondatacenterpauseshakingaifunding",
       "fh-144538068",
       "t-iscoreweaveacomebackcandidatefor2027",
       "fh-144538759",
@@ -4560,7 +4558,9 @@
       "fh-144782893",
       "t-opinionpossessionofdatacentersisninetenthsofthecomputepersco",
       "fh-144782892",
-      "t-anthropicssurprisenasdaq100entrycouldtriggermillionsinetfbuy"
+      "t-anthropicssurprisenasdaq100entrycouldtriggermillionsinetfbuy",
+      "fh-144784471",
+      "t-cantorfitzgeraldmaintainsoverweightoncoreweaveraisespricetar"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4580,7 +4580,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-21 09:45:00-05:00",
+    "last_checked_bar": "2026-12-21 10:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4726,9 +4726,9 @@
       "t-reporteddecember20usexpandscivilnuclearcooperationwithkazakh"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-21 09:30:00-05:00",
-    "last_spike_at": 1797863516.2203503,
-    "last_checked_bar": "2026-12-21 09:45:00-05:00",
+    "last_spike_bar": "2026-12-21 10:01:00-05:00",
+    "last_spike_at": 1797865328.5363681,
+    "last_checked_bar": "2026-12-21 10:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4895,9 +4895,9 @@
       "Renner Alexandra|2026-12-15|2026-12-14|-504|18.9225|S",
       "Hanson John|2026-12-15|2026-12-14|-489|18.9225|S"
     ],
-    "last_spike_bar": "2026-12-21 09:31:00-05:00",
-    "last_spike_at": 1797863516.2203503,
-    "last_checked_bar": "2026-12-21 09:45:00-05:00",
+    "last_spike_bar": "2026-12-21 10:16:00-05:00",
+    "last_spike_at": 1797866273.756941,
+    "last_checked_bar": "2026-12-21 10:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4910,8 +4910,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144646315",
-      "t-hasoraclestockfinallyhitbottomwhatthechartstellus",
       "fh-144645092",
       "t-bloomenergysoars7gevernovaup8asaipowerstocksreboundfromsello",
       "fh-144627884",
@@ -5409,12 +5407,14 @@
       "fh-144783609",
       "t-oraclecoceosays500peoplecouldrunitscloudbusiness93fewerthano",
       "fh-144783792",
-      "t-oracle15xisagift"
+      "t-oracle15xisagift",
+      "fh-144784380",
+      "t-michaelburrysaysoraclecouldfailifopenaifalters"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 09:45:00-05:00",
+    "last_checked_bar": "2026-12-21 10:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -5931,7 +5931,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 09:45:00-05:00",
+    "last_checked_bar": "2026-12-21 10:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -6108,9 +6108,9 @@
       "t-thestocksinthisindustrywillthrivein2027"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-15 09:52:00-05:00",
-    "last_spike_at": 1797346387.804609,
-    "last_checked_bar": "2026-12-21 09:45:00-05:00",
+    "last_spike_bar": "2026-12-21 10:04:00-05:00",
+    "last_spike_at": 1797865534.686898,
+    "last_checked_bar": "2026-12-21 10:35:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-21-pre",
@@ -6404,7 +6404,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
     "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-21 09:45:00-05:00",
+    "last_checked_bar": "2026-12-21 10:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
