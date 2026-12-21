@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797869365.2853172,
+    "last_insider_check": 1797873006.4692936,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797870483.4028676,
+    "last_volume_at": 1797873467.4176269,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797868806.8002002
+    "last_movers_at": 1797872405.8514104
   },
   "t_c27c6260da38": {
     "news": [
@@ -3944,7 +3944,23 @@
       "fh-144783666",
       "t-canrklbs591mcontractexpanditssatellitemanufacturingbusiness",
       "fh-144783783",
-      "t-rocketlabshedmorethan45ofitsvalueover6monthshereswhyonerespe"
+      "t-rocketlabshedmorethan45ofitsvalueover6monthshereswhyonerespe",
+      "fh-144785265",
+      "t-muskcallsstarshipslaunchpushprudentandeyesmondayforthefirstd",
+      "fh-144785264",
+      "t-wallstreetsees72upsideforspacexstockaheadof2027",
+      "fh-144785261",
+      "t-elonmuskpushedbackstarshipsdoublecatchflightcitingweatherand",
+      "fh-144785267",
+      "t-viasats26billionsatellitedealcouldreshapeitsfinancialfuture",
+      "fh-144785018",
+      "t-astspacemobilesoars21asthebigthreewirelesscarriersjointventu",
+      "fh-144785013",
+      "t-astspacemobilesoars25asatttmobileverizonventurepicksitforsat",
+      "fh-144785066",
+      "t-rocketlabjustclosedatransformativedeal6monthsearlywhyicantst",
+      "fh-144785286",
+      "t-jimcramercalledthis26astspacemobileveryhardtoownthenitdroppe"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -3985,9 +4001,9 @@
       "Spice Adam C.|2026-12-02|2026-12-01|-3300|55.3942|S",
       "Ricupati Agostino|2026-12-04|2026-12-02|-655|57.1123|S"
     ],
-    "last_spike_bar": "2026-12-18 16:01:00-05:00",
-    "last_spike_at": 1797627775.201498,
-    "last_checked_bar": "2026-12-21 11:27:00-05:00",
+    "last_spike_bar": "2026-12-21 11:41:00-05:00",
+    "last_spike_at": 1797871339.4275434,
+    "last_checked_bar": "2026-12-21 12:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4044,14 +4060,16 @@
       "fh-144746134",
       "t-wellsfargomaintainsequalweightonuipathlowerspricetargetto10",
       "fh-144771891",
-      "t-3softwarestockswithstickyairevenuebeyondthehype"
+      "t-3softwarestockswithstickyairevenuebeyondthehype",
+      "fh-144784789",
+      "t-aiinworkplaceautomationmarketforecasttogrowfrom33250billion2"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-21 11:27:00-05:00",
+    "last_checked_bar": "2026-12-21 12:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -4061,20 +4079,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144538068",
-      "t-iscoreweaveacomebackcandidatefor2027",
-      "fh-144538759",
-      "t-aftera70crashleopoldaschenbrenners56stakemakesnebiusabuyunde",
-      "fh-144541874",
-      "t-coreweavesinks20inaweekonopenaiworriesasmichaelburrywarnsofa",
-      "fh-144541878",
-      "t-anthropicstockat116asits446billionbuilderpausesbuyorsell",
-      "fh-144541543",
-      "t-top3aistockswithrevenuegrowthover25",
-      "fh-144541252",
-      "t-weknewtherewereproblemssayslarryellisonofthe27billionvahealt",
-      "fh-144541542",
-      "t-whytexassdatacenterdelayscouldactuallybebullishforai",
       "fh-144541314",
       "t-nvidiastockstabilizesaschipsectorattemptstorebound",
       "fh-144541260",
@@ -4560,7 +4564,21 @@
       "fh-144782892",
       "t-anthropicssurprisenasdaq100entrycouldtriggermillionsinetfbuy",
       "fh-144784471",
-      "t-cantorfitzgeraldmaintainsoverweightoncoreweaveraisespricetar"
+      "t-cantorfitzgeraldmaintainsoverweightoncoreweaveraisespricetar",
+      "fh-144785296",
+      "t-crwvvsirenwhichneocloudstockhasgreaterupsidepotential",
+      "fh-144784902",
+      "t-aisbuildoutreallycomesdowntoafinancingquestionmicronsneoclou",
+      "fh-144784820",
+      "t-asnvidiagoesgoesthemarketsayssuzeormannvdastocksurged11lastw",
+      "fh-144784847",
+      "t-bigshortinvestorsteveeismansayscoreweavecouldgobankruptandsk",
+      "fh-144784927",
+      "t-spacexstockfell22initsfirstmonthinthenasdaq100nowitsanthropi",
+      "fh-144784764",
+      "t-dannilesisskippingnvidiafor2027idontwantheadwinds",
+      "fh-144784756",
+      "t-dannilesdumpsnvidiastockandwarnsof84billioninailosses"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4580,7 +4598,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-21 11:27:00-05:00",
+    "last_checked_bar": "2026-12-21 12:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4726,9 +4744,9 @@
       "t-reporteddecember20usexpandscivilnuclearcooperationwithkazakh"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-21 10:50:00-05:00",
-    "last_spike_at": 1797868297.896317,
-    "last_checked_bar": "2026-12-21 11:27:00-05:00",
+    "last_spike_bar": "2026-12-21 12:04:00-05:00",
+    "last_spike_at": 1797872740.268962,
+    "last_checked_bar": "2026-12-21 12:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4897,7 +4915,7 @@
     ],
     "last_spike_bar": "2026-12-21 10:53:00-05:00",
     "last_spike_at": 1797868495.425116,
-    "last_checked_bar": "2026-12-21 11:27:00-05:00",
+    "last_checked_bar": "2026-12-21 12:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -5414,7 +5432,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 11:27:00-05:00",
+    "last_checked_bar": "2026-12-21 12:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -5931,7 +5949,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:33:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 11:27:00-05:00",
+    "last_checked_bar": "2026-12-21 12:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -6110,7 +6128,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-21 11:26:00-05:00",
+    "last_checked_bar": "2026-12-21 12:16:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-21-pre",
@@ -6408,7 +6426,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 15:03:00-05:00",
     "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-21 11:27:00-05:00",
+    "last_checked_bar": "2026-12-21 12:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
