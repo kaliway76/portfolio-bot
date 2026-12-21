@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797873006.4692936,
+    "last_insider_check": 1797874837.542122,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797873467.4176269,
+    "last_volume_at": 1797876581.8101163,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797872405.8514104
+    "last_movers_at": 1797876011.598803
   },
   "t_c27c6260da38": {
     "news": [
@@ -4003,7 +4003,7 @@
     ],
     "last_spike_bar": "2026-12-21 11:41:00-05:00",
     "last_spike_at": 1797871339.4275434,
-    "last_checked_bar": "2026-12-21 12:16:00-05:00",
+    "last_checked_bar": "2026-12-21 13:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4069,7 +4069,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-21 12:16:00-05:00",
+    "last_checked_bar": "2026-12-21 13:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -4598,7 +4598,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-21 12:16:00-05:00",
+    "last_checked_bar": "2026-12-21 13:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4746,7 +4746,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 12:04:00-05:00",
     "last_spike_at": 1797872740.268962,
-    "last_checked_bar": "2026-12-21 12:16:00-05:00",
+    "last_checked_bar": "2026-12-21 13:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -4913,9 +4913,9 @@
       "Renner Alexandra|2026-12-15|2026-12-14|-504|18.9225|S",
       "Hanson John|2026-12-15|2026-12-14|-489|18.9225|S"
     ],
-    "last_spike_bar": "2026-12-21 10:53:00-05:00",
-    "last_spike_at": 1797868495.425116,
-    "last_checked_bar": "2026-12-21 12:16:00-05:00",
+    "last_spike_bar": "2026-12-21 12:52:00-05:00",
+    "last_spike_at": 1797875623.5595343,
+    "last_checked_bar": "2026-12-21 13:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -5432,7 +5432,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 12:16:00-05:00",
+    "last_checked_bar": "2026-12-21 13:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": [
@@ -5947,9 +5947,9 @@
       "t-flipchiptechnologymarketforecasttogrowfrom274billion2026to39"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-18 10:33:00-05:00",
-    "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 12:16:00-05:00",
+    "last_spike_bar": "2026-12-21 12:41:00-05:00",
+    "last_spike_at": 1797874969.9072297,
+    "last_checked_bar": "2026-12-21 13:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
@@ -6128,7 +6128,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-21 12:16:00-05:00",
+    "last_checked_bar": "2026-12-21 13:07:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-21-pre",
@@ -6424,9 +6424,9 @@
       "t-companiesarentgoingtobethefirsttoknowwhenmemoryturnspermikes"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-18 15:03:00-05:00",
-    "last_spike_at": 1797624278.7370284,
-    "last_checked_bar": "2026-12-21 12:16:00-05:00",
+    "last_spike_bar": "2026-12-21 12:32:00-05:00",
+    "last_spike_at": 1797874379.929609,
+    "last_checked_bar": "2026-12-21 13:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-pre",
       "hit": []
