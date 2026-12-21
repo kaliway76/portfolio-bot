@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797823714.0958471,
+    "last_insider_check": 1797827327.5799134,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797824892.775861,
+    "last_volume_at": 1797827940.0658855,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797823812.6098156
+    "last_movers_at": 1797827409.4938662
   },
   "t_c27c6260da38": {
     "news": [
@@ -4882,10 +4882,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144693725",
-      "t-forgetoracleirenhasmoretoloseifmicrosoftkeepshandingbackgpus",
-      "fh-144639877",
-      "t-dowjonesnasdaqflipredontheyearnvidiaslumpdeepensoraclerips10",
       "fh-144644658",
       "t-oraclegreatquarterwrongtimetobuy",
       "fh-144643738",
@@ -5381,7 +5377,11 @@
       "fh-144771751",
       "t-closetoatrilliondollarsofaidebtiscomingoracleandcoreweavewil",
       "fh-144774657",
-      "t-lastweeksnvidiatradepostmortemandmyapproachforthisweek"
+      "t-lastweeksnvidiatradepostmortemandmyapproachforthisweek",
+      "fh-144775017",
+      "t-spcxnvdatslamuorclwhyretailtraderscouldnttaketheireyesoffthe",
+      "fh-144775133",
+      "t-oracleearningssummarystockrose24ontheweekasforwardestimatere"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
