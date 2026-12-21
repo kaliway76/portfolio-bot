@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797817692.1523032,
+    "last_insider_check": 1797823714.0958471,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797818780.8639066,
+    "last_volume_at": 1797824892.775861,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797818413.7759929
+    "last_movers_at": 1797823812.6098156
   },
   "t_c27c6260da38": {
     "news": [
@@ -4049,10 +4049,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144536022",
-      "t-coreweavestockfalls6asabuilderpauseswhosnext",
-      "fh-144535419",
-      "t-aicouldseealotoffailureinthesectorprobablyuptocoreweavewitho",
       "fh-144538406",
       "t-nvidiasjensenhuanghasbeenthefedchairofaiwillthespyscandaltur",
       "fh-144538405",
@@ -4548,7 +4544,11 @@
       "fh-144771751",
       "t-closetoatrilliondollarsofaidebtiscomingoracleandcoreweavewil",
       "fh-144771850",
-      "t-stockfuturesbegintradingafterbestmarketrallysinceapril2025"
+      "t-stockfuturesbegintradingafterbestmarketrallysinceapril2025",
+      "fh-144773772",
+      "t-3aiinfrastructurestockstowatchafteranthropictightensclaudetr",
+      "fh-144774657",
+      "t-lastweeksnvidiatradepostmortemandmyapproachforthisweek"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4882,8 +4882,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144693938",
-      "t-oraclestockrisesonopenaidatacentergaspipelineapproval",
       "fh-144693725",
       "t-forgetoracleirenhasmoretoloseifmicrosoftkeepshandingbackgpus",
       "fh-144639877",
@@ -5381,7 +5379,9 @@
       "fh-144771734",
       "t-holidaylightsafterallwallstreeteyesoddsofasantaclausrallyami",
       "fh-144771751",
-      "t-closetoatrilliondollarsofaidebtiscomingoracleandcoreweavewil"
+      "t-closetoatrilliondollarsofaidebtiscomingoracleandcoreweavewil",
+      "fh-144774657",
+      "t-lastweeksnvidiatradepostmortemandmyapproachforthisweek"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
