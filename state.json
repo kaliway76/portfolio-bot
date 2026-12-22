@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797893091.2741811,
+    "last_insider_check": 1797896760.6116998,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797894795.0291164,
+    "last_volume_at": 1797897850.4764643,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797894014.3738306
+    "last_movers_at": 1797897606.5946188
   },
   "t_c27c6260da38": {
     "news": [
@@ -4011,7 +4011,7 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-21 18:11:00-05:00",
+    "last_checked_bar": "2026-12-21 19:02:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -4075,7 +4075,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-21 17:29:00-05:00",
+    "last_checked_bar": "2026-12-21 18:59:36-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -4604,7 +4604,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-21 18:12:00-05:00",
+    "last_checked_bar": "2026-12-21 19:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -4750,7 +4750,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 15:30:00-05:00",
     "last_spike_at": 1797885061.6781957,
-    "last_checked_bar": "2026-12-21 18:11:00-05:00",
+    "last_checked_bar": "2026-12-21 19:02:07-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -4916,7 +4916,7 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-21 18:10:01-05:00",
+    "last_checked_bar": "2026-12-21 19:01:10-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -4926,8 +4926,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144627868",
-      "t-stockmarkettodaydec15oraclesgainsarentenoughtoovercomesticky",
       "fh-144627998",
       "t-oracleorclstockjumpsasq2resultsclashwithcapexrisk",
       "fh-144660368",
@@ -5425,12 +5423,14 @@
       "fh-144788413",
       "t-anotherpipelinedelayjusthittheaiprojectbloomenergyiscounting",
       "fh-144788847",
-      "t-anthropicneedsdecadesofhighgrowthbutcompetitionisrising"
+      "t-anthropicneedsdecadesofhighgrowthbutcompetitionisrising",
+      "fh-144789014",
+      "t-oraclewhyimturningbullish"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-21 18:10:32-05:00",
+    "last_checked_bar": "2026-12-21 19:01:52-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -5944,7 +5944,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 15:47:00-05:00",
     "last_spike_at": 1797886109.9952002,
-    "last_checked_bar": "2026-12-21 18:12:00-05:00",
+    "last_checked_bar": "2026-12-21 19:02:00-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
@@ -6123,7 +6123,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-21 16:05:00-05:00",
+    "last_checked_bar": "2026-12-21 18:36:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-21-post",
@@ -6427,7 +6427,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 16:02:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-21 18:12:00-05:00",
+    "last_checked_bar": "2026-12-21 19:01:12-05:00",
     "ext_levels": {
       "key": "2026-12-21-post",
       "hit": []
