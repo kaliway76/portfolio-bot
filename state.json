@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797906472.757995,
+    "last_insider_check": 1797908299.1307824,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797906994.669879,
+    "last_volume_at": 1797910027.2116797,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797906609.5645123
+    "last_movers_at": 1797908400.974461
   },
   "t_c27c6260da38": {
     "news": [
@@ -5460,8 +5460,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144469963",
-      "t-hownvidiaschipsmoveacrosstheworld",
       "fh-144470546",
       "t-mostactivesp500stockstodayintcbacandtleadvolume",
       "fh-144470823",
@@ -5959,7 +5957,9 @@
       "fh-144788397",
       "t-glassmaterialsforadvancedsemiconductorpackagingreport2027203",
       "fh-144788396",
-      "t-3inteletfsthatholditverydifferently"
+      "t-3inteletfsthatholditverydifferently",
+      "fh-144795833",
+      "t-willthesoxstrikeout"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-21 15:47:00-05:00",
@@ -6145,7 +6145,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-21 19:16:12-05:00",
+    "last_checked_bar": "2026-12-21 19:16:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-21-post",
