@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797917473.4565747,
+    "last_insider_check": 1797921150.491946,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797919136.5681708,
+    "last_volume_at": 1797922202.8247478,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797917411.9362874
+    "last_movers_at": 1797921001.6307452
   },
   "t_c27c6260da38": {
     "news": [
@@ -6153,7 +6153,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-21 19:16:12-05:00",
+    "last_checked_bar": "2026-12-21 19:16:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-21-post",
