@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797970503.617134,
+    "last_insider_check": 1797972313.543447,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797970899.730137,
+    "last_volume_at": 1797973971.0373895,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797969608.0591743
+    "last_movers_at": 1797973203.2824457
   },
   "t_c27c6260da38": {
     "news": [
@@ -3994,7 +3994,11 @@
       "fh-144818367",
       "t-rocketlabstockgets591millionsatellitebusdealfromviasat",
       "fh-144818347",
-      "t-hasspacexslistinghurtrocketlabstock"
+      "t-hasspacexslistinghurtrocketlabstock",
+      "fh-144818671",
+      "t-astspacemobileisdown7todayand58thisyeardespiteabigthreewirel",
+      "fh-144819437",
+      "t-rocketlabisdown8todayand19thisyearasspacestocksslidewhatwill"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4037,12 +4041,10 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-22 15:20:00-05:00",
+    "last_checked_bar": "2026-12-22 16:11:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-22-post",
+      "hit": []
     },
     "name": "Rocket",
     "ext_move_at": 1797371192.2728722
@@ -4103,9 +4105,9 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-22 15:20:00-05:00",
+    "last_checked_bar": "2026-12-22 16:05:23-05:00",
     "ext_levels": {
-      "key": "2026-12-22-pre",
+      "key": "2026-12-22-post",
       "hit": []
     },
     "name": "UiPath",
@@ -4113,10 +4115,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144571670",
-      "t-whyiscoreweavestockfallingfriday",
-      "fh-144571717",
-      "t-whyisgalaxydigitalstockfallingfriday",
       "fh-144571687",
       "t-elonmusksoundedthealarmonaidebtwhatitmeansforbigtechandjunkb",
       "fh-144571668",
@@ -4612,7 +4610,11 @@
       "fh-144817841",
       "t-nvidiashopperrentalsarerenewingatuptotwicetheiroriginalprice",
       "fh-144818370",
-      "t-coreweavesinks7as3310housevoteonchipexportbilldragsaistocksl"
+      "t-coreweavesinks7as3310housevoteonchipexportbilldragsaistocksl",
+      "fh-144819243",
+      "t-nebiusfalls7despitelandinga778millionaicomputingdealwithisra",
+      "fh-144819137",
+      "t-whatwouldcoreweavesceosayabouttheslide"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4632,13 +4634,10 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-22 15:20:00-05:00",
+    "last_checked_bar": "2026-12-22 16:11:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-pre",
-      "hit": [
-        "-3",
-        "-5"
-      ]
+      "key": "2026-12-22-post",
+      "hit": []
     },
     "name": "CoreWeave",
     "ext_move_at": 1797627907.6902936
@@ -4785,12 +4784,10 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 15:17:00-05:00",
     "last_spike_at": 1797970697.4404204,
-    "last_checked_bar": "2026-12-22 15:20:00-05:00",
+    "last_checked_bar": "2026-12-22 16:11:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-22-post",
+      "hit": []
     },
     "name": "Nuscale",
     "ext_move_at": 1797887304.8015594
@@ -4973,12 +4970,10 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-22 15:20:00-05:00",
+    "last_checked_bar": "2026-12-22 16:08:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-22-post",
+      "hit": []
     },
     "ext_move_at": 1797863444.8174183,
     "name": "Oklo"
@@ -5489,12 +5484,10 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-22 15:20:00-05:00",
+    "last_checked_bar": "2026-12-22 16:11:43-05:00",
     "ext_levels": {
-      "key": "2026-12-22-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-22-post",
+      "hit": []
     },
     "name": "Oracle",
     "ext_move_at": 1797894662.8954353
@@ -6003,14 +5996,12 @@
       "t-intels20billioninchinaaichipcommitmentscouldtakeyearstodeliv"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-21 15:47:00-05:00",
-    "last_spike_at": 1797886109.9952002,
-    "last_checked_bar": "2026-12-22 15:20:00-05:00",
+    "last_spike_bar": "2026-12-22 16:04:00-05:00",
+    "last_spike_at": 1797973507.523803,
+    "last_checked_bar": "2026-12-22 16:11:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-pre",
-      "hit": [
-        "-3"
-      ]
+      "key": "2026-12-22-post",
+      "hit": []
     },
     "name": "Intel",
     "ext_move_at": 1796853745.320858
@@ -6196,7 +6187,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-22 15:18:00-05:00",
+    "last_checked_bar": "2026-12-22 15:58:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-22-pre",
@@ -6505,18 +6496,17 @@
       "fh-144818125",
       "t-dellsaimomentumacceleratescanhpeandsmcislowitsgrowth",
       "fh-144817954",
-      "t-amdstockdrawshighertargetfrommizuhoonaiserverstrengthwhilelr"
+      "t-amdstockdrawshighertargetfrommizuhoonaiserverstrengthwhilelr",
+      "fh-144819309",
+      "t-supermicrofalls2onmostcomprehensivechipexportcurbs"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 12:36:00-05:00",
     "last_spike_at": 1797961021.8458562,
-    "last_checked_bar": "2026-12-22 15:20:00-05:00",
+    "last_checked_bar": "2026-12-22 16:11:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-pre",
-      "hit": [
-        "-3",
-        "-5"
-      ]
+      "key": "2026-12-22-post",
+      "hit": []
     },
     "ext_move_at": 1797541966.3772392,
     "name": "Super"
