@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797908299.1307824,
+    "last_insider_check": 1797911996.9490056,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797910027.2116797,
+    "last_volume_at": 1797913038.2659733,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797908400.974461
+    "last_movers_at": 1797912001.2399032
   },
   "t_c27c6260da38": {
     "news": [
@@ -6140,7 +6140,11 @@
       "fh-144783026",
       "t-thestocksinthisindustrywillthrivein2027",
       "fh-144784757",
-      "t-isspusworthbuyingaftera10drop"
+      "t-isspusworthbuyingaftera10drop",
+      "fh-144796042",
+      "t-chicagofednationalactivityindexeconomicgrowthdecreasedinnove",
+      "fh-144796071",
+      "t-worldmarketswatchlistdecember212026"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
