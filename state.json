@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797944938.32447,
+    "last_insider_check": 1797948584.0248356,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797946510.0331652,
+    "last_volume_at": 1797949571.8656576,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797946200.2096858
+    "last_movers_at": 1797948000.9605036
   },
   "t_c27c6260da38": {
     "news": [
@@ -4019,7 +4019,7 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-22 08:33:00-05:00",
+    "last_checked_bar": "2026-12-22 09:24:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -4085,7 +4085,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-22 08:33:14-05:00",
+    "last_checked_bar": "2026-12-22 09:22:21-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": []
@@ -4095,24 +4095,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144543262",
-      "t-theneocloudselloffisexposingagrowingdividebetweenthese3stock",
-      "fh-144542705",
-      "t-stonexscodyacreejustcuthisnvidiatargetto200overa31billionren",
-      "fh-144542684",
-      "t-irenisdown64in2026its4billionplusrunratetargetisfullycontrac",
-      "fh-144543266",
-      "t-bondbearshammeredcoreweaveheresthehiddencluebehindthe111bull",
-      "fh-144543481",
-      "t-nscalepausedwhatdoesthismeanfortheaibuildout",
-      "fh-144543825",
-      "t-iren5gwofsecuredpowertradingat03xbacklog",
-      "fh-144543973",
-      "t-nebiussinks6aswellsfargowarnsneocloudcreditriskisbeginningto",
-      "fh-144543679",
-      "t-broadcomclimbs8ascitisaysgoogledemandisincreasingweeksafterr",
-      "fh-144545175",
-      "t-nocashbailoutforaisayssenatorschifforaclesbondholdersshouldl",
       "fh-144546117",
       "t-theairaceneedscashandberkshirehas350billionwillgregabelmakea",
       "fh-144546072",
@@ -4594,7 +4576,25 @@
       "fh-144807450",
       "t-coreweavewhyimturningbullishaftersellingeverythingratingupgr",
       "fh-144812880",
-      "t-coreweaveisdown60fromitsmayhighcantorfitzgeraldstillsees104"
+      "t-coreweaveisdown60fromitsmayhighcantorfitzgeraldstillsees104",
+      "fh-144814296",
+      "t-ushousetovotemondayonexportcontrolsmodernizationacttargeting",
+      "fh-144814294",
+      "t-coreweavepartnerswithbastilletoimplementwirelessintrusiondet",
+      "fh-144814895",
+      "t-companynewsfordec222026",
+      "fh-144814436",
+      "t-githubrunsover20frontiermodelsmicrosoftsdeveloperbusinessdoe",
+      "fh-144815100",
+      "t-coreweaveexpandsdatacentersecuritywithwirelessintrusiondetec",
+      "fh-144815099",
+      "t-coreweaveselectsbastilletoprotectcustomerdataandaimodelweigh",
+      "fh-144814428",
+      "t-nebiussoars16inaweekdespitetwodowngradescantorwarnsaistocksw",
+      "fh-144814415",
+      "t-nvidiastocksinksleadingthechipsectorlowerasexportbillheadsto",
+      "fh-144814842",
+      "t-acarmakerahotelgroupandahouseholdbrandsgiantjointhenasdaq100"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4614,7 +4614,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-22 08:34:00-05:00",
+    "last_checked_bar": "2026-12-22 09:25:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -4767,7 +4767,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 15:30:00-05:00",
     "last_spike_at": 1797885061.6781957,
-    "last_checked_bar": "2026-12-22 08:33:00-05:00",
+    "last_checked_bar": "2026-12-22 09:24:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -4921,7 +4921,9 @@
       "fh-144788308",
       "t-amazonsnucleardeallightsupvistraandxenergystocks",
       "fh-144790932",
-      "t-3nuclearenergystocksforaidatacenterpower"
+      "t-3nuclearenergystocksforaidatacenterpower",
+      "fh-140023006",
+      "t-fusionfuelgreenannouncespotentialroyaltyincometiedtonetsmelt"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4951,7 +4953,7 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-22 08:33:26-05:00",
+    "last_checked_bar": "2026-12-22 09:25:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -4963,10 +4965,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144689867",
-      "t-micronmustocktrendinghigherovernightaheadofq1earnings",
-      "fh-144641868",
-      "t-quicksparkoracledoesntjustsellhotelsoftwareitgetsacutwhenroo",
       "fh-144653402",
       "t-a638billionreasontolikeoraclebut1redflaginvestorsshouldntign",
       "fh-144651450",
@@ -5462,12 +5460,16 @@
       "fh-144813762",
       "t-openaismanyproblemscouldderailoraclesincrediblegrowth",
       "fh-144813854",
-      "t-oraclelotsofupsiderunwayforthestock"
+      "t-oraclelotsofupsiderunwayforthestock",
+      "fh-144814234",
+      "t-3signalspointingtoapotentialstockmarketreboundin2027",
+      "fh-144814296",
+      "t-ushousetovotemondayonexportcontrolsmodernizationacttargeting"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-22 08:33:00-05:00",
+    "last_checked_bar": "2026-12-22 09:25:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -5479,12 +5481,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144500758",
-      "t-retailinvestorshavealotofaiexposure",
-      "fh-144502150",
-      "t-kashpatelstripleleveragedchipetfbuylandedontrumpstariffpause",
-      "fh-144502149",
-      "t-stockmarketwillsp500openupordowntoday",
       "fh-144501946",
       "t-sp500premarketlosersfordec102026",
       "fh-144502285",
@@ -5978,12 +5974,18 @@
       "fh-144813648",
       "t-intellandschinaaichipcommitmentspotentiallyworthover20billio",
       "fh-144813901",
-      "t-schmidpotentialwinnerofglasssubstrateinnovation"
+      "t-schmidpotentialwinnerofglasssubstrateinnovation",
+      "fh-144814296",
+      "t-ushousetovotemondayonexportcontrolsmodernizationacttargeting",
+      "fh-144814312",
+      "t-nvidiaschinasetbackopensdoorforrivalasinteleyes20billionaich",
+      "fh-144814311",
+      "t-whyisnvidiastockfallingtuesday"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-21 15:47:00-05:00",
     "last_spike_at": 1797886109.9952002,
-    "last_checked_bar": "2026-12-22 08:34:00-05:00",
+    "last_checked_bar": "2026-12-22 09:25:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -6172,7 +6174,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-22 08:03:00-05:00",
+    "last_checked_bar": "2026-12-22 08:44:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-22-pre",
@@ -6473,12 +6475,14 @@
       "fh-144787491",
       "t-whatsupermicrospetascalestoragelaunchmeansforshareholders",
       "fh-144803312",
-      "t-zackscomfeaturedhighlightsincludesupermicrocomputerversantme"
+      "t-zackscomfeaturedhighlightsincludesupermicrocomputerversantme",
+      "fh-144814296",
+      "t-ushousetovotemondayonexportcontrolsmodernizationacttargeting"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-21 16:02:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-22 08:34:00-05:00",
+    "last_checked_bar": "2026-12-22 09:25:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
