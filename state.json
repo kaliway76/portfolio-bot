@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797954018.511327,
+    "last_insider_check": 1797957708.0491276,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797955667.093278,
+    "last_volume_at": 1797958682.192683,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797955223.7031736
+    "last_movers_at": 1797957003.9005165
   },
   "t_c27c6260da38": {
     "news": [
@@ -3982,7 +3982,11 @@
       "fh-144814518",
       "t-spacexjustgained19inamonthtakeprofitsorbuymore",
       "fh-144815427",
-      "t-intuitivemachinesstockisgainingmondaywhatsgoingon"
+      "t-intuitivemachinesstockisgainingmondaywhatsgoingon",
+      "fh-144817233",
+      "t-rocketlabtheotherspacecompanythatisquietlyassemblinganempire",
+      "fh-144816963",
+      "t-rocketlabstockthecompanyoritsindustry"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4025,7 +4029,7 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-22 11:06:00-05:00",
+    "last_checked_bar": "2026-12-22 11:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -4091,7 +4095,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-22 11:06:00-05:00",
+    "last_checked_bar": "2026-12-22 11:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": []
@@ -4101,18 +4105,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144546117",
-      "t-theairaceneedscashandberkshirehas350billionwillgregabelmakea",
-      "fh-144546072",
-      "t-anthropiciswinningascracksemergeintheaiboom",
-      "fh-144546111",
-      "t-coreweavesinks7aswellsfargowarnsneocloudcreditriskiscausingp",
-      "fh-144546338",
-      "t-anthropicisjoiningthenasdaq100whoelsewillmakethecut",
-      "fh-144546100",
-      "t-elonmusksaysusdebtcrisisisalreadyherebitcoinminersfeelthehea",
-      "fh-144548670",
-      "t-nasdaqannouncesannualreconstitutionofthenasdaq100index",
       "fh-144559052",
       "t-anthropictojoinnasdaq100ascoreweavedropsoutinannualreshuffle",
       "fh-144571187",
@@ -4600,7 +4592,19 @@
       "fh-144814415",
       "t-nvidiastocksinksleadingthechipsectorlowerasexportbillheadsto",
       "fh-144814842",
-      "t-acarmakerahotelgroupandahouseholdbrandsgiantjointhenasdaq100"
+      "t-acarmakerahotelgroupandahouseholdbrandsgiantjointhenasdaq100",
+      "fh-144817146",
+      "t-jimcrameroraclesclimbwillforcethehandofthebearsbroadcomsopen",
+      "fh-144817067",
+      "t-applieddigitalwhyimreluctanttobuythedip",
+      "fh-144817144",
+      "t-bigshortinvestorsteveeismanwarnscoreweavemaygobankruptisiren",
+      "fh-144816499",
+      "t-irenposts86aicloudmargincanitsustainthislevel",
+      "fh-144817147",
+      "t-couldirenactuallyclimb86oriscantorfitzgeraldtotallywrong",
+      "fh-144816840",
+      "t-forgetanthropicdellhasmoretolosefromthenscaledatacenterparti"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4620,7 +4624,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-22 11:06:00-05:00",
+    "last_checked_bar": "2026-12-22 11:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -4773,7 +4777,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 15:30:00-05:00",
     "last_spike_at": 1797885061.6781957,
-    "last_checked_bar": "2026-12-22 11:06:00-05:00",
+    "last_checked_bar": "2026-12-22 11:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -4961,7 +4965,7 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-22 11:06:00-05:00",
+    "last_checked_bar": "2026-12-22 11:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -4973,16 +4977,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144692251",
-      "t-buycerebrasnear121susquehannajustcalledfor150onthenvidiainfe",
-      "fh-144692278",
-      "t-oraclepromisesfreecashflowof30billionplusinfiscal2029canitge",
-      "fh-144692248",
-      "t-iftheaiboomholds2028capexgetsrevisedto2trillionpersonuvarghe",
-      "fh-144646937",
-      "t-mostactivesp500stocksondec162026nvidiasandiskandintellead",
-      "fh-144692520",
-      "t-clinicaldecisionsupportsoftwaremarketforecasttogrowfrom653bi",
       "fh-144692519",
       "t-intelligentmedicalsoftwaremarketforecasttogrowfrom521billion",
       "fh-144692263",
@@ -5472,12 +5466,22 @@
       "fh-144815316",
       "t-cerebrasismytopchippickheadinginto2027",
       "fh-144816399",
-      "t-santaclaudeiscomingforyourstocks"
+      "t-santaclaudeiscomingforyourstocks",
+      "fh-144816653",
+      "t-cloudflaresoars21inaweekon86billionaidealasitsceowarnsofy2ke",
+      "fh-144816497",
+      "t-goldmansees5techgiantsselling440billionofbondsin2027thatcoul",
+      "fh-144816729",
+      "t-goldmanvaluesspacexsaibusinessat3trillionjimchanosaskshowmuc",
+      "fh-144816477",
+      "t-michaelburrytheaibubblehaspoppedhesshortingpalantiragainandc",
+      "fh-144817067",
+      "t-applieddigitalwhyimreluctanttobuythedip"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-18 10:28:00-05:00",
-    "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-22 11:06:00-05:00",
+    "last_spike_bar": "2026-12-22 11:08:00-05:00",
+    "last_spike_at": 1797955746.217862,
+    "last_checked_bar": "2026-12-22 11:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -5489,28 +5493,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144506465",
-      "t-trendsstrategiesshapingthe568billionaiimagerecognitionmarket",
-      "fh-144506489",
-      "t-amdfalls4despitebroadcomgaining4afteranupbeatearningsreporta",
-      "fh-144506487",
-      "t-intels45dropover3monthswhyoneanalyststillsees145gainswithina",
-      "fh-144506461",
-      "t-stockmarketselloffwipes1trillionoffwallstreetasnvidiaslidesa",
-      "fh-144507792",
-      "t-stockmarketselloffwipes15trillionoffwallstreetasnvidiasinkst",
-      "fh-144507840",
-      "t-intelslides5aschipstocksextendtheirselloffleavingitdown10for",
-      "fh-144507924",
-      "t-appliedmaterialstumbles8asabroadtechselloffdeepensleavingthe",
-      "fh-144507925",
-      "t-intelstocksfall43inchipselloffwhiletrading62abovegurufocusfa",
-      "fh-144509152",
-      "t-nvidiastocksinks5aschipsneocloudstakeahitamidhawkishfedfinan",
-      "fh-144509150",
-      "t-intelstockkeepsfallingweakpcdemandaretakingatoll",
-      "fh-144509151",
-      "t-hpincnamesgeorgedavistoboardofdirectors",
       "fh-144509526",
       "t-latticesemiconductorthepostquantumgoldrushhasahardwarewinner",
       "fh-144509744",
@@ -5988,12 +5970,34 @@
       "fh-144814430",
       "t-alibabagroupholdingbabacommitstomorethan2millionaichips",
       "fh-144814415",
-      "t-nvidiastocksinksleadingthechipsectorlowerasexportbillheadsto"
+      "t-nvidiastocksinksleadingthechipsectorlowerasexportbillheadsto",
+      "fh-144816697",
+      "t-istrendingstockintelcorporationintcabuynow",
+      "fh-144816516",
+      "t-chipstockstumbleaswashingtonmovestotightenaiexportcontrols",
+      "fh-144816597",
+      "t-amdhasthebestshotatgettingbacktoitshighperjoshbrownanthropic",
+      "fh-144816696",
+      "t-intelsecuresupto22billioninchinaaichipcommitmentsasnvidiafal",
+      "fh-144816695",
+      "t-nvidiaand2aichipstocksinfocusafterintelchinaorders",
+      "fh-144816694",
+      "t-chinesecompaniesmaysoonbuyintelaichipsinsteadofnvidias",
+      "fh-144816693",
+      "t-nvidiaschinatroublescouldhandintela22billionopportunitytrump",
+      "fh-144816522",
+      "t-aichipcurbspassedbycongressspacexlandsstarshipboosternikeend",
+      "fh-144816700",
+      "t-chipstocksslideassurprisingwinnersemerge",
+      "fh-144816583",
+      "t-3dxpointtechnologymarketforecasttogrowfrom196billion2026to36",
+      "fh-144816482",
+      "t-intelslides6ascongresssendssweepingchinachipcurbstotrumpcool"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-21 15:47:00-05:00",
     "last_spike_at": 1797886109.9952002,
-    "last_checked_bar": "2026-12-22 11:06:00-05:00",
+    "last_checked_bar": "2026-12-22 11:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -6182,7 +6186,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-22 11:06:00-05:00",
+    "last_checked_bar": "2026-12-22 11:57:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-22-pre",
@@ -6492,7 +6496,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 16:02:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-22 11:06:00-05:00",
+    "last_checked_bar": "2026-12-22 11:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
