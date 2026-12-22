@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797935757.107757,
+    "last_insider_check": 1797939471.9696746,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797937393.8259048,
+    "last_volume_at": 1797940434.4854796,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797937214.0512261
+    "last_movers_at": 1797939004.4157834
   },
   "t_c27c6260da38": {
     "news": [
@@ -4017,7 +4017,7 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-22 06:00:45-05:00",
+    "last_checked_bar": "2026-12-22 06:52:32-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -4083,7 +4083,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-22 05:50:26-05:00",
+    "last_checked_bar": "2026-12-22 06:38:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": []
@@ -4093,8 +4093,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144543263",
-      "t-neocloudcapexcutsarethefirstshoetodroppersarahhuntcoreweavea",
       "fh-144543262",
       "t-theneocloudselloffisexposingagrowingdividebetweenthese3stock",
       "fh-144542705",
@@ -4592,7 +4590,9 @@
       "fh-144802434",
       "t-michaelburryvssteveeismanthebigshortinvestorssawtroubleinais",
       "fh-144807450",
-      "t-coreweavewhyimturningbullishaftersellingeverythingratingupgr"
+      "t-coreweavewhyimturningbullishaftersellingeverythingratingupgr",
+      "fh-144812880",
+      "t-coreweaveisdown60fromitsmayhighcantorfitzgeraldstillsees104"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4612,11 +4612,12 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-22 06:01:00-05:00",
+    "last_checked_bar": "2026-12-22 06:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
-        "-3"
+        "-3",
+        "-5"
       ]
     },
     "name": "CoreWeave",
@@ -4764,7 +4765,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 15:30:00-05:00",
     "last_spike_at": 1797885061.6781957,
-    "last_checked_bar": "2026-12-22 06:02:09-05:00",
+    "last_checked_bar": "2026-12-22 06:52:13-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -4948,7 +4949,7 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-22 05:51:45-05:00",
+    "last_checked_bar": "2026-12-22 06:49:20-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -5464,7 +5465,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-18 10:28:00-05:00",
     "last_spike_at": 1797609054.7596383,
-    "last_checked_bar": "2026-12-22 06:00:12-05:00",
+    "last_checked_bar": "2026-12-22 06:52:13-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": []
@@ -5978,7 +5979,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 15:47:00-05:00",
     "last_spike_at": 1797886109.9952002,
-    "last_checked_bar": "2026-12-22 06:02:00-05:00",
+    "last_checked_bar": "2026-12-22 06:52:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
@@ -6167,10 +6168,10 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 10:04:00-05:00",
     "last_spike_at": 1797865534.686898,
-    "last_checked_bar": "2026-12-21 19:13:00-05:00",
+    "last_checked_bar": "2026-12-21 19:16:00-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-21-post",
+      "key": "2026-12-22-pre",
       "hit": []
     }
   },
@@ -6473,11 +6474,12 @@
     "insider": [],
     "last_spike_bar": "2026-12-21 16:02:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-22 06:01:00-05:00",
+    "last_checked_bar": "2026-12-22 06:47:32-05:00",
     "ext_levels": {
       "key": "2026-12-22-pre",
       "hit": [
-        "-3"
+        "-3",
+        "-5"
       ]
     },
     "ext_move_at": 1797541966.3772392,
