@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797997781.5604494,
+    "last_insider_check": 1797999596.0511873,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797998301.9968684,
+    "last_volume_at": 1798001306.3222477,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797996609.443837
+    "last_movers_at": 1798000203.1702774
   },
   "t_c27c6260da38": {
     "news": [
@@ -4119,8 +4119,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144571668",
-      "t-metastockhitsoctoberhighdespiteeuropescrutinymusksaidebtjabw",
       "fh-144571714",
       "t-applieddigitalstocktumblesamidrenewedaifinancingconcerns",
       "fh-144571667",
@@ -4618,7 +4616,9 @@
       "fh-144819137",
       "t-whatwouldcoreweavesceosayabouttheslide",
       "fh-144820191",
-      "t-nvidiascreditdowngradetightensfinancingrisksforneocloudsanal"
+      "t-nvidiascreditdowngradetightensfinancingrisksforneocloudsanal",
+      "fh-144828717",
+      "t-coreweaveistherealwinnerofbroadcomsopenaibackstopnotoracle"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5003,8 +5003,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144700291",
-      "t-michaelburrybetagainstoraclelarryellisonjustdelivereda1billi",
       "fh-144700286",
       "t-predictionevenafterrallyoraclestockhasthepotentialtodoubleby",
       "fh-144700285",
@@ -5502,7 +5500,9 @@
       "fh-144820200",
       "t-marvellmrvlisgrowingfastbutinvestorsstillhaveconcerns",
       "fh-144823865",
-      "t-wallstreetexpects15fromthesp500in2027analystsseedoublethatin"
+      "t-wallstreetexpects15fromthesp500in2027analystsseedoublethatin",
+      "fh-144828717",
+      "t-coreweaveistherealwinnerofbroadcomsopenaibackstopnotoracle"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
@@ -5517,8 +5517,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144542922",
-      "t-billgatescriticizesunusualtrumppushtoreinstatehuang",
       "fh-144542920",
       "t-intelvsmarvelltechnologywhichtechnologystockisabetterbuyfor2",
       "fh-144542692",
@@ -6016,7 +6014,9 @@
       "fh-144827265",
       "t-aveteranbankcutsintelstocktargetasfoundryprogressfailstooffs",
       "fh-144827264",
-      "t-hewasnearlykickedoutofcollegeforstealingapigandaprofessorsav"
+      "t-hewasnearlykickedoutofcollegeforstealingapigandaprofessorsav",
+      "fh-144828743",
+      "t-intelvsqualcommwhichstockisabetterbuyfor2027"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 16:04:00-05:00",
