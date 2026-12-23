@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798021596.5822315,
+    "last_insider_check": 1798025241.838333,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798022558.6399155,
+    "last_volume_at": 1798025575.120692,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798021806.159128
+    "last_movers_at": 1798025409.3522058
   },
   "t_c27c6260da38": {
     "news": [
@@ -4053,7 +4053,7 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-23 05:40:28-05:00",
+    "last_checked_bar": "2026-12-23 06:31:16-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4117,7 +4117,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-23 04:48:00-05:00",
+    "last_checked_bar": "2026-12-23 06:06:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4646,7 +4646,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-23 05:40:49-05:00",
+    "last_checked_bar": "2026-12-23 06:31:24-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4799,12 +4799,14 @@
       "fh-144814453",
       "t-vistrastockrose65onamazonsnuclearpowerdeal",
       "fh-144818147",
-      "t-oklosinks6nuscaledown7asaiselloffhitsthelongestofthelongterm"
+      "t-oklosinks6nuscaledown7asaiselloffhitsthelongestofthelongterm",
+      "fh-144843003",
+      "t-nuscalepowersmrdroppedwhatisbehindthelatestattention"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 15:17:00-05:00",
     "last_spike_at": 1797970697.4404204,
-    "last_checked_bar": "2026-12-23 05:41:00-05:00",
+    "last_checked_bar": "2026-12-23 06:28:57-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5001,7 +5003,7 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-23 05:41:10-05:00",
+    "last_checked_bar": "2026-12-23 06:15:27-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5515,7 +5517,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-23 05:39:00-05:00",
+    "last_checked_bar": "2026-12-23 06:30:55-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5525,8 +5527,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144546189",
-      "t-mpmaterialsistherealloserifcongresscurbstrumpsgovernmentequi",
       "fh-144546895",
       "t-chipstocksbouncebutweeksdamageisdone",
       "fh-144551044",
@@ -6024,12 +6024,14 @@
       "fh-144838528",
       "t-mostactivesp500stocksondecember222026",
       "fh-144838650",
-      "t-prosussharesriseaftertencentjumpsonreportofintelaichipcommit"
+      "t-prosussharesriseaftertencentjumpsonreportofintelaichipcommit",
+      "fh-144843105",
+      "t-amdthecpubusinessischanging"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 16:04:00-05:00",
     "last_spike_at": 1797973507.523803,
-    "last_checked_bar": "2026-12-23 05:40:00-05:00",
+    "last_checked_bar": "2026-12-23 06:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -6542,7 +6544,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 12:36:00-05:00",
     "last_spike_at": 1797961021.8458562,
-    "last_checked_bar": "2026-12-23 05:23:00-05:00",
+    "last_checked_bar": "2026-12-23 06:29:25-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
