@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798060951.7877164,
+    "last_insider_check": 1798064646.9221687,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798062068.7313552,
+    "last_volume_at": 1798065112.0744677,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798061418.137522
+    "last_movers_at": 1798065010.1885726
   },
   "t_c27c6260da38": {
     "news": [
@@ -4044,7 +4044,9 @@
       "fh-144851690",
       "t-rocketlabadvancesnasamissionaswallstreetsees58upside",
       "fh-144851676",
-      "t-elonmuskgifted15billionofspacexstockfortrumpaccountstodayspc"
+      "t-elonmuskgifted15billionofspacexstockfortrumpaccountstodayspc",
+      "fh-144852742",
+      "t-fireflyaerospacevsrocketlabvaluationgapandrelativevaluecase"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4087,7 +4089,7 @@
     ],
     "last_spike_bar": "2026-12-23 10:31:00-05:00",
     "last_spike_at": 1798039978.3541145,
-    "last_checked_bar": "2026-12-23 16:36:00-05:00",
+    "last_checked_bar": "2026-12-23 17:28:53-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4155,7 +4157,7 @@
     ],
     "last_spike_bar": "2026-12-23 10:18:00-05:00",
     "last_spike_at": 1798039189.1361485,
-    "last_checked_bar": "2026-12-23 16:36:56-05:00",
+    "last_checked_bar": "2026-12-23 17:28:11-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4684,7 +4686,7 @@
     ],
     "last_spike_bar": "2026-12-23 12:44:00-05:00",
     "last_spike_at": 1798047908.5362465,
-    "last_checked_bar": "2026-12-23 16:39:00-05:00",
+    "last_checked_bar": "2026-12-23 17:30:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4846,7 +4848,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-23 14:45:00-05:00",
     "last_spike_at": 1798055213.7603881,
-    "last_checked_bar": "2026-12-23 16:38:00-05:00",
+    "last_checked_bar": "2026-12-23 17:30:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5043,7 +5045,7 @@
     ],
     "last_spike_bar": "2026-12-23 11:38:00-05:00",
     "last_spike_at": 1798043956.4293027,
-    "last_checked_bar": "2026-12-23 16:36:00-05:00",
+    "last_checked_bar": "2026-12-23 17:27:36-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5053,12 +5055,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144730362",
-      "t-oraclestockhasrisenfor5straightdaysbuyortakeprofits",
-      "fh-144730591",
-      "t-energytransferisdown13fromitshighisitsdividendyieldabargainn",
-      "fh-144730436",
-      "t-stockmarketstagespowerfulreboundoraclemicronteslainfocusweek",
       "fh-144730394",
       "t-whyoraclestocksurgedover20thisweek",
       "fh-144731068",
@@ -5552,12 +5548,18 @@
       "fh-144851376",
       "t-whyalphabetandmetascashmattersinaispending",
       "fh-144851499",
-      "t-cathiewoodsarkholdsanthropicinfourfundstodayantisjumping10as"
+      "t-cathiewoodsarkholdsanthropicinfourfundstodayantisjumping10as",
+      "fh-144852570",
+      "t-jimcramersendsbluntwarningtooraclestockbears",
+      "fh-144852572",
+      "t-bloomenergyberacksupmassive150gainsofarthisyear",
+      "fh-144852571",
+      "t-whatdoeshpestocksrecordsalesgrowthreallyshow"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-23 16:40:00-05:00",
+    "last_checked_bar": "2026-12-23 17:28:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5567,8 +5569,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144604590",
-      "t-amdrises103inayearshouldyoubuysellorholdthestock",
       "fh-144604632",
       "t-stockmarkettodaynasdaqsp500jumpinearlytradingasaistockssoarm",
       "fh-144605774",
@@ -6066,12 +6066,14 @@
       "fh-144850323",
       "t-amdceolisasusold16millionofstocklastweekshareshaveclimbed14i",
       "fh-144851364",
-      "t-whydidmarvellstockfallontuesday"
+      "t-whydidmarvellstockfallontuesday",
+      "fh-144852536",
+      "t-istoomuchofyourmoneyinintelstock"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 09:43:00-05:00",
     "last_spike_at": 1798037056.4731672,
-    "last_checked_bar": "2026-12-23 16:40:00-05:00",
+    "last_checked_bar": "2026-12-23 17:30:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -6601,12 +6603,18 @@
       "fh-144849051",
       "t-opiniondramcouldsee80to100yearonyearpricerevisionsperbofasvi",
       "fh-144851565",
-      "t-dellisup173in2026but41offitshightakeprofitsorbuymore"
+      "t-dellisup173in2026but41offitshightakeprofitsorbuymore",
+      "fh-144852542",
+      "t-supermicrocomputerhassurged29inaweekincluding5todaywhatwilli",
+      "fh-144852623",
+      "t-supermicrorises4astrumpwarnschipexportbillrisksaserioustrade",
+      "fh-144852571",
+      "t-whatdoeshpestocksrecordsalesgrowthreallyshow"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 12:46:00-05:00",
     "last_spike_at": 1798048043.4287677,
-    "last_checked_bar": "2026-12-23 16:40:00-05:00",
+    "last_checked_bar": "2026-12-23 17:30:30-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
