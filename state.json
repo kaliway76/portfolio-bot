@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798043553.0499203,
+    "last_insider_check": 1798045397.4777722,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798043811.822258,
+    "last_volume_at": 1798046827.166733,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798043417.9882448
+    "last_movers_at": 1798045213.0747616
   },
   "t_c27c6260da38": {
     "news": [
@@ -4073,7 +4073,7 @@
     ],
     "last_spike_bar": "2026-12-23 10:31:00-05:00",
     "last_spike_at": 1798039978.3541145,
-    "last_checked_bar": "2026-12-23 11:35:00-05:00",
+    "last_checked_bar": "2026-12-23 12:26:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4139,7 +4139,7 @@
     ],
     "last_spike_bar": "2026-12-23 10:18:00-05:00",
     "last_spike_at": 1798039189.1361485,
-    "last_checked_bar": "2026-12-23 11:35:00-05:00",
+    "last_checked_bar": "2026-12-23 12:26:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4668,7 +4668,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-23 11:35:00-05:00",
+    "last_checked_bar": "2026-12-23 12:26:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4830,7 +4830,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 15:17:00-05:00",
     "last_spike_at": 1797970697.4404204,
-    "last_checked_bar": "2026-12-23 11:35:00-05:00",
+    "last_checked_bar": "2026-12-23 12:26:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5025,9 +5025,9 @@
       "Hanson John|2026-12-15|2026-12-14|-489|18.9225|S",
       "Narayanadas Vivek|2026-12-21|2026-12-18|-192|20.5695|S"
     ],
-    "last_spike_bar": "2026-12-21 13:59:00-05:00",
-    "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-23 11:35:00-05:00",
+    "last_spike_bar": "2026-12-23 11:38:00-05:00",
+    "last_spike_at": 1798043956.4293027,
+    "last_checked_bar": "2026-12-23 12:26:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5541,7 +5541,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-23 11:35:00-05:00",
+    "last_checked_bar": "2026-12-23 12:26:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -6055,7 +6055,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-23 09:43:00-05:00",
     "last_spike_at": 1798037056.4731672,
-    "last_checked_bar": "2026-12-23 11:35:00-05:00",
+    "last_checked_bar": "2026-12-23 12:26:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -6254,7 +6254,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 16:00:00-05:00",
     "last_spike_at": 1797974947.06512,
-    "last_checked_bar": "2026-12-23 11:35:00-05:00",
+    "last_checked_bar": "2026-12-23 12:25:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-23-pre",
@@ -6580,7 +6580,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 12:36:00-05:00",
     "last_spike_at": 1797961021.8458562,
-    "last_checked_bar": "2026-12-23 11:35:00-05:00",
+    "last_checked_bar": "2026-12-23 12:26:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
