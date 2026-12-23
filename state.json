@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798016108.4482453,
+    "last_insider_check": 1798017938.4454143,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798016494.52234,
+    "last_volume_at": 1798019539.200477,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798016412.485282
+    "last_movers_at": 1798018212.7098827
   },
   "t_c27c6260da38": {
     "news": [
@@ -4051,7 +4051,7 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-22 19:59:00-05:00",
+    "last_checked_bar": "2026-12-23 04:50:56-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4115,9 +4115,9 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-22 19:59:00-05:00",
+    "last_checked_bar": "2026-12-23 04:17:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-post",
+      "key": "2026-12-23-pre",
       "hit": []
     },
     "name": "UiPath",
@@ -4644,7 +4644,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-22 19:59:00-05:00",
+    "last_checked_bar": "2026-12-23 04:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4802,9 +4802,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 15:17:00-05:00",
     "last_spike_at": 1797970697.4404204,
-    "last_checked_bar": "2026-12-22 19:59:00-05:00",
+    "last_checked_bar": "2026-12-23 04:50:13-05:00",
     "ext_levels": {
-      "key": "2026-12-22-post",
+      "key": "2026-12-23-pre",
       "hit": []
     },
     "name": "Nuscale",
@@ -4999,9 +4999,9 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-22 19:59:00-05:00",
+    "last_checked_bar": "2026-12-23 04:36:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-post",
+      "key": "2026-12-23-pre",
       "hit": []
     },
     "ext_move_at": 1797863444.8174183,
@@ -5513,9 +5513,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-22 19:59:00-05:00",
+    "last_checked_bar": "2026-12-23 04:47:30-05:00",
     "ext_levels": {
-      "key": "2026-12-22-post",
+      "key": "2026-12-23-pre",
       "hit": []
     },
     "name": "Oracle",
@@ -5523,8 +5523,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144542692",
-      "t-intellost16inaweekcitijustcutitstargetbutstillsees69upside",
       "fh-144543957",
       "t-jimcramercallsintelhisbiggestinvestingmistakeof2026",
       "fh-144546189",
@@ -6022,12 +6020,14 @@
       "fh-144828743",
       "t-intelvsqualcommwhichstockisabetterbuyfor2027",
       "fh-144834909",
-      "t-tencentalibabagainonreportsofpotential22blnintelaichipdeal"
+      "t-tencentalibabagainonreportsofpotential22blnintelaichipdeal",
+      "fh-144838528",
+      "t-mostactivesp500stocksondecember222026"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 16:04:00-05:00",
     "last_spike_at": 1797973507.523803,
-    "last_checked_bar": "2026-12-22 19:59:00-05:00",
+    "last_checked_bar": "2026-12-23 04:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -6223,7 +6223,7 @@
     "last_checked_bar": "2026-12-22 18:32:00-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-22-post",
+      "key": "2026-12-23-pre",
       "hit": []
     }
   },
@@ -6540,9 +6540,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 12:36:00-05:00",
     "last_spike_at": 1797961021.8458562,
-    "last_checked_bar": "2026-12-22 19:58:00-05:00",
+    "last_checked_bar": "2026-12-23 04:40:18-05:00",
     "ext_levels": {
-      "key": "2026-12-22-post",
+      "key": "2026-12-23-pre",
       "hit": []
     },
     "ext_move_at": 1797541966.3772392,
