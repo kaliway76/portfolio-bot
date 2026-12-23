@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798003276.0039787,
+    "last_insider_check": 1798006983.1797137,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798004325.917933,
+    "last_volume_at": 1798007378.4525807,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798003812.8691897
+    "last_movers_at": 1798007412.9390378
   },
   "t_c27c6260da38": {
     "news": [
@@ -5003,8 +5003,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144700286",
-      "t-predictionevenafterrallyoraclestockhasthepotentialtodoubleby",
       "fh-144700285",
       "t-onemistakenassumptioncouldsignalanopportunityinoraclestock",
       "fh-144654839",
@@ -5502,7 +5500,9 @@
       "fh-144823865",
       "t-wallstreetexpects15fromthesp500in2027analystsseedoublethatin",
       "fh-144828717",
-      "t-coreweaveistherealwinnerofbroadcomsopenaibackstopnotoracle"
+      "t-coreweaveistherealwinnerofbroadcomsopenaibackstopnotoracle",
+      "fh-144831352",
+      "t-aremoreoraclelayoffscomingsomeexecswanttocutworkforcetobelow"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
