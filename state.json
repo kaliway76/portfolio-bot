@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798006983.1797137,
+    "last_insider_check": 1798008820.3355873,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798007378.4525807,
+    "last_volume_at": 1798010400.2830284,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798007412.9390378
+    "last_movers_at": 1798009217.1340284
   },
   "t_c27c6260da38": {
     "news": [
@@ -4002,7 +4002,9 @@
       "fh-144821662",
       "t-intuitivemachineslunrfollowingspacesectorrallyisthestockalre",
       "fh-144821639",
-      "t-stockmarkettodaydec22spacexfallsastechstocksselloffamidstars"
+      "t-stockmarkettodaydec22spacexfallsastechstocksselloffamidstars",
+      "fh-144832587",
+      "t-rocketlabcannowtakeonstarlinkhereshowimplayingit"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
