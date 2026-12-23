@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798054615.0951524,
+    "last_insider_check": 1798060951.7877164,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798055991.7736835,
+    "last_volume_at": 1798062068.7313552,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798056009.0844395
+    "last_movers_at": 1798061418.137522
   },
   "t_c27c6260da38": {
     "news": [
@@ -4036,7 +4036,15 @@
       "fh-144850691",
       "t-bwxtechnologiesvsrocketlabwhichdefensestockisabetterbuyfor20",
       "fh-144850352",
-      "t-teslaspacexandrocketlabheadinginto2027heresthepricewhereidbu"
+      "t-teslaspacexandrocketlabheadinginto2027heresthepricewhereidbu",
+      "fh-144851677",
+      "t-spacexcanflya1kgsatelliteforthesamecostofablackcarchamathsay",
+      "fh-144851444",
+      "t-2026sbeststockreturned744these3couldleadthepackin2027",
+      "fh-144851690",
+      "t-rocketlabadvancesnasamissionaswallstreetsees58upside",
+      "fh-144851676",
+      "t-elonmuskgifted15billionofspacexstockfortrumpaccountstodayspc"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4079,9 +4087,9 @@
     ],
     "last_spike_bar": "2026-12-23 10:31:00-05:00",
     "last_spike_at": 1798039978.3541145,
-    "last_checked_bar": "2026-12-23 14:58:00-05:00",
+    "last_checked_bar": "2026-12-23 16:36:00-05:00",
     "ext_levels": {
-      "key": "2026-12-23-pre",
+      "key": "2026-12-23-post",
       "hit": []
     },
     "name": "Rocket",
@@ -4147,9 +4155,9 @@
     ],
     "last_spike_bar": "2026-12-23 10:18:00-05:00",
     "last_spike_at": 1798039189.1361485,
-    "last_checked_bar": "2026-12-23 14:58:00-05:00",
+    "last_checked_bar": "2026-12-23 16:36:56-05:00",
     "ext_levels": {
-      "key": "2026-12-23-pre",
+      "key": "2026-12-23-post",
       "hit": []
     },
     "name": "UiPath",
@@ -4157,8 +4165,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144571758",
-      "t-339upsideforcoreweavenorthlandthinkssoandhereshow",
       "fh-144571745",
       "t-nvidias10qwarningisveryverybearishforneocloudsperamarketanal",
       "fh-144573231",
@@ -4656,7 +4662,9 @@
       "fh-144846912",
       "t-thehiddenriskinowningansp500etfrightnow",
       "fh-144849953",
-      "t-nvidiathevaluationhascollapsedbutthegrowthstoryremainsintact"
+      "t-nvidiathevaluationhascollapsedbutthegrowthstoryremainsintact",
+      "fh-144851321",
+      "t-coreweavedirtcheapbutclimbingahugedebtwall"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4676,9 +4684,9 @@
     ],
     "last_spike_bar": "2026-12-23 12:44:00-05:00",
     "last_spike_at": 1798047908.5362465,
-    "last_checked_bar": "2026-12-23 14:58:00-05:00",
+    "last_checked_bar": "2026-12-23 16:39:00-05:00",
     "ext_levels": {
-      "key": "2026-12-23-pre",
+      "key": "2026-12-23-post",
       "hit": []
     },
     "name": "CoreWeave",
@@ -4838,13 +4846,13 @@
     "insider": [],
     "last_spike_bar": "2026-12-23 14:45:00-05:00",
     "last_spike_at": 1798055213.7603881,
-    "last_checked_bar": "2026-12-23 14:58:00-05:00",
+    "last_checked_bar": "2026-12-23 16:38:00-05:00",
     "ext_levels": {
-      "key": "2026-12-23-pre",
+      "key": "2026-12-23-post",
       "hit": []
     },
     "name": "Nuscale",
-    "ext_move_at": 1797887304.8015594
+    "ext_move_at": 1798060099.0218291
   },
   "t_c95abd93dc8c": {
     "news": [
@@ -5035,9 +5043,9 @@
     ],
     "last_spike_bar": "2026-12-23 11:38:00-05:00",
     "last_spike_at": 1798043956.4293027,
-    "last_checked_bar": "2026-12-23 14:58:00-05:00",
+    "last_checked_bar": "2026-12-23 16:36:00-05:00",
     "ext_levels": {
-      "key": "2026-12-23-pre",
+      "key": "2026-12-23-post",
       "hit": []
     },
     "ext_move_at": 1797863444.8174183,
@@ -5045,12 +5053,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144730590",
-      "t-usoraclecustomerstargetmeasurableaibusinessgains",
-      "fh-144730353",
-      "t-globaldatagovernancesoftwaremarketreport20262030featuringana",
-      "fh-144730588",
-      "t-oraclewillrefund133billionincustomerprepaymentsaftercancelin",
       "fh-144730362",
       "t-oraclestockhasrisenfor5straightdaysbuyortakeprofits",
       "fh-144730591",
@@ -5544,14 +5546,20 @@
       "fh-144850302",
       "t-oraclecouldfailyessaysmichaelburryoraclestockisdown39thisyea",
       "fh-144851093",
-      "t-investorsshouldworrymoreaboutcreditliquiditythanequityvaluat"
+      "t-investorsshouldworrymoreaboutcreditliquiditythanequityvaluat",
+      "fh-144851497",
+      "t-oraclejustansweredmichaelburrysbiggestworryaboutitsaispendin",
+      "fh-144851376",
+      "t-whyalphabetandmetascashmattersinaispending",
+      "fh-144851499",
+      "t-cathiewoodsarkholdsanthropicinfourfundstodayantisjumping10as"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-23 14:58:00-05:00",
+    "last_checked_bar": "2026-12-23 16:40:00-05:00",
     "ext_levels": {
-      "key": "2026-12-23-pre",
+      "key": "2026-12-23-post",
       "hit": []
     },
     "name": "Oracle",
@@ -5559,8 +5567,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144604737",
-      "t-umcsaipushgainsmomentumcansiliconphotonicsdrivegrowth",
       "fh-144604590",
       "t-amdrises103inayearshouldyoubuysellorholdthestock",
       "fh-144604632",
@@ -6058,14 +6064,16 @@
       "fh-144850321",
       "t-isbroadcompayingyouenoughfortheswings",
       "fh-144850323",
-      "t-amdceolisasusold16millionofstocklastweekshareshaveclimbed14i"
+      "t-amdceolisasusold16millionofstocklastweekshareshaveclimbed14i",
+      "fh-144851364",
+      "t-whydidmarvellstockfallontuesday"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 09:43:00-05:00",
     "last_spike_at": 1798037056.4731672,
-    "last_checked_bar": "2026-12-23 14:58:00-05:00",
+    "last_checked_bar": "2026-12-23 16:40:00-05:00",
     "ext_levels": {
-      "key": "2026-12-23-pre",
+      "key": "2026-12-23-post",
       "hit": []
     },
     "name": "Intel",
@@ -6261,15 +6269,19 @@
       "fh-144850872",
       "t-durablegoodsorderssink16innovember",
       "fh-144850904",
-      "t-realdisposableincomepercapitajumps03innovember"
+      "t-realdisposableincomepercapitajumps03innovember",
+      "fh-144851291",
+      "t-retailmoneyfundsfallbutstillelevated",
+      "fh-144851862",
+      "t-secondwaveofinflationcoreservicespcepriceindexkeepssurgingas"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
     "last_spike_at": 1798051575.1054494,
-    "last_checked_bar": "2026-12-23 14:57:00-05:00",
+    "last_checked_bar": "2026-12-23 16:03:00-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-23-pre",
+      "key": "2026-12-23-post",
       "hit": []
     }
   },
@@ -6587,14 +6599,16 @@
       "fh-144845683",
       "t-issupermicrocomputerstockabuyrightnow",
       "fh-144849051",
-      "t-opiniondramcouldsee80to100yearonyearpricerevisionsperbofasvi"
+      "t-opiniondramcouldsee80to100yearonyearpricerevisionsperbofasvi",
+      "fh-144851565",
+      "t-dellisup173in2026but41offitshightakeprofitsorbuymore"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 12:46:00-05:00",
     "last_spike_at": 1798048043.4287677,
-    "last_checked_bar": "2026-12-23 14:58:00-05:00",
+    "last_checked_bar": "2026-12-23 16:40:00-05:00",
     "ext_levels": {
-      "key": "2026-12-23-pre",
+      "key": "2026-12-23-post",
       "hit": []
     },
     "ext_move_at": 1797541966.3772392,
