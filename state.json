@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797985025.776776,
+    "last_insider_check": 1797988693.5775633,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797986133.4178596,
+    "last_volume_at": 1797989147.2875533,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797985809.189006
+    "last_movers_at": 1797987611.750469
   },
   "t_c27c6260da38": {
     "news": [
@@ -4045,7 +4045,7 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-22 19:33:10-05:00",
+    "last_checked_bar": "2026-12-22 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-post",
       "hit": []
@@ -4109,7 +4109,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-22 19:18:44-05:00",
+    "last_checked_bar": "2026-12-22 19:59:52-05:00",
     "ext_levels": {
       "key": "2026-12-22-post",
       "hit": []
@@ -4638,7 +4638,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-22 19:32:19-05:00",
+    "last_checked_bar": "2026-12-22 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-post",
       "hit": []
@@ -4783,12 +4783,20 @@
       "fh-144785109",
       "t-okloisup8todayextendingareboundsparkedbyitslightbridgefuelde",
       "fh-144784801",
-      "t-oklorises4nuscaleup05asamazonbacks12reactorxenergyplantatvis"
+      "t-oklorises4nuscaleup05asamazonbacks12reactorxenergyplantatvis",
+      "fh-144823047",
+      "t-opinion2027isgoingtobemassivefortheusnuclearpowerindustryper",
+      "fh-144823046",
+      "t-couldnuscalestockgoto0thehonestanswer",
+      "fh-144814453",
+      "t-vistrastockrose65onamazonsnuclearpowerdeal",
+      "fh-144818147",
+      "t-oklosinks6nuscaledown7asaiselloffhitsthelongestofthelongterm"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 15:17:00-05:00",
     "last_spike_at": 1797970697.4404204,
-    "last_checked_bar": "2026-12-22 19:33:00-05:00",
+    "last_checked_bar": "2026-12-22 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-post",
       "hit": []
@@ -4975,7 +4983,7 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-22 19:33:55-05:00",
+    "last_checked_bar": "2026-12-22 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-post",
       "hit": []
@@ -5489,7 +5497,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-22 19:32:16-05:00",
+    "last_checked_bar": "2026-12-22 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-post",
       "hit": []
@@ -6003,7 +6011,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 16:04:00-05:00",
     "last_spike_at": 1797973507.523803,
-    "last_checked_bar": "2026-12-22 19:34:00-05:00",
+    "last_checked_bar": "2026-12-22 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-post",
       "hit": []
@@ -6187,7 +6195,9 @@
       "fh-144801262",
       "t-detailsmatterandabsencemoreweeklyblog972",
       "fh-144817758",
-      "t-thepcereportcouldgivemarketsabigsurprise"
+      "t-thepcereportcouldgivemarketsabigsurprise",
+      "fh-144824653",
+      "t-riskstotheuseconomicrecovery"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 16:00:00-05:00",
@@ -6510,7 +6520,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 12:36:00-05:00",
     "last_spike_at": 1797961021.8458562,
-    "last_checked_bar": "2026-12-22 19:33:30-05:00",
+    "last_checked_bar": "2026-12-22 19:58:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-post",
       "hit": []
