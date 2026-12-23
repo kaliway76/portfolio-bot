@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798027084.9962304,
+    "last_insider_check": 1798030702.9171987,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798028660.7043464,
+    "last_volume_at": 1798031700.2547152,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798027222.9202738
+    "last_movers_at": 1798030801.0151901
   },
   "t_c27c6260da38": {
     "news": [
@@ -4010,7 +4010,9 @@
       "fh-144836649",
       "t-rklbastslunrplslideovernightastechselloffhitsspacestocksrock",
       "fh-144840708",
-      "t-notspacexnotrocketlabthespacestockidbuywith1000rightnow"
+      "t-notspacexnotrocketlabthespacestockidbuywith1000rightnow",
+      "fh-144845849",
+      "t-thespaceeconomyisexpandingthissmallcompanycouldhaveabigoppor"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4053,7 +4055,7 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-23 07:23:00-05:00",
+    "last_checked_bar": "2026-12-23 08:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4117,7 +4119,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-23 07:11:00-05:00",
+    "last_checked_bar": "2026-12-23 08:00:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4127,8 +4129,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144571714",
-      "t-applieddigitalstocktumblesamidrenewedaifinancingconcerns",
       "fh-144571667",
       "t-elonmuskdebtcrisiswarningrevealswhythenextaietfwinnersmaynot",
       "fh-139995988",
@@ -4626,7 +4626,9 @@
       "fh-144820191",
       "t-nvidiascreditdowngradetightensfinancingrisksforneocloudsanal",
       "fh-144828717",
-      "t-coreweaveistherealwinnerofbroadcomsopenaibackstopnotoracle"
+      "t-coreweaveistherealwinnerofbroadcomsopenaibackstopnotoracle",
+      "fh-144845371",
+      "t-nvidiawontmarkitsgpusup4xtoitselfpergavinbakerthatmakesitsre"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4646,7 +4648,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-23 07:23:00-05:00",
+    "last_checked_bar": "2026-12-23 08:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4808,7 +4810,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 15:17:00-05:00",
     "last_spike_at": 1797970697.4404204,
-    "last_checked_bar": "2026-12-23 07:22:50-05:00",
+    "last_checked_bar": "2026-12-23 08:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5005,7 +5007,7 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-23 07:20:00-05:00",
+    "last_checked_bar": "2026-12-23 08:11:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5519,7 +5521,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-23 07:23:00-05:00",
+    "last_checked_bar": "2026-12-23 08:13:51-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5529,8 +5531,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144551044",
-      "t-intelintcstockgetsfairvaluetrimasanalystssplitonaiandpcrisks",
       "fh-144563093",
       "t-sp500mostactivestocksinthelatestsessionvolumeleaders",
       "fh-144564436",
@@ -6028,12 +6028,14 @@
       "fh-144843105",
       "t-amdthecpubusinessischanging",
       "fh-144844072",
-      "t-congresspassedabillmeanttotightenexportcontrolsoftechcompany"
+      "t-congresspassedabillmeanttotightenexportcontrolsoftechcompany",
+      "fh-144845559",
+      "t-theuschinachipwarisback"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 16:04:00-05:00",
     "last_spike_at": 1797973507.523803,
-    "last_checked_bar": "2026-12-23 07:23:00-05:00",
+    "last_checked_bar": "2026-12-23 08:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -6548,7 +6550,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 12:36:00-05:00",
     "last_spike_at": 1797961021.8458562,
-    "last_checked_bar": "2026-12-23 07:23:00-05:00",
+    "last_checked_bar": "2026-12-23 08:12:46-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
