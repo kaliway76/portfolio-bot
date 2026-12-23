@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797988693.5775633,
+    "last_insider_check": 1797990506.8255138,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797989147.2875533,
+    "last_volume_at": 1797992187.7928796,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797987611.750469
+    "last_movers_at": 1797991200.0373538
   },
   "t_c27c6260da38": {
     "news": [
@@ -4109,7 +4109,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-22 19:59:52-05:00",
+    "last_checked_bar": "2026-12-22 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-22-post",
       "hit": []
@@ -4952,7 +4952,17 @@
       "fh-140023006",
       "t-fusionfuelgreenannouncespotentialroyaltyincometiedtonetsmelt",
       "fh-144815667",
-      "t-oklostockistrendingtodaywhatsgoingon"
+      "t-oklostockistrendingtodaywhatsgoingon",
+      "fh-144823047",
+      "t-opinion2027isgoingtobemassivefortheusnuclearpowerindustryper",
+      "fh-144825196",
+      "t-whatafuelpactreallymeansforoklostockaftersharesfell72in2026",
+      "fh-144816938",
+      "t-fervoenergyisup38inaweekisaconditional48billiondoeloanreally",
+      "fh-144814453",
+      "t-vistrastockrose65onamazonsnuclearpowerdeal",
+      "fh-144818147",
+      "t-oklosinks6nuscaledown7asaiselloffhitsthelongestofthelongterm"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -4993,8 +5003,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144690099",
-      "t-oraclecancelsclouddealsandfaces133billionincustomerrefunds",
       "fh-144700291",
       "t-michaelburrybetagainstoraclelarryellisonjustdelivereda1billi",
       "fh-144700286",
@@ -5492,7 +5500,9 @@
       "fh-144820335",
       "t-oracles263billionindatacenterleasesarentonitsbalancesheet",
       "fh-144820200",
-      "t-marvellmrvlisgrowingfastbutinvestorsstillhaveconcerns"
+      "t-marvellmrvlisgrowingfastbutinvestorsstillhaveconcerns",
+      "fh-144823865",
+      "t-wallstreetexpects15fromthesp500in2027analystsseedoublethatin"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
@@ -5507,8 +5517,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144541447",
-      "t-aiedgecomputingpresentsa1377billionglobalmarketopportunityby",
       "fh-144541474",
       "t-nationalizing41americancompaniesincludingacutofnvidiasprofit",
       "fh-144541325",
@@ -6006,7 +6014,9 @@
       "fh-144821180",
       "t-intelintcdeclinesmorethanmarketsomeinformationforinvestors",
       "fh-144821181",
-      "t-whytencentholdingssehk700isgettingfreshattention"
+      "t-whytencentholdingssehk700isgettingfreshattention",
+      "fh-144826693",
+      "t-trackinglonepinecapitalportfolioq32026update"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 16:04:00-05:00",
