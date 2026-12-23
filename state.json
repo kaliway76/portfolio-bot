@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798012425.997195,
+    "last_insider_check": 1798016108.4482453,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798013459.319309,
+    "last_volume_at": 1798016494.52234,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798012817.0907993
+    "last_movers_at": 1798016412.485282
   },
   "t_c27c6260da38": {
     "news": [
@@ -4006,7 +4006,9 @@
       "fh-144832587",
       "t-rocketlabcannowtakeonstarlinkhereshowimplayingit",
       "fh-144834892",
-      "t-missionsuccessrocketlabdeliversloxsatlaunchandspacecraftmiss"
+      "t-missionsuccessrocketlabdeliversloxsatlaunchandspacecraftmiss",
+      "fh-144836649",
+      "t-rklbastslunrplslideovernightastechselloffhitsspacestocksrock"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4051,7 +4053,7 @@
     "last_spike_at": 1797887034.5890396,
     "last_checked_bar": "2026-12-22 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-post",
+      "key": "2026-12-23-pre",
       "hit": []
     },
     "name": "Rocket",
@@ -4644,7 +4646,7 @@
     "last_spike_at": 1797627707.3305075,
     "last_checked_bar": "2026-12-22 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-post",
+      "key": "2026-12-23-pre",
       "hit": []
     },
     "name": "CoreWeave",
@@ -5521,8 +5523,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144542920",
-      "t-intelvsmarvelltechnologywhichtechnologystockisabetterbuyfor2",
       "fh-144542692",
       "t-intellost16inaweekcitijustcutitstargetbutstillsees69upside",
       "fh-144543957",
@@ -6020,14 +6020,16 @@
       "fh-144827264",
       "t-hewasnearlykickedoutofcollegeforstealingapigandaprofessorsav",
       "fh-144828743",
-      "t-intelvsqualcommwhichstockisabetterbuyfor2027"
+      "t-intelvsqualcommwhichstockisabetterbuyfor2027",
+      "fh-144834909",
+      "t-tencentalibabagainonreportsofpotential22blnintelaichipdeal"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 16:04:00-05:00",
     "last_spike_at": 1797973507.523803,
     "last_checked_bar": "2026-12-22 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-22-post",
+      "key": "2026-12-23-pre",
       "hit": []
     },
     "name": "Intel",
@@ -6531,7 +6533,9 @@
       "fh-144819309",
       "t-supermicrofalls2onmostcomprehensivechipexportcurbs",
       "fh-144820488",
-      "t-supermicrostockfallsdespitenewaistorageserver"
+      "t-supermicrostockfallsdespitenewaistorageserver",
+      "fh-144837857",
+      "t-supermicrocomputeranundervaluedplayontheaiserverboom"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 12:36:00-05:00",
