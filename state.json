@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798030702.9171987,
+    "last_insider_check": 1798034351.2403653,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798031700.2547152,
+    "last_volume_at": 1798034721.7579422,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798030801.0151901
+    "last_movers_at": 1798034410.5050454
   },
   "t_c27c6260da38": {
     "news": [
@@ -4055,7 +4055,7 @@
     ],
     "last_spike_bar": "2026-12-21 16:01:00-05:00",
     "last_spike_at": 1797887034.5890396,
-    "last_checked_bar": "2026-12-23 08:13:00-05:00",
+    "last_checked_bar": "2026-12-23 09:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4119,7 +4119,7 @@
     ],
     "last_spike_bar": "2026-12-16 10:46:00-05:00",
     "last_spike_at": 1797436052.7364466,
-    "last_checked_bar": "2026-12-23 08:00:00-05:00",
+    "last_checked_bar": "2026-12-23 08:56:55-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4648,7 +4648,7 @@
     ],
     "last_spike_bar": "2026-12-18 16:00:00-05:00",
     "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-23 08:13:00-05:00",
+    "last_checked_bar": "2026-12-23 09:04:22-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4810,7 +4810,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 15:17:00-05:00",
     "last_spike_at": 1797970697.4404204,
-    "last_checked_bar": "2026-12-23 08:13:00-05:00",
+    "last_checked_bar": "2026-12-23 09:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5007,7 +5007,7 @@
     ],
     "last_spike_bar": "2026-12-21 13:59:00-05:00",
     "last_spike_at": 1797879660.0291617,
-    "last_checked_bar": "2026-12-23 08:11:00-05:00",
+    "last_checked_bar": "2026-12-23 08:59:19-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5017,8 +5017,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144707055",
-      "t-richtvfourstockstowatchheadinginto2027",
       "fh-144654915",
       "t-westgoldappointsdavidgollanasindependentnonexecutivedirector",
       "fh-144719911",
@@ -5516,12 +5514,14 @@
       "fh-144844952",
       "t-jimcrameroracleneedsnonewfinancingthroughfiscal2030itsbondbe",
       "fh-144844043",
-      "t-oracletargets30billionincashflowasstocktradesatdiscount"
+      "t-oracletargets30billionincashflowasstocktradesatdiscount",
+      "fh-144846165",
+      "t-rowersandsailshowmy55yieldingdgiportfolioispositionedgoingin"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-23 08:13:51-05:00",
+    "last_checked_bar": "2026-12-23 09:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5531,16 +5531,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144563093",
-      "t-sp500mostactivestocksinthelatestsessionvolumeleaders",
-      "fh-144564436",
-      "t-intelstockhasmoved7ormoreinaday40timesin2026hereshowbigaposi",
-      "fh-144571691",
-      "t-intelsayscpudemandisoutrunningsupplybutitsturnaroundnowfaces",
-      "fh-139929742",
-      "t-agoodtimetobuyequipmentstockscitiupgradeslamresearchupdatess",
-      "fh-144571187",
-      "t-marketbeatweekinreview1271211",
       "fh-144571796",
       "t-teslaschipfabtargetsafirsttestchiparoundjunevolumeproduction",
       "fh-144573006",
@@ -6030,12 +6020,22 @@
       "fh-144844072",
       "t-congresspassedabillmeanttotightenexportcontrolsoftechcompany",
       "fh-144845559",
-      "t-theuschinachipwarisback"
+      "t-theuschinachipwarisback",
+      "fh-144846141",
+      "t-softbankhas64ofits13fstockportfolioinintelintelstockhasdropp",
+      "fh-144846140",
+      "t-buyintelat573trancheplanfrom53to75aftera60slide",
+      "fh-144846139",
+      "t-intelisdown22fromhighswhy2027changesthemath",
+      "fh-144845891",
+      "t-aichipstockssheduptohalftheirvaluesinceoctoberstudyshows",
+      "fh-144846145",
+      "t-taiwansemiconductorisdown25over3monthshereswhythiswallstreet"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 16:04:00-05:00",
     "last_spike_at": 1797973507.523803,
-    "last_checked_bar": "2026-12-23 08:13:00-05:00",
+    "last_checked_bar": "2026-12-23 09:04:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -6230,7 +6230,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 16:00:00-05:00",
     "last_spike_at": 1797974947.06512,
-    "last_checked_bar": "2026-12-22 18:32:00-05:00",
+    "last_checked_bar": "2026-12-23 08:33:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-23-pre",
@@ -6550,7 +6550,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 12:36:00-05:00",
     "last_spike_at": 1797961021.8458562,
-    "last_checked_bar": "2026-12-23 08:12:46-05:00",
+    "last_checked_bar": "2026-12-23 09:02:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
