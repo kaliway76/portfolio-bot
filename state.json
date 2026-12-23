@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1797990506.8255138,
+    "last_insider_check": 1797994117.2136712,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1797992187.7928796,
+    "last_volume_at": 1797995210.2523043,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1797991200.0373538
+    "last_movers_at": 1797994810.6123743
   },
   "t_c27c6260da38": {
     "news": [
@@ -5517,12 +5517,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144541474",
-      "t-nationalizing41americancompaniesincludingacutofnvidiasprofit",
-      "fh-144541325",
-      "t-howfarcanmarvellstockfallinayear",
-      "fh-144542921",
-      "t-georgesorosfunds162millionintellosstheinvestmentofficetrimme",
       "fh-144542922",
       "t-billgatescriticizesunusualtrumppushtoreinstatehuang",
       "fh-144542920",
@@ -6016,7 +6010,13 @@
       "fh-144821181",
       "t-whytencentholdingssehk700isgettingfreshattention",
       "fh-144826693",
-      "t-trackinglonepinecapitalportfolioq32026update"
+      "t-trackinglonepinecapitalportfolioq32026update",
+      "fh-144825743",
+      "t-a22billionreasontobuyintelstocktoday",
+      "fh-144827265",
+      "t-aveteranbankcutsintelstocktargetasfoundryprogressfailstooffs",
+      "fh-144827264",
+      "t-hewasnearlykickedoutofcollegeforstealingapigandaprofessorsav"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 16:04:00-05:00",
