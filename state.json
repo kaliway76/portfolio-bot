@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798045397.4777722,
+    "last_insider_check": 1798049105.4939387,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798046827.166733,
+    "last_volume_at": 1798049869.9045703,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798045213.0747616
+    "last_movers_at": 1798048802.0714023
   },
   "t_c27c6260da38": {
     "news": [
@@ -4073,7 +4073,7 @@
     ],
     "last_spike_bar": "2026-12-23 10:31:00-05:00",
     "last_spike_at": 1798039978.3541145,
-    "last_checked_bar": "2026-12-23 12:26:00-05:00",
+    "last_checked_bar": "2026-12-23 13:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4139,7 +4139,7 @@
     ],
     "last_spike_bar": "2026-12-23 10:18:00-05:00",
     "last_spike_at": 1798039189.1361485,
-    "last_checked_bar": "2026-12-23 12:26:00-05:00",
+    "last_checked_bar": "2026-12-23 13:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4149,8 +4149,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144572087",
-      "t-nvidiawillrentitsownchipspleaseexplainthatneocloudmoattomeag",
       "fh-144571758",
       "t-339upsideforcoreweavenorthlandthinkssoandhereshow",
       "fh-144571745",
@@ -4648,7 +4646,9 @@
       "fh-144847263",
       "t-werenotjustanaistorygavinnewsomsayscalifornialeadsusinspacet",
       "fh-144846912",
-      "t-thehiddenriskinowningansp500etfrightnow"
+      "t-thehiddenriskinowningansp500etfrightnow",
+      "fh-144849953",
+      "t-nvidiathevaluationhascollapsedbutthegrowthstoryremainsintact"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4666,9 +4666,9 @@
       "Agrawal Nitin|2026-12-03|2026-12-01|-600|49.1767|S",
       "Agrawal Nitin|2026-12-15|2026-12-11|-64857|42.2664|S"
     ],
-    "last_spike_bar": "2026-12-18 16:00:00-05:00",
-    "last_spike_at": 1797627707.3305075,
-    "last_checked_bar": "2026-12-23 12:26:00-05:00",
+    "last_spike_bar": "2026-12-23 12:44:00-05:00",
+    "last_spike_at": 1798047908.5362465,
+    "last_checked_bar": "2026-12-23 13:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -4830,7 +4830,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 15:17:00-05:00",
     "last_spike_at": 1797970697.4404204,
-    "last_checked_bar": "2026-12-23 12:26:00-05:00",
+    "last_checked_bar": "2026-12-23 13:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5027,7 +5027,7 @@
     ],
     "last_spike_bar": "2026-12-23 11:38:00-05:00",
     "last_spike_at": 1798043956.4293027,
-    "last_checked_bar": "2026-12-23 12:26:00-05:00",
+    "last_checked_bar": "2026-12-23 13:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5037,8 +5037,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144727238",
-      "t-rezolveaiisbuyingtimebutcanitsstockshakeofftheshortsellers",
       "fh-144728662",
       "t-exclusiveaistocksfaceanewthreatasdebtexposesinfrastructureri",
       "fh-144728300",
@@ -5536,12 +5534,14 @@
       "fh-144848929",
       "t-marketsoutlookbitcoinsecuritythreatsspscreditratingcutofnvid",
       "fh-144848940",
-      "t-herearethetwoverydifferentaimarketvisionstakingshapefornexty"
+      "t-herearethetwoverydifferentaimarketvisionstakingshapefornexty",
+      "fh-144849953",
+      "t-nvidiathevaluationhascollapsedbutthegrowthstoryremainsintact"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-23 12:26:00-05:00",
+    "last_checked_bar": "2026-12-23 13:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -5551,16 +5551,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144601498",
-      "t-whatcouldgowrongwithintelstock",
-      "fh-144601497",
-      "t-quicklogicannouncesnewcontractforsignalprocessingipsupportin",
-      "fh-144603194",
-      "t-datacenteracceleratormarketforecasttogrowfrom5208billion2026",
-      "fh-144603373",
-      "t-artificialintelligenceinneuromorphiccomputingmarketforecastt",
-      "fh-144603163",
-      "t-aiinferencegpumarketforecasttogrowfrom1487billion2026to5729b",
       "fh-144604737",
       "t-umcsaipushgainsmomentumcansiliconphotonicsdrivegrowth",
       "fh-144604590",
@@ -6050,12 +6040,22 @@
       "fh-144849062",
       "t-stockmarkettodaydowsp500andnasdaqinfocusinmorningtrading",
       "fh-144849067",
-      "t-ijustcannotsupplyenoughintelisup52inayeartakeprofitsorbuymor"
+      "t-ijustcannotsupplyenoughintelisup52inayeartakeprofitsorbuymor",
+      "fh-144850050",
+      "t-interestingopportunitiesinsemisafterrecentcorrectionsaystrow",
+      "fh-144850265",
+      "t-qualcommstockfacesa2027testbetweencarsandphones",
+      "fh-144850415",
+      "t-whytencentfansmightlookatetfsafterintelchipnews",
+      "fh-144850321",
+      "t-isbroadcompayingyouenoughfortheswings",
+      "fh-144850323",
+      "t-amdceolisasusold16millionofstocklastweekshareshaveclimbed14i"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 09:43:00-05:00",
     "last_spike_at": 1798037056.4731672,
-    "last_checked_bar": "2026-12-23 12:26:00-05:00",
+    "last_checked_bar": "2026-12-23 13:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
@@ -6254,7 +6254,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 16:00:00-05:00",
     "last_spike_at": 1797974947.06512,
-    "last_checked_bar": "2026-12-23 12:25:00-05:00",
+    "last_checked_bar": "2026-12-23 13:15:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-23-pre",
@@ -6578,9 +6578,9 @@
       "t-opiniondramcouldsee80to100yearonyearpricerevisionsperbofasvi"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-22 12:36:00-05:00",
-    "last_spike_at": 1797961021.8458562,
-    "last_checked_bar": "2026-12-23 12:26:00-05:00",
+    "last_spike_bar": "2026-12-23 12:46:00-05:00",
+    "last_spike_at": 1798048043.4287677,
+    "last_checked_bar": "2026-12-23 13:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-pre",
       "hit": []
