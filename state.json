@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798075512.1690414,
+    "last_insider_check": 1798079188.8260589,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798077244.2020392,
+    "last_volume_at": 1798080303.0934365,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798075802.1944933
+    "last_movers_at": 1798079402.4526153
   },
   "t_c27c6260da38": {
     "news": [
@@ -6622,7 +6622,9 @@
       "fh-144853767",
       "t-musksaidcolossus2woulddoublewithin30daysthedeadlineisjan5and",
       "fh-144853766",
-      "t-supermicrosmcistocktradesbelowfairvalueasaidoubtslinger"
+      "t-supermicrosmcistocktradesbelowfairvalueasaidoubtslinger",
+      "fh-144854578",
+      "t-stocksriseasconsumerspendingoffsetshotinflationsupermicrodis"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 12:46:00-05:00",
