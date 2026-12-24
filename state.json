@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798073658.7675793,
+    "last_insider_check": 1798075512.1690414,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798074238.4449515,
+    "last_volume_at": 1798077244.2020392,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798074010.4777057
+    "last_movers_at": 1798075802.1944933
   },
   "t_c27c6260da38": {
     "news": [
@@ -4091,7 +4091,7 @@
     ],
     "last_spike_bar": "2026-12-23 10:31:00-05:00",
     "last_spike_at": 1798039978.3541145,
-    "last_checked_bar": "2026-12-23 19:59:50-05:00",
+    "last_checked_bar": "2026-12-23 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4159,7 +4159,7 @@
     ],
     "last_spike_bar": "2026-12-23 10:18:00-05:00",
     "last_spike_at": 1798039189.1361485,
-    "last_checked_bar": "2026-12-23 19:58:01-05:00",
+    "last_checked_bar": "2026-12-23 19:58:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4688,7 +4688,7 @@
     ],
     "last_spike_bar": "2026-12-23 12:44:00-05:00",
     "last_spike_at": 1798047908.5362465,
-    "last_checked_bar": "2026-12-23 19:59:54-05:00",
+    "last_checked_bar": "2026-12-23 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4852,7 +4852,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-23 14:45:00-05:00",
     "last_spike_at": 1798055213.7603881,
-    "last_checked_bar": "2026-12-23 19:59:57-05:00",
+    "last_checked_bar": "2026-12-23 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5018,7 +5018,11 @@
       "fh-144814453",
       "t-vistrastockrose65onamazonsnuclearpowerdeal",
       "fh-144818147",
-      "t-oklosinks6nuscaledown7asaiselloffhitsthelongestofthelongterm"
+      "t-oklosinks6nuscaledown7asaiselloffhitsthelongestofthelongterm",
+      "fh-144852558",
+      "t-bankofamericacutoklooklobutkeptitsbuywhy",
+      "fh-144853366",
+      "t-oklosfirstaurorareactortargets2028herearetheregulatorymilest"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -5050,7 +5054,7 @@
     ],
     "last_spike_bar": "2026-12-23 11:38:00-05:00",
     "last_spike_at": 1798043956.4293027,
-    "last_checked_bar": "2026-12-23 19:57:59-05:00",
+    "last_checked_bar": "2026-12-23 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5564,7 +5568,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-23 19:58:46-05:00",
+    "last_checked_bar": "2026-12-23 19:58:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -6078,7 +6082,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-23 09:43:00-05:00",
     "last_spike_at": 1798037056.4731672,
-    "last_checked_bar": "2026-12-23 19:59:54-05:00",
+    "last_checked_bar": "2026-12-23 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -6623,7 +6627,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-23 12:46:00-05:00",
     "last_spike_at": 1798048043.4287677,
-    "last_checked_bar": "2026-12-23 19:59:41-05:00",
+    "last_checked_bar": "2026-12-23 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
