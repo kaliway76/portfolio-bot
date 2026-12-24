@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798141048.0824518,
+    "last_insider_check": 1798142857.6311908,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798141082.6024904,
+    "last_volume_at": 1798144123.6859927,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798140611.243591
+    "last_movers_at": 1798142412.0081823
   },
   "t_c27c6260da38": {
     "news": [
@@ -4062,7 +4062,9 @@
       "fh-144865358",
       "t-rocketlabbailoutbeforeimpact",
       "fh-144865670",
-      "t-ownrocketlabitdoesnttradelikelockheed"
+      "t-ownrocketlabitdoesnttradelikelockheed",
+      "fh-144866532",
+      "t-3spacestockswithmorethan50upsideheadinginto2027"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4105,7 +4107,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-24 14:34:00-05:00",
+    "last_checked_bar": "2026-12-24 15:20:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4175,7 +4177,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:51:00-05:00",
     "last_spike_at": 1798134735.4095452,
-    "last_checked_bar": "2026-12-24 14:31:00-05:00",
+    "last_checked_bar": "2026-12-24 15:18:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4704,7 +4706,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-24 14:35:00-05:00",
+    "last_checked_bar": "2026-12-24 15:25:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4868,7 +4870,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:36:00-05:00",
     "last_spike_at": 1798133821.1334307,
-    "last_checked_bar": "2026-12-24 14:35:00-05:00",
+    "last_checked_bar": "2026-12-24 15:26:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5070,7 +5072,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135537.3546236,
-    "last_checked_bar": "2026-12-24 14:31:00-05:00",
+    "last_checked_bar": "2026-12-24 15:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5080,10 +5082,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144640803",
-      "t-stockfuturesbouncebackasdowslipsintotheredfor2026jimcramersa",
-      "fh-144640777",
-      "t-dowdipsalmost800pointsturnsnegativefor2026investorsentimentw",
       "fh-144640180",
       "t-techs318billionussharesalerecordsetshighbarfor2027",
       "fh-144640317",
@@ -5579,12 +5577,16 @@
       "fh-144864472",
       "t-nasdaqcompositetodaytradetrucespurstechbeforetheopeningbell",
       "fh-144864467",
-      "t-samaltmanwantsafederalagencytocaphowsmartaicanget"
+      "t-samaltmanwantsafederalagencytocaphowsmartaicanget",
+      "fh-144866441",
+      "t-willoraclestockrecoverafterlosinghalfitsvalue",
+      "fh-144866444",
+      "t-oraclestockriseswith638billionincontractswhendoesthecasharri"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-24 14:35:00-05:00",
+    "last_checked_bar": "2026-12-24 15:25:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5594,8 +5596,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144622784",
-      "t-chipstocksattemptcomebackasoracleearningsbeatliftsaitrade",
       "fh-144622892",
       "t-smallformfactorsffboardmarketforecasttogrowfrom774billion202",
       "fh-144622890",
@@ -6093,12 +6093,14 @@
       "fh-144865608",
       "t-credotechnologygroupholdingcrdoappointsjeffrichardsonasindep",
       "fh-144865514",
-      "t-dontbuyionqstockjustbecauseitlookscheap"
+      "t-dontbuyionqstockjustbecauseitlookscheap",
+      "fh-144866434",
+      "t-intelhasupto22billioninaichipcommitmentscanitdeliver"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-24 14:37:00-05:00",
+    "last_checked_bar": "2026-12-24 15:27:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -6316,7 +6318,9 @@
       "fh-144865153",
       "t-solvingfor20275themesshapingtheinvestmentoutlook",
       "fh-144865184",
-      "t-ageopoliticalyearahead"
+      "t-ageopoliticalyearahead",
+      "fh-144866524",
+      "t-globalleadingindicatorsnovember2026downturnunderway"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
@@ -6674,12 +6678,14 @@
       "fh-144865654",
       "t-smciorwdcwhichisthebettervaluestockrightnow",
       "fh-144865512",
-      "t-supermicrorises1dellup2asusandchinaextendtradetrucesixmonths"
+      "t-supermicrorises1dellup2asusandchinaextendtradetrucesixmonths",
+      "fh-144866378",
+      "t-forgetnvidiasupermicrohasmoreridingonspacexs250billionchippl"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-24 14:37:00-05:00",
+    "last_checked_bar": "2026-12-24 15:27:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
