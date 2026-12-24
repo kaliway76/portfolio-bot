@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798082875.5608914,
+    "last_insider_check": 1798084683.8152564,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798083339.1004255,
+    "last_volume_at": 1798086354.0829499,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798083013.8017762
+    "last_movers_at": 1798084816.4752276
   },
   "t_c27c6260da38": {
     "news": [
@@ -4048,7 +4048,9 @@
       "fh-144852742",
       "t-fireflyaerospacevsrocketlabvaluationgapandrelativevaluecase",
       "fh-144853361",
-      "t-stockmarkettodaydec23spaceexplorationtechnologiesrisesonrepo"
+      "t-stockmarkettodaydec23spaceexplorationtechnologiesrisesonrepo",
+      "fh-144858908",
+      "t-spacexsstarshipdoublecatchwinsretailbullsbutastsleadsweeklyg"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -5578,8 +5580,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144605774",
-      "t-intelisdown4todayand16overthepastmontherasingpartofitsbig202",
       "fh-144606770",
       "t-cathiewoodsarkbought11millionofamdlastweekwhilesellingnvidia",
       "fh-144607392",
@@ -6077,7 +6077,9 @@
       "fh-144852536",
       "t-istoomuchofyourmoneyinintelstock",
       "fh-144853388",
-      "t-5stocksmorepopularthanteslaamonghedgefundsheadinginto2027"
+      "t-5stocksmorepopularthanteslaamonghedgefundsheadinginto2027",
+      "fh-144858794",
+      "t-nvidiastumbledinchinanowintelwantsitsspot"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 09:43:00-05:00",
