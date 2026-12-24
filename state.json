@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798102917.7898042,
+    "last_insider_check": 1798109570.866056,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798104600.9003882,
+    "last_volume_at": 1798110664.4835238,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798104606.1144192
+    "last_movers_at": 1798110003.7296317
   },
   "t_c27c6260da38": {
     "news": [
@@ -4050,7 +4050,9 @@
       "fh-144853361",
       "t-stockmarkettodaydec23spaceexplorationtechnologiesrisesonrepo",
       "fh-144858908",
-      "t-spacexsstarshipdoublecatchwinsretailbullsbutastsleadsweeklyg"
+      "t-spacexsstarshipdoublecatchwinsretailbullsbutastsleadsweeklyg",
+      "fh-144861429",
+      "t-couldspacexactuallyclimb94orismorganstanleytotallywrong"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -6288,7 +6290,11 @@
       "fh-144851862",
       "t-secondwaveofinflationcoreservicespcepriceindexkeepssurgingas",
       "fh-144860983",
-      "t-q3gdpthirdestimaterealgdpat43"
+      "t-q3gdpthirdestimaterealgdpat43",
+      "fh-144861315",
+      "t-gdppercapitaq32026thirdestimate",
+      "fh-144861458",
+      "t-aninsidelookattheq32026gdpthirdestimate"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
