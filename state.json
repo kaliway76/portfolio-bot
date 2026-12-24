@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798131923.813037,
+    "last_insider_check": 1798133750.6931255,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798131989.9555068,
+    "last_volume_at": 1798134999.4984384,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798131612.9813569
+    "last_movers_at": 1798133412.0411444
   },
   "t_c27c6260da38": {
     "news": [
@@ -4058,7 +4058,9 @@
       "fh-144863368",
       "t-rocketlabisdown26inayearwhatwillittaketogetrklbstockbackto75",
       "fh-144864851",
-      "t-whatwouldashortsellersayaboutrocketlab"
+      "t-whatwouldashortsellersayaboutrocketlab",
+      "fh-144865358",
+      "t-rocketlabbailoutbeforeimpact"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4101,7 +4103,7 @@
     ],
     "last_spike_bar": "2026-12-23 10:31:00-05:00",
     "last_spike_at": 1798039978.3541145,
-    "last_checked_bar": "2026-12-24 12:05:00-05:00",
+    "last_checked_bar": "2026-12-24 12:55:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4169,9 +4171,9 @@
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
-    "last_spike_bar": "2026-12-23 10:18:00-05:00",
-    "last_spike_at": 1798039189.1361485,
-    "last_checked_bar": "2026-12-24 12:05:00-05:00",
+    "last_spike_bar": "2026-12-24 12:51:00-05:00",
+    "last_spike_at": 1798134735.4095452,
+    "last_checked_bar": "2026-12-24 12:55:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4698,9 +4700,9 @@
       "Agrawal Nitin|2026-12-03|2026-12-01|-600|49.1767|S",
       "Agrawal Nitin|2026-12-15|2026-12-11|-64857|42.2664|S"
     ],
-    "last_spike_bar": "2026-12-23 12:44:00-05:00",
-    "last_spike_at": 1798047908.5362465,
-    "last_checked_bar": "2026-12-24 12:05:00-05:00",
+    "last_spike_bar": "2026-12-24 12:55:00-05:00",
+    "last_spike_at": 1798134999.4984384,
+    "last_checked_bar": "2026-12-24 12:55:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4862,9 +4864,9 @@
       "t-smartmoneymanagersarefindingnuscalepowersmranattractivepick"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-24 11:09:00-05:00",
-    "last_spike_at": 1798128636.6471312,
-    "last_checked_bar": "2026-12-24 12:05:00-05:00",
+    "last_spike_bar": "2026-12-24 12:36:00-05:00",
+    "last_spike_at": 1798133821.1334307,
+    "last_checked_bar": "2026-12-24 12:55:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5066,7 +5068,7 @@
     ],
     "last_spike_bar": "2026-12-23 11:38:00-05:00",
     "last_spike_at": 1798043956.4293027,
-    "last_checked_bar": "2026-12-24 12:05:00-05:00",
+    "last_checked_bar": "2026-12-24 12:55:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5580,7 +5582,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-24 12:05:00-05:00",
+    "last_checked_bar": "2026-12-24 12:55:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -6092,9 +6094,9 @@
       "t-canintelsupcomingd270gpumeetthegrowingaiinferencedemand"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-24 11:54:00-05:00",
-    "last_spike_at": 1798131340.2622254,
-    "last_checked_bar": "2026-12-24 12:05:00-05:00",
+    "last_spike_bar": "2026-12-24 12:55:00-05:00",
+    "last_spike_at": 1798134999.4984384,
+    "last_checked_bar": "2026-12-24 12:55:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -6308,12 +6310,16 @@
       "fh-144862677",
       "t-howhigherinterestratesarereshapinginvestmentopportunities",
       "fh-144863892",
-      "t-buildingaportfoliointodaysmarkets"
+      "t-buildingaportfoliointodaysmarkets",
+      "fh-144865153",
+      "t-solvingfor20275themesshapingtheinvestmentoutlook",
+      "fh-144865184",
+      "t-ageopoliticalyearahead"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
     "last_spike_at": 1798051575.1054494,
-    "last_checked_bar": "2026-12-24 12:04:00-05:00",
+    "last_checked_bar": "2026-12-24 12:53:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-23-post",
@@ -6665,9 +6671,9 @@
       "t-whatmattersnowforsupermicrostock"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-23 12:46:00-05:00",
-    "last_spike_at": 1798048043.4287677,
-    "last_checked_bar": "2026-12-24 12:05:00-05:00",
+    "last_spike_bar": "2026-12-24 12:46:00-05:00",
+    "last_spike_at": 1798134472.0585997,
+    "last_checked_bar": "2026-12-24 12:55:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
