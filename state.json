@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798128305.6577039,
+    "last_insider_check": 1798131923.813037,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798128903.204077,
+    "last_volume_at": 1798131989.9555068,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798128009.5600464
+    "last_movers_at": 1798131612.9813569
   },
   "t_c27c6260da38": {
     "news": [
@@ -4056,7 +4056,9 @@
       "fh-144862074",
       "t-rocketlabsbackloghasneverbeenbiggeranditsstockisdownmorethan",
       "fh-144863368",
-      "t-rocketlabisdown26inayearwhatwillittaketogetrklbstockbackto75"
+      "t-rocketlabisdown26inayearwhatwillittaketogetrklbstockbackto75",
+      "fh-144864851",
+      "t-whatwouldashortsellersayaboutrocketlab"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4099,7 +4101,7 @@
     ],
     "last_spike_bar": "2026-12-23 10:31:00-05:00",
     "last_spike_at": 1798039978.3541145,
-    "last_checked_bar": "2026-12-24 11:14:00-05:00",
+    "last_checked_bar": "2026-12-24 12:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4160,14 +4162,16 @@
       "fh-144847690",
       "t-uipathincpathisatrendingstockfactstoknowbeforebettingonit",
       "fh-144850789",
-      "t-figmavsuipathwhichtechstockisabetterbuyfor2027"
+      "t-figmavsuipathwhichtechstockisabetterbuyfor2027",
+      "fh-144864621",
+      "t-softwareis46ofibmssalesandalmost100ofoperatingprofitsperstep"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
     "last_spike_bar": "2026-12-23 10:18:00-05:00",
     "last_spike_at": 1798039189.1361485,
-    "last_checked_bar": "2026-12-24 11:14:00-05:00",
+    "last_checked_bar": "2026-12-24 12:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4696,7 +4700,7 @@
     ],
     "last_spike_bar": "2026-12-23 12:44:00-05:00",
     "last_spike_at": 1798047908.5362465,
-    "last_checked_bar": "2026-12-24 11:14:00-05:00",
+    "last_checked_bar": "2026-12-24 12:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4860,7 +4864,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 11:09:00-05:00",
     "last_spike_at": 1798128636.6471312,
-    "last_checked_bar": "2026-12-24 11:14:00-05:00",
+    "last_checked_bar": "2026-12-24 12:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5062,7 +5066,7 @@
     ],
     "last_spike_bar": "2026-12-23 11:38:00-05:00",
     "last_spike_at": 1798043956.4293027,
-    "last_checked_bar": "2026-12-24 11:14:00-05:00",
+    "last_checked_bar": "2026-12-24 12:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5072,10 +5076,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144690614",
-      "t-thetideisturningforasantaclausrally",
-      "fh-144690610",
-      "t-forgetnvidiaabetterwaytoaggressivelyrideatechrebound",
       "fh-144640803",
       "t-stockfuturesbouncebackasdowslipsintotheredfor2026jimcramersa",
       "fh-144640777",
@@ -5571,12 +5571,16 @@
       "fh-144862965",
       "t-ishpestockpayingyouenoughforitsswings",
       "fh-144863922",
-      "t-danivessaysgoogleisturningitsaichipsintomerchantsiliconnvidi"
+      "t-danivessaysgoogleisturningitsaichipsintomerchantsiliconnvidi",
+      "fh-144864472",
+      "t-nasdaqcompositetodaytradetrucespurstechbeforetheopeningbell",
+      "fh-144864467",
+      "t-samaltmanwantsafederalagencytocaphowsmartaicanget"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
     "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-24 11:14:00-05:00",
+    "last_checked_bar": "2026-12-24 12:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5586,10 +5590,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144617334",
-      "t-broadcomandmicronleadwallstreetsaichippicksas2027risksbuild",
-      "fh-144618304",
-      "t-billionairephilippelaffontmadetaiwansemiconductorhis1holding",
       "fh-144621496",
       "t-bofasecuritiesmaintainsneutralonintellowerspricetargetto60",
       "fh-144620786",
@@ -6085,12 +6085,16 @@
       "fh-144862994",
       "t-intelhas72ofitsstockportfolioinmobileyeglobalthestockhastumb",
       "fh-144862861",
-      "t-alphabethasoneofthecheapestaivaluationsinbigtechhereswhatthe"
+      "t-alphabethasoneofthecheapestaivaluationsinbigtechhereswhatthe",
+      "fh-144864572",
+      "t-amdisup128in2026takeprofitsorbuymore",
+      "fh-144864578",
+      "t-canintelsupcomingd270gpumeetthegrowingaiinferencedemand"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-23 09:43:00-05:00",
-    "last_spike_at": 1798037056.4731672,
-    "last_checked_bar": "2026-12-24 11:14:00-05:00",
+    "last_spike_bar": "2026-12-24 11:54:00-05:00",
+    "last_spike_at": 1798131340.2622254,
+    "last_checked_bar": "2026-12-24 12:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -6309,7 +6313,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
     "last_spike_at": 1798051575.1054494,
-    "last_checked_bar": "2026-12-24 11:13:00-05:00",
+    "last_checked_bar": "2026-12-24 12:04:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-23-post",
@@ -6654,12 +6658,16 @@
       "fh-144863314",
       "t-buy2undervaluedaidrivencomputerstoragedevicestocksfor2027",
       "fh-144863069",
-      "t-supermicrojustgained19inaweektakeprofitsorbuymore"
+      "t-supermicrojustgained19inaweektakeprofitsorbuymore",
+      "fh-144864813",
+      "t-howmuchupsideisleftinsupermicrosmciwallstreetanalyststhink53",
+      "fh-144864706",
+      "t-whatmattersnowforsupermicrostock"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 12:46:00-05:00",
     "last_spike_at": 1798048043.4287677,
-    "last_checked_bar": "2026-12-24 11:14:00-05:00",
+    "last_checked_bar": "2026-12-24 12:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
