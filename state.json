@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798115604.5374403,
+    "last_insider_check": 1798119251.8869514,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798116780.5651767,
+    "last_volume_at": 1798119828.1188517,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798115408.3263714
+    "last_movers_at": 1798119005.3039975
   },
   "t_c27c6260da38": {
     "news": [
@@ -5070,10 +5070,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144730809",
-      "t-micronsandisknvidiapaloaltonikecarnivalandmorestocksthatexpl",
-      "fh-144731704",
-      "t-whydidoraclestockjump",
       "fh-144731737",
       "t-canalibabascloudunitoffsetecommercesoftnessforitsstocknow",
       "fh-144731769",
@@ -5569,7 +5565,11 @@
       "fh-144861758",
       "t-energystocksstilllookcheapheadinginto2027",
       "fh-144862369",
-      "t-oraclethefearsareoverblown"
+      "t-oraclethefearsareoverblown",
+      "fh-144862545",
+      "t-nvidiareplacingchinesedemandcomesatacostratingdowngrade",
+      "fh-144862574",
+      "t-anotherlostdecadeimnotconvincedbuthereshowyoucanprepare"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
