@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798133750.6931255,
+    "last_insider_check": 1798137410.6349916,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798134999.4984384,
+    "last_volume_at": 1798138054.612193,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798133412.0411444
+    "last_movers_at": 1798137005.5166433
   },
   "t_c27c6260da38": {
     "news": [
@@ -4060,7 +4060,9 @@
       "fh-144864851",
       "t-whatwouldashortsellersayaboutrocketlab",
       "fh-144865358",
-      "t-rocketlabbailoutbeforeimpact"
+      "t-rocketlabbailoutbeforeimpact",
+      "fh-144865670",
+      "t-ownrocketlabitdoesnttradelikelockheed"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4101,9 +4103,9 @@
       "Spice Adam C.|2026-12-02|2026-12-01|-3300|55.3942|S",
       "Ricupati Agostino|2026-12-04|2026-12-02|-655|57.1123|S"
     ],
-    "last_spike_bar": "2026-12-23 10:31:00-05:00",
-    "last_spike_at": 1798039978.3541145,
-    "last_checked_bar": "2026-12-24 12:55:00-05:00",
+    "last_spike_bar": "2026-12-24 12:59:00-05:00",
+    "last_spike_at": 1798135269.7647943,
+    "last_checked_bar": "2026-12-24 13:46:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4173,7 +4175,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:51:00-05:00",
     "last_spike_at": 1798134735.4095452,
-    "last_checked_bar": "2026-12-24 12:55:00-05:00",
+    "last_checked_bar": "2026-12-24 13:40:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4702,7 +4704,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-24 12:55:00-05:00",
+    "last_checked_bar": "2026-12-24 13:46:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -4866,7 +4868,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:36:00-05:00",
     "last_spike_at": 1798133821.1334307,
-    "last_checked_bar": "2026-12-24 12:55:00-05:00",
+    "last_checked_bar": "2026-12-24 13:42:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5066,9 +5068,9 @@
       "Narayanadas Vivek|2026-12-21|2026-12-18|-192|20.5695|S",
       "Narayanadas Vivek|2026-12-22|2026-12-21|-88|22.75|S"
     ],
-    "last_spike_bar": "2026-12-23 11:38:00-05:00",
-    "last_spike_at": 1798043956.4293027,
-    "last_checked_bar": "2026-12-24 12:55:00-05:00",
+    "last_spike_bar": "2026-12-24 12:59:00-05:00",
+    "last_spike_at": 1798135537.3546236,
+    "last_checked_bar": "2026-12-24 13:43:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5580,9 +5582,9 @@
       "t-samaltmanwantsafederalagencytocaphowsmartaicanget"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-22 11:08:00-05:00",
-    "last_spike_at": 1797955746.217862,
-    "last_checked_bar": "2026-12-24 12:55:00-05:00",
+    "last_spike_bar": "2026-12-24 13:00:00-05:00",
+    "last_spike_at": 1798135269.7647943,
+    "last_checked_bar": "2026-12-24 13:46:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -5592,12 +5594,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144621496",
-      "t-bofasecuritiesmaintainsneutralonintellowerspricetargetto60",
-      "fh-144620786",
-      "t-latticesemiconductorisup109in2026takeprofitsorbuymore",
-      "fh-144622977",
-      "t-whyintelintcsaysdemandisoutrunningitssupply",
       "fh-144622784",
       "t-chipstocksattemptcomebackasoracleearningsbeatliftsaitrade",
       "fh-144622892",
@@ -6091,12 +6087,18 @@
       "fh-144864572",
       "t-amdisup128in2026takeprofitsorbuymore",
       "fh-144864578",
-      "t-canintelsupcomingd270gpumeetthegrowingaiinferencedemand"
+      "t-canintelsupcomingd270gpumeetthegrowingaiinferencedemand",
+      "fh-144865531",
+      "t-amdceolisasusold40000sharesatabout411thismonthnowthestocktra",
+      "fh-144865608",
+      "t-credotechnologygroupholdingcrdoappointsjeffrichardsonasindep",
+      "fh-144865514",
+      "t-dontbuyionqstockjustbecauseitlookscheap"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-24 12:55:00-05:00",
+    "last_checked_bar": "2026-12-24 13:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
@@ -6319,7 +6321,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
     "last_spike_at": 1798051575.1054494,
-    "last_checked_bar": "2026-12-24 12:53:00-05:00",
+    "last_checked_bar": "2026-12-24 13:23:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-23-post",
@@ -6668,12 +6670,16 @@
       "fh-144864813",
       "t-howmuchupsideisleftinsupermicrosmciwallstreetanalyststhink53",
       "fh-144864706",
-      "t-whatmattersnowforsupermicrostock"
+      "t-whatmattersnowforsupermicrostock",
+      "fh-144865654",
+      "t-smciorwdcwhichisthebettervaluestockrightnow",
+      "fh-144865512",
+      "t-supermicrorises1dellup2asusandchinaextendtradetrucesixmonths"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-24 12:55:00-05:00",
+    "last_checked_bar": "2026-12-24 13:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-23-post",
       "hit": []
