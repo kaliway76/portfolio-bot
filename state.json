@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798101110.987498,
+    "last_insider_check": 1798102917.7898042,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798101564.3725564,
+    "last_volume_at": 1798104600.9003882,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798101009.8562949
+    "last_movers_at": 1798104606.1144192
   },
   "t_c27c6260da38": {
     "news": [
@@ -5580,8 +5580,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144607392",
-      "t-mostactivesp500stocksintodaysussession",
       "fh-144605749",
       "t-oraclenvidiaanthropicbristolmyersboeingmetadjtandmorestockst",
       "fh-144610825",
@@ -6079,7 +6077,9 @@
       "fh-144858794",
       "t-nvidiastumbledinchinanowintelwantsitsspot",
       "fh-144860118",
-      "t-chinesetechgiantsreportedlycommittedtobuyover2millionofintel"
+      "t-chinesetechgiantsreportedlycommittedtobuyover2millionofintel",
+      "fh-144861219",
+      "t-mostactivesp500stocksnvidialeadsvolumesmcitopgainerondecembe"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 09:43:00-05:00",
@@ -6628,7 +6628,11 @@
       "fh-144853766",
       "t-supermicrosmcistocktradesbelowfairvalueasaidoubtslinger",
       "fh-144854578",
-      "t-stocksriseasconsumerspendingoffsetshotinflationsupermicrodis"
+      "t-stocksriseasconsumerspendingoffsetshotinflationsupermicrodis",
+      "fh-144861219",
+      "t-mostactivesp500stocksnvidialeadsvolumesmcitopgainerondecembe",
+      "fh-144861221",
+      "t-sp500topmoversgainersanddeclinersindec232026ussession"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 12:46:00-05:00",
