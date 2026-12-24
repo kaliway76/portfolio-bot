@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798109570.866056,
+    "last_insider_check": 1798115604.5374403,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798110664.4835238,
+    "last_volume_at": 1798116780.5651767,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798110003.7296317
+    "last_movers_at": 1798115408.3263714
   },
   "t_c27c6260da38": {
     "news": [
@@ -4052,7 +4052,9 @@
       "fh-144858908",
       "t-spacexsstarshipdoublecatchwinsretailbullsbutastsleadsweeklyg",
       "fh-144861429",
-      "t-couldspacexactuallyclimb94orismorganstanleytotallywrong"
+      "t-couldspacexactuallyclimb94orismorganstanleytotallywrong",
+      "fh-144862074",
+      "t-rocketlabsbackloghasneverbeenbiggeranditsstockisdownmorethan"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -5068,10 +5070,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144731471",
-      "t-oracleverifiedyoucanbuilddatacentersandcmeoutaheadsaysjimcra",
-      "fh-144731353",
-      "t-todaysrallywasbasedalmostentirelyontheabsenceofwoefulnewssay",
       "fh-144730809",
       "t-micronsandisknvidiapaloaltonikecarnivalandmorestocksthatexpl",
       "fh-144731704",
@@ -5567,7 +5565,11 @@
       "fh-144860125",
       "t-oracleorclstockfairvaluemoveslowerasanalystsdebateaicloudris",
       "fh-144860839",
-      "t-aibillionairewinnersandlosersof2026muskbezosdelladdover520bb"
+      "t-aibillionairewinnersandlosersof2026muskbezosdelladdover520bb",
+      "fh-144861758",
+      "t-energystocksstilllookcheapheadinginto2027",
+      "fh-144862369",
+      "t-oraclethefearsareoverblown"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
@@ -6294,7 +6296,9 @@
       "fh-144861315",
       "t-gdppercapitaq32026thirdestimate",
       "fh-144861458",
-      "t-aninsidelookattheq32026gdpthirdestimate"
+      "t-aninsidelookattheq32026gdpthirdestimate",
+      "fh-144861756",
+      "t-abrieflookat2027theuseconomyandstockbondmarketexpectations"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
