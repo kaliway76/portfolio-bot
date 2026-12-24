@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798092053.4958787,
+    "last_insider_check": 1798093884.6092427,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798092442.4800005,
+    "last_volume_at": 1798095483.2236679,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798092006.0508375
+    "last_movers_at": 1798093803.212121
   },
   "t_c27c6260da38": {
     "news": [
@@ -5066,8 +5066,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144731068",
-      "t-amda300billionaireckoningiscoming",
       "fh-144731472",
       "t-tradetrackerjimlebenthalsellsadobeandbuysmoreoracle",
       "fh-144731471",
@@ -5565,7 +5563,9 @@
       "fh-144852571",
       "t-whatdoeshpestocksrecordsalesgrowthreallyshow",
       "fh-144853441",
-      "t-montageinternationalannouncesplanstoexpanditsportfoliowithac"
+      "t-montageinternationalannouncesplanstoexpanditsportfoliowithac",
+      "fh-144860125",
+      "t-oracleorclstockfairvaluemoveslowerasanalystsdebateaicloudris"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
@@ -5580,8 +5580,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144606770",
-      "t-cathiewoodsarkbought11millionofamdlastweekwhilesellingnvidia",
       "fh-144607392",
       "t-mostactivesp500stocksintodaysussession",
       "fh-144605749",
@@ -6079,7 +6077,9 @@
       "fh-144853388",
       "t-5stocksmorepopularthanteslaamonghedgefundsheadinginto2027",
       "fh-144858794",
-      "t-nvidiastumbledinchinanowintelwantsitsspot"
+      "t-nvidiastumbledinchinanowintelwantsitsspot",
+      "fh-144860118",
+      "t-chinesetechgiantsreportedlycommittedtobuyover2millionofintel"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 09:43:00-05:00",
