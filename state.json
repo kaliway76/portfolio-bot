@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798097506.679377,
+    "last_insider_check": 1798101110.987498,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023496,
-    "last_volume_at": 1798098539.2509112,
+    "last_volume_at": 1798101564.3725564,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798097409.87491
+    "last_movers_at": 1798101009.8562949
   },
   "t_c27c6260da38": {
     "news": [
@@ -5066,8 +5066,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144731472",
-      "t-tradetrackerjimlebenthalsellsadobeandbuysmoreoracle",
       "fh-144731471",
       "t-oracleverifiedyoucanbuilddatacentersandcmeoutaheadsaysjimcra",
       "fh-144731353",
@@ -5565,7 +5563,9 @@
       "fh-144853441",
       "t-montageinternationalannouncesplanstoexpanditsportfoliowithac",
       "fh-144860125",
-      "t-oracleorclstockfairvaluemoveslowerasanalystsdebateaicloudris"
+      "t-oracleorclstockfairvaluemoveslowerasanalystsdebateaicloudris",
+      "fh-144860839",
+      "t-aibillionairewinnersandlosersof2026muskbezosdelladdover520bb"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-22 11:08:00-05:00",
@@ -6286,7 +6286,9 @@
       "fh-144851291",
       "t-retailmoneyfundsfallbutstillelevated",
       "fh-144851862",
-      "t-secondwaveofinflationcoreservicespcepriceindexkeepssurgingas"
+      "t-secondwaveofinflationcoreservicespcepriceindexkeepssurgingas",
+      "fh-144860983",
+      "t-q3gdpthirdestimaterealgdpat43"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
