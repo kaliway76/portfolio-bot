@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798155764.7224858,
+    "last_insider_check": 1798157605.9885952,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798156287.08665,
+    "last_volume_at": 1798159299.3390417,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798155016.396779
+    "last_movers_at": 1798158600.9543064
   },
   "t_c27c6260da38": {
     "news": [
@@ -4702,7 +4702,10 @@
       "Agrawal Nitin|2026-12-03|2026-12-01|-3500|51.7524|S",
       "Agrawal Nitin|2026-12-03|2026-12-01|-1021|50.735|S",
       "Agrawal Nitin|2026-12-03|2026-12-01|-600|49.1767|S",
-      "Agrawal Nitin|2026-12-15|2026-12-11|-64857|42.2664|S"
+      "Agrawal Nitin|2026-12-15|2026-12-11|-64857|42.2664|S",
+      "Agrawal Nitin|2026-12-23|2026-12-22|-4081|53.2609|S",
+      "Agrawal Nitin|2026-12-23|2026-12-22|-32102|52.4374|S",
+      "Agrawal Nitin|2026-12-23|2026-12-22|-21300|51.6113|S"
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
@@ -4865,7 +4868,11 @@
       "fh-144845149",
       "t-nuscaledysfunctionalbusinessmodel",
       "fh-144854220",
-      "t-smartmoneymanagersarefindingnuscalepowersmranattractivepick"
+      "t-smartmoneymanagersarefindingnuscalepowersmranattractivepick",
+      "fh-144868923",
+      "t-heresmyviewonnuscalepowerstockgoingintothenewyear",
+      "fh-144868922",
+      "t-nuscalelostromaniaheresthe1thingimwatchingin2027beforedecidi"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:36:00-05:00",
@@ -5596,8 +5603,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144622892",
-      "t-smallformfactorsffboardmarketforecasttogrowfrom774billion202",
       "fh-144622890",
       "t-aiacceleratedhighperformancecomputingplatformsmarketforecast",
       "fh-144622739",
@@ -6095,7 +6100,9 @@
       "fh-144865514",
       "t-dontbuyionqstockjustbecauseitlookscheap",
       "fh-144866434",
-      "t-intelhasupto22billioninaichipcommitmentscanitdeliver"
+      "t-intelhasupto22billioninaichipcommitmentscanitdeliver",
+      "fh-144867949",
+      "t-thisanalystpicksbloomenergyashissinglebestideafor2027broadco"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
