@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798198387.4764938,
+    "last_insider_check": 1798200211.098593,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798198835.4939132,
+    "last_volume_at": 1798201886.582525,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798198211.7913713
+    "last_movers_at": 1798201818.6065311
   },
   "t_c27c6260da38": {
     "news": [
@@ -5049,7 +5049,9 @@
       "fh-144853366",
       "t-oklosfirstaurorareactortargets2028herearetheregulatorymilest",
       "fh-144865716",
-      "t-okloisup10inaweekwhilevistraisup14whichisthebetterbuy"
+      "t-okloisup10inaweekwhilevistraisup14whichisthebetterbuy",
+      "fh-144876512",
+      "t-isoklostockyourtickettobecomingamillionaire"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -5091,8 +5093,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144640180",
-      "t-techs318billionussharesalerecordsetshighbarfor2027",
       "fh-144640317",
       "t-6softwarestockstobuyfor2027mizuho",
       "fh-144640182",
@@ -5590,7 +5590,9 @@
       "fh-144866441",
       "t-willoraclestockrecoverafterlosinghalfitsvalue",
       "fh-144866444",
-      "t-oraclestockriseswith638billionincontractswhendoesthecasharri"
+      "t-oraclestockriseswith638billionincontractswhendoesthecasharri",
+      "fh-144876259",
+      "t-michaelburryoracledidsomethingthatcouldbecatastrophicallystu"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
