@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798207546.0988688,
+    "last_insider_check": 1798209365.9884956,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798207938.8864105,
+    "last_volume_at": 1798210968.7766016,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798207223.339856
+    "last_movers_at": 1798210800.7098737
   },
   "t_c27c6260da38": {
     "news": [
@@ -4064,7 +4064,9 @@
       "fh-144865670",
       "t-ownrocketlabitdoesnttradelikelockheed",
       "fh-144866532",
-      "t-3spacestockswithmorethan50upsideheadinginto2027"
+      "t-3spacestockswithmorethan50upsideheadinginto2027",
+      "fh-144877240",
+      "t-rocketlabvsspacex357borderbookvslaunchmonopolywhichorbitbetp"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4187,8 +4189,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144603175",
-      "t-coreweaverises4oninvestmentgrade43billionloanaclearsignofthe",
       "fh-144605054",
       "t-spacexshowsrelativestrengthaslockuppressuresubsides",
       "fh-144605081",
@@ -4686,7 +4686,9 @@
       "fh-144865887",
       "t-irenissurging9todaybutremainsdown64thisyearwhatwillittaketog",
       "fh-144866377",
-      "t-betterneocloudstockfor2027nebiusvscoreweave"
+      "t-betterneocloudstockfor2027nebiusvscoreweave",
+      "fh-139949163",
+      "t-vetrupgradeshewlettpackardto45stars"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5093,22 +5095,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144640317",
-      "t-6softwarestockstobuyfor2027mizuho",
-      "fh-144640182",
-      "t-whygoogleandmetasclouddealssetupanoraclesurgein2027",
-      "fh-144640314",
-      "t-ownoraclestocklendersgetpaidbeforeyoudo",
-      "fh-144640313",
-      "t-canoraclekeepgrowingprofitasmarginsshrink",
-      "fh-144640321",
-      "t-obviogobringscriticaldecentralizedtrialcapabilitiestooraclec",
-      "fh-144640312",
-      "t-oracleadvancesfinancialtransparencyandefficiencyforcityofbet",
-      "fh-144733107",
-      "t-musksaysgrok48isnotyetaleadingmodelspacexsaistorynowridesong",
-      "fh-144733024",
-      "t-micronsandisknvidiacrowdstriketeslaandmorestocksthatexplaint",
       "fh-144733109",
       "t-anthropicclimbs4toarecordhighasindexfundsgetreadytobuyaheado",
       "fh-144733106",
@@ -5592,7 +5578,23 @@
       "fh-144866444",
       "t-oraclestockriseswith638billionincontractswhendoesthecasharri",
       "fh-144876259",
-      "t-michaelburryoracledidsomethingthatcouldbecatastrophicallystu"
+      "t-michaelburryoracledidsomethingthatcouldbecatastrophicallystu",
+      "fh-144877170",
+      "t-oraclestocktrades30abovedecemberlowstill52below52weekhigh",
+      "fh-144877168",
+      "t-4executiveswithgenerouspaypackagesdespitefallingstockprices",
+      "fh-144877017",
+      "t-elonmuskandjeffbezosgot372billionricherin2026thatsabout72700",
+      "fh-144876999",
+      "t-opinionopenaimayhavetoacceptthevaluationof700billioninsteado",
+      "fh-144877021",
+      "t-opinionaidebtissuancehasfinishedwiththefirstperiodofthreeexp",
+      "fh-144877027",
+      "t-anurgentmomentforaisaysaltmanoracles638billionbacklogisabout",
+      "fh-144877072",
+      "t-willaispendingriskschangeoracleorclnarrative",
+      "fh-144877247",
+      "t-broadcomcouldmissmy2028epsestimateby3andstillbea500stock"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
@@ -5607,10 +5609,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144622866",
-      "t-uselectroniccomponentsandsemiconductormanufacturingindustryf",
-      "fh-144622889",
-      "t-generativeaigpumarketforecasttogrowfrom10197billion2026to214",
       "fh-144622888",
       "t-aigpuchipmarketforecasttogrowfrom2884billion2026to6217billio",
       "fh-144624357",
@@ -6106,7 +6104,11 @@
       "fh-144875706",
       "t-sp500downwardgapmoversondecember242026",
       "fh-144875711",
-      "t-mostactivesp500stocksondecember24"
+      "t-mostactivesp500stocksondecember24",
+      "fh-144877124",
+      "t-elonmusksteslahadawild2026fromflyingroadsterspacexmergerdram",
+      "fh-144877022",
+      "t-thebrutalchoicebetweenintelandbroadcomburn20binconcreteorpri"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
@@ -6695,7 +6697,11 @@
       "fh-144866378",
       "t-forgetnvidiasupermicrohasmoreridingonspacexs250billionchippl",
       "fh-144875711",
-      "t-mostactivesp500stocksondecember24"
+      "t-mostactivesp500stocksondecember24",
+      "fh-144877103",
+      "t-dellisup25inamonthandsupermicroisup22takeprofitsorholdon",
+      "fh-144877236",
+      "t-hereshowmucha1000investmentinsupermicrocomputermade10yearsag"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
