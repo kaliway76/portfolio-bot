@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798218517.4485383,
+    "last_insider_check": 1798222207.5953777,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798220122.266528,
+    "last_volume_at": 1798223131.3366458,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798219808.7568364
+    "last_movers_at": 1798221605.9981937
   },
   "t_c27c6260da38": {
     "news": [
@@ -4066,7 +4066,11 @@
       "fh-144866532",
       "t-3spacestockswithmorethan50upsideheadinginto2027",
       "fh-144877240",
-      "t-rocketlabvsspacex357borderbookvslaunchmonopolywhichorbitbetp"
+      "t-rocketlabvsspacex357borderbookvslaunchmonopolywhichorbitbetp",
+      "fh-144878758",
+      "t-cathiewoodboughtarcheraviationfoursessionsinarowhereswhatitm",
+      "fh-144878803",
+      "t-rocketlabclosedearlyandstillbleedswhyicantstopbuyingaspacexr"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -5095,14 +5099,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144732969",
-      "t-wallstreetisntbuyingmicronsearningsanthropicsettingpaceforai",
-      "fh-144733105",
-      "t-energytransferstockregulatorsapproveitspipelinefororaclesdat",
-      "fh-144640111",
-      "t-nvidiamicronleadstocksbidtoclawback4trilliondecemberwipeoutc",
-      "fh-144640138",
-      "t-oraclesmystery157billionlendermightbenvidia",
       "fh-144640319",
       "t-usstockmarkettodaysp500futuresreboundonfedtighteningandretai",
       "fh-144640117",
@@ -5594,7 +5590,15 @@
       "fh-144878008",
       "t-hereiswhattoknowbeyondwhyoraclecorporationorclisatrendingsto",
       "fh-144878007",
-      "t-oracleemployeeswhoearned1min2025areleavingasopenaidealrisksm"
+      "t-oracleemployeeswhoearned1min2025areleavingasopenaidealrisksm",
+      "fh-144878676",
+      "t-samaltmanopenaihassubstantiallysloweditscapabilitygainsthats",
+      "fh-144878688",
+      "t-predictionthisstockcoulddoublebytheendof2027",
+      "fh-144878733",
+      "t-oracleisdown38thisyearwhilemichaelburryissuesacouldfailwarni",
+      "fh-144878707",
+      "t-holdamdnear480exportheadlineskeepvolatilityhighhereswhatinee"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
