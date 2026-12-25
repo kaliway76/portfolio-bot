@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798189220.9085858,
+    "last_insider_check": 1798191071.3304474,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798189729.1497834,
+    "last_volume_at": 1798192731.6725109,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798189203.941622
+    "last_movers_at": 1798191009.791004
   },
   "t_c27c6260da38": {
     "news": [
@@ -5605,10 +5605,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144622890",
-      "t-aiacceleratedhighperformancecomputingplatformsmarketforecast",
-      "fh-144622739",
-      "t-inteldoesnthavetobeattsmctomakeitsfoundrybusinessasuccess",
       "fh-144622866",
       "t-uselectroniccomponentsandsemiconductormanufacturingindustryf",
       "fh-144622889",
@@ -6104,7 +6100,11 @@
       "fh-144866434",
       "t-intelhasupto22billioninaichipcommitmentscanitdeliver",
       "fh-144867949",
-      "t-thisanalystpicksbloomenergyashissinglebestideafor2027broadco"
+      "t-thisanalystpicksbloomenergyashissinglebestideafor2027broadco",
+      "fh-144875706",
+      "t-sp500downwardgapmoversondecember242026",
+      "fh-144875711",
+      "t-mostactivesp500stocksondecember24"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
@@ -6691,7 +6691,9 @@
       "fh-144865512",
       "t-supermicrorises1dellup2asusandchinaextendtradetrucesixmonths",
       "fh-144866378",
-      "t-forgetnvidiasupermicrohasmoreridingonspacexs250billionchippl"
+      "t-forgetnvidiasupermicrohasmoreridingonspacexs250billionchippl",
+      "fh-144875711",
+      "t-mostactivesp500stocksondecember24"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
