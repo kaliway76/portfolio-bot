@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798213013.981714,
+    "last_insider_check": 1798216690.7728233,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798213992.7962134,
+    "last_volume_at": 1798217081.542046,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798212605.4026546
+    "last_movers_at": 1798216215.371903
   },
   "t_c27c6260da38": {
     "news": [
@@ -5095,10 +5095,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144733109",
-      "t-anthropicclimbs4toarecordhighasindexfundsgetreadytobuyaheado",
-      "fh-144733106",
-      "t-oraclesaiexpansiongainsmomentumasubsplaysdowndeliveryconcern",
       "fh-144732969",
       "t-wallstreetisntbuyingmicronsearningsanthropicsettingpaceforai",
       "fh-144733105",
@@ -5594,7 +5590,11 @@
       "fh-144877072",
       "t-willaispendingriskschangeoracleorclnarrative",
       "fh-144877247",
-      "t-broadcomcouldmissmy2028epsestimateby3andstillbea500stock"
+      "t-broadcomcouldmissmy2028epsestimateby3andstillbea500stock",
+      "fh-144878008",
+      "t-hereiswhattoknowbeyondwhyoraclecorporationorclisatrendingsto",
+      "fh-144878007",
+      "t-oracleemployeeswhoearned1min2025areleavingasopenaidealrisksm"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
@@ -5609,8 +5609,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144624357",
-      "t-thesp500fell11mondayhereswhatthatcostaretireewith500000inani",
       "fh-144624459",
       "t-armsoars6asoraclebeatsandsaysitsaibuildoutisfullyfunded",
       "fh-144624386",
@@ -6108,7 +6106,9 @@
       "fh-144877022",
       "t-thebrutalchoicebetweenintelandbroadcomburn20binconcreteorpri",
       "fh-144877594",
-      "t-telecombubbleendedwithexcesscapacitybutcathiewoodsaysaiboomf"
+      "t-telecombubbleendedwithexcesscapacitybutcathiewoodsaysaiboomf",
+      "fh-144877933",
+      "t-newnancypelosiacongresswomanjustdisclosed3013stocktradesaton"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
@@ -6701,7 +6701,9 @@
       "fh-144877103",
       "t-dellisup25inamonthandsupermicroisup22takeprofitsorholdon",
       "fh-144877236",
-      "t-hereshowmucha1000investmentinsupermicrocomputermade10yearsag"
+      "t-hereshowmucha1000investmentinsupermicrocomputermade10yearsag",
+      "fh-144877939",
+      "t-supermicroisshippingmoreaisystemsthanevercoulditsstockfollow"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
