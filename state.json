@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798227686.1347888,
+    "last_insider_check": 1798231330.6270056,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798229233.371351,
+    "last_volume_at": 1798232238.765886,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798228813.213515
+    "last_movers_at": 1798230611.4767742
   },
   "t_c27c6260da38": {
     "news": [
@@ -6707,7 +6707,11 @@
       "fh-144877236",
       "t-hereshowmucha1000investmentinsupermicrocomputermade10yearsag",
       "fh-144877939",
-      "t-supermicroisshippingmoreaisystemsthanevercoulditsstockfollow"
+      "t-supermicroisshippingmoreaisystemsthanevercoulditsstockfollow",
+      "fh-144879396",
+      "t-sellingaiserversbeatowningnvidiain2026hpedellandciscocrushed",
+      "fh-144879390",
+      "t-dellistherealwinnerinspacexsreported250billionnvidiaorder"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
