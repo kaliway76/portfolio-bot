@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798209365.9884956,
+    "last_insider_check": 1798213013.981714,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798210968.7766016,
+    "last_volume_at": 1798213992.7962134,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798210800.7098737
+    "last_movers_at": 1798212605.4026546
   },
   "t_c27c6260da38": {
     "news": [
@@ -5609,8 +5609,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144622888",
-      "t-aigpuchipmarketforecasttogrowfrom2884billion2026to6217billio",
       "fh-144624357",
       "t-thesp500fell11mondayhereswhatthatcostaretireewith500000inani",
       "fh-144624459",
@@ -6108,7 +6106,9 @@
       "fh-144877124",
       "t-elonmusksteslahadawild2026fromflyingroadsterspacexmergerdram",
       "fh-144877022",
-      "t-thebrutalchoicebetweenintelandbroadcomburn20binconcreteorpri"
+      "t-thebrutalchoicebetweenintelandbroadcomburn20binconcreteorpri",
+      "fh-144877594",
+      "t-telecombubbleendedwithexcesscapacitybutcathiewoodsaysaiboomf"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
