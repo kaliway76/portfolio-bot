@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798295299.8450637,
+    "last_insider_check": 1798298989.402606,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798296081.5359595,
+    "last_volume_at": 1798299118.7221203,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798295415.402182
+    "last_movers_at": 1798299007.7761168
   },
   "t_c27c6260da38": {
     "news": [
@@ -4193,10 +4193,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144604879",
-      "t-anthropicgmandhiltonstockssettojointhenasdaq100nextweekwhile",
-      "fh-144604551",
-      "t-irenhasa203billionbacklogcoulditsstockhavemoreroomtorun",
       "fh-144605324",
       "t-nvidiasdiscountistoobigtolast",
       "fh-144605749",
@@ -4692,7 +4688,11 @@
       "fh-144886240",
       "t-bradleytuskwantsjensenhuangtostepasideisnvidiasdiscountthepr",
       "fh-144887098",
-      "t-supermicrowantspermissiontoissuemorethandoubleitssharecount"
+      "t-supermicrowantspermissiontoissuemorethandoubleitssharecount",
+      "fh-144887303",
+      "t-americansarespendingbillionsonaisubscriptionsbutmoststillare",
+      "fh-144887234",
+      "t-leveragedetfslostnearlytheirentirevaluein2026whyaiquantumand"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4884,7 +4884,9 @@
       "fh-144878681",
       "t-shouldnuscaleinvestorsworryaboutareversesplitin2027",
       "fh-144878765",
-      "t-the1nuclearenergystockidaddtoalongtermportfoliorightnow"
+      "t-the1nuclearenergystockidaddtoalongtermportfoliorightnow",
+      "fh-144887234",
+      "t-leveragedetfslostnearlytheirentirevaluein2026whyaiquantumand"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:36:00-05:00",
@@ -5109,10 +5111,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144640117",
-      "t-competitionforitbudgetslikelytoweighonenterprisesoftwarefund",
-      "fh-144640135",
-      "t-howmuchdoesoracleactuallydependonnvidia",
       "fh-144640122",
       "t-cerebraswinsapositivecallafterthreehyperscalerdeals",
       "fh-144640171",
@@ -5608,7 +5606,11 @@
       "fh-144878707",
       "t-holdamdnear480exportheadlineskeepvolatilityhighhereswhatinee",
       "fh-144886764",
-      "t-bigtechsbuybackshavecollapsedthisyearthatcashisflowingintoth"
+      "t-bigtechsbuybackshavecollapsedthisyearthatcashisflowingintoth",
+      "fh-144887235",
+      "t-benzingabullsandbearsanthropicintelkbhome",
+      "fh-144887259",
+      "t-consumertechdec2124elonmusksneuralinkreadytoimplantdeviceinh"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
@@ -5623,10 +5625,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144625812",
-      "t-micronvsintelstock1isthebetteraichipbargaintobuyforthenextde",
-      "fh-144625811",
-      "t-whydidintelstockfallonmonday",
       "fh-144625696",
       "t-intelstockcouldhaveasecondchanceatbecomingawallstreetfavorit",
       "fh-144625711",
@@ -6122,7 +6120,11 @@
       "fh-144886189",
       "t-whatmovedmarketsthisweek",
       "fh-144886925",
-      "t-nmaiauniquecefwithlowtechexposureandahighyield"
+      "t-nmaiauniquecefwithlowtechexposureandahighyield",
+      "fh-144887235",
+      "t-benzingabullsandbearsanthropicintelkbhome",
+      "fh-144887259",
+      "t-consumertechdec2124elonmusksneuralinkreadytoimplantdeviceinh"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
