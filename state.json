@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798286169.9134638,
+    "last_insider_check": 1798289839.310255,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798286981.0359552,
+    "last_volume_at": 1798290035.9194396,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798286401.0246549
+    "last_movers_at": 1798290003.808696
   },
   "t_c27c6260da38": {
     "news": [
@@ -6721,7 +6721,9 @@
       "fh-144879396",
       "t-sellingaiserversbeatowningnvidiain2026hpedellandciscocrushed",
       "fh-144879390",
-      "t-dellistherealwinnerinspacexsreported250billionnvidiaorder"
+      "t-dellistherealwinnerinspacexsreported250billionnvidiaorder",
+      "fh-144886229",
+      "t-forgetnvidiasupermicrohasmoretolosefromsingaporesmegaspeedch"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
