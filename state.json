@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798244146.6083872,
+    "last_insider_check": 1798245979.5409274,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798244407.0851238,
+    "last_volume_at": 1798247471.5051875,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798243211.2211013
+    "last_movers_at": 1798246806.398173
   },
   "t_c27c6260da38": {
     "news": [
@@ -4193,16 +4193,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144605054",
-      "t-spacexshowsrelativestrengthaslockuppressuresubsides",
-      "fh-144605081",
-      "t-coreweavesecures43billionfinancingdealforaiexpansion",
-      "fh-144604549",
-      "t-nebiusrises2ascoreweavesinvestmentgrade43billionloaneasesneo",
-      "fh-144604574",
-      "t-coreweavemakesmajormovetoeasewallstreetsbiggestfear",
-      "fh-144605078",
-      "t-coreweavesecures43binvestmentgradeloantoexpandaiinfrastructu",
       "fh-144605083",
       "t-terawulfisdown32inamonthdespiteitspivotfrombitcoinminingtoai",
       "fh-144604577",
@@ -4692,7 +4682,17 @@
       "fh-144866377",
       "t-betterneocloudstockfor2027nebiusvscoreweave",
       "fh-139949163",
-      "t-vetrupgradeshewlettpackardto45stars"
+      "t-vetrupgradeshewlettpackardto45stars",
+      "fh-144877103",
+      "t-dellisup25inamonthandsupermicroisup22takeprofitsorholdon",
+      "fh-144881132",
+      "t-coreweavescapacityis3xmorethaneveryneocloudcombinedcantorsay",
+      "fh-144876996",
+      "t-thisweekincloudaisecuringaicoreweavepartnerswithbastilleford",
+      "fh-144877011",
+      "t-coreweaveisdownover20in2026isitabuyfor2027oravaluetrap",
+      "fh-144878733",
+      "t-oracleisdown38thisyearwhilemichaelburryissuesacouldfailwarni"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5057,7 +5057,11 @@
       "fh-144865716",
       "t-okloisup10inaweekwhilevistraisup14whichisthebetterbuy",
       "fh-144876512",
-      "t-isoklostockyourtickettobecomingamillionaire"
+      "t-isoklostockyourtickettobecomingamillionaire",
+      "fh-144881996",
+      "t-nuscalejustgained13inaweekandstilltradesbelowitscashtakeprof",
+      "fh-144878765",
+      "t-the1nuclearenergystockidaddtoalongtermportfoliorightnow"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
