@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798313586.9322913,
+    "last_insider_check": 1798317190.960535,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798314366.6101997,
+    "last_volume_at": 1798317397.8454397,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798313409.6711962
+    "last_movers_at": 1798317001.054892
   },
   "t_c27c6260da38": {
     "news": [
@@ -5111,8 +5111,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144734029",
-      "t-aerospaceconfigurationmanagementsoftwaremarketforecasttogrow",
       "fh-144733909",
       "t-michaelburryseesnewriskfornvidiaandoraclestock",
       "fh-144734049",
@@ -5610,7 +5608,9 @@
       "fh-144887758",
       "t-coreweavehasa132billionrevenuebackloghowmuchcouldthatbeworth",
       "fh-144887661",
-      "t-applemadetwiceasmuchfreecashflowasmicrosoftmetaalphabetandam"
+      "t-applemadetwiceasmuchfreecashflowasmicrosoftmetaalphabetandam",
+      "fh-144888949",
+      "t-oraclestemptingstockpricehides5billionquestion"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
@@ -5625,8 +5625,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144627578",
-      "t-mostactivesp500stocksondec152026nvidiaoracleandsandisklead",
       "fh-144634181",
       "t-whysomeinvestorsshouldconsiderbuyingintelstockhere",
       "fh-144637918",
@@ -6124,7 +6122,9 @@
       "fh-144887672",
       "t-amazonschipbusinessisbecomingamoatofitsown",
       "fh-144888355",
-      "t-intelintcstockgetsfairvaluetrimasanalystsdebatedatacenterstr"
+      "t-intelintcstockgetsfairvaluetrimasanalystsdebatedatacenterstr",
+      "fh-144888983",
+      "t-intelintcwhyisthisfreshdevelopmentdrawingsomuchattention"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
