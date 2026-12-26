@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798291661.383432,
+    "last_insider_check": 1798295299.8450637,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798293058.4701676,
+    "last_volume_at": 1798296081.5359595,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798291813.0303843
+    "last_movers_at": 1798295415.402182
   },
   "t_c27c6260da38": {
     "news": [
@@ -4193,10 +4193,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144604577",
-      "t-davidteppersappaloosaaddedcoreweaveshareslastquarterthestock",
-      "fh-144605076",
-      "t-coreweavesecures43billionfundingtofuelaicloudexpansion",
       "fh-144604879",
       "t-anthropicgmandhiltonstockssettojointhenasdaq100nextweekwhile",
       "fh-144604551",
@@ -4692,7 +4688,11 @@
       "fh-144878733",
       "t-oracleisdown38thisyearwhilemichaelburryissuesacouldfailwarni",
       "fh-144886189",
-      "t-whatmovedmarketsthisweek"
+      "t-whatmovedmarketsthisweek",
+      "fh-144886240",
+      "t-bradleytuskwantsjensenhuangtostepasideisnvidiasdiscountthepr",
+      "fh-144887098",
+      "t-supermicrowantspermissiontoissuemorethandoubleitssharecount"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5109,8 +5109,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144640319",
-      "t-usstockmarkettodaysp500futuresreboundonfedtighteningandretai",
       "fh-144640117",
       "t-competitionforitbudgetslikelytoweighonenterprisesoftwarefund",
       "fh-144640135",
@@ -5608,7 +5606,9 @@
       "fh-144878733",
       "t-oracleisdown38thisyearwhilemichaelburryissuesacouldfailwarni",
       "fh-144878707",
-      "t-holdamdnear480exportheadlineskeepvolatilityhighhereswhatinee"
+      "t-holdamdnear480exportheadlineskeepvolatilityhighhereswhatinee",
+      "fh-144886764",
+      "t-bigtechsbuybackshavecollapsedthisyearthatcashisflowingintoth"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
@@ -5623,8 +5623,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144624386",
-      "t-qualcommstockhitsitslowestsincejuly",
       "fh-144625812",
       "t-micronvsintelstock1isthebetteraichipbargaintobuyforthenextde",
       "fh-144625811",
@@ -6122,7 +6120,9 @@
       "fh-144877933",
       "t-newnancypelosiacongresswomanjustdisclosed3013stocktradesaton",
       "fh-144886189",
-      "t-whatmovedmarketsthisweek"
+      "t-whatmovedmarketsthisweek",
+      "fh-144886925",
+      "t-nmaiauniquecefwithlowtechexposureandahighyield"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
@@ -6723,7 +6723,9 @@
       "fh-144879390",
       "t-dellistherealwinnerinspacexsreported250billionnvidiaorder",
       "fh-144886229",
-      "t-forgetnvidiasupermicrohasmoretolosefromsingaporesmegaspeedch"
+      "t-forgetnvidiasupermicrohasmoretolosefromsingaporesmegaspeedch",
+      "fh-144887098",
+      "t-supermicrowantspermissiontoissuemorethandoubleitssharecount"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
