@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798308097.9128556,
+    "last_insider_check": 1798309915.026735,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798308241.3509085,
+    "last_volume_at": 1798311292.5569003,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798308002.614173
+    "last_movers_at": 1798309801.68453
   },
   "t_c27c6260da38": {
     "news": [
@@ -5625,8 +5625,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144627455",
-      "t-amdbuybefore2027",
       "fh-144627578",
       "t-mostactivesp500stocksondec152026nvidiaoracleandsandisklead",
       "fh-144634181",
@@ -6124,7 +6122,9 @@
       "fh-144887719",
       "t-intelstockishavingitsworstquartersinceatleast1980",
       "fh-144887672",
-      "t-amazonschipbusinessisbecomingamoatofitsown"
+      "t-amazonschipbusinessisbecomingamoatofitsown",
+      "fh-144888355",
+      "t-intelintcstockgetsfairvaluetrimasanalystsdebatedatacenterstr"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
@@ -6727,7 +6727,9 @@
       "fh-144886229",
       "t-forgetnvidiasupermicrohasmoretolosefromsingaporesmegaspeedch",
       "fh-144887098",
-      "t-supermicrowantspermissiontoissuemorethandoubleitssharecount"
+      "t-supermicrowantspermissiontoissuemorethandoubleitssharecount",
+      "fh-144888400",
+      "t-whyissupermicrocomputersmciseeking175billionauthorizedshares"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
