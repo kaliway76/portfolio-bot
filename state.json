@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798298989.402606,
+    "last_insider_check": 1798300819.887599,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798299118.7221203,
+    "last_volume_at": 1798302173.4197025,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798299007.7761168
+    "last_movers_at": 1798300802.9030654
   },
   "t_c27c6260da38": {
     "news": [
@@ -5111,14 +5111,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144640122",
-      "t-cerebraswinsapositivecallafterthreehyperscalerdeals",
-      "fh-144640171",
-      "t-buyoracleunder110aftera9surgea638bbacklogsaysthe50crashisove",
-      "fh-144733741",
-      "t-oraclebuywhenthemarketisstillindisbeliefratingupgrade",
-      "fh-144734052",
-      "t-cloudflares86billionaidealisverylikelyopenaiperbernsteinthat",
       "fh-144734029",
       "t-aerospaceconfigurationmanagementsoftwaremarketforecasttogrow",
       "fh-144733909",
@@ -5610,7 +5602,15 @@
       "fh-144887235",
       "t-benzingabullsandbearsanthropicintelkbhome",
       "fh-144887259",
-      "t-consumertechdec2124elonmusksneuralinkreadytoimplantdeviceinh"
+      "t-consumertechdec2124elonmusksneuralinkreadytoimplantdeviceinh",
+      "fh-144887756",
+      "t-whatisoracleorclriskingasgulfattacksandexportcurbshitaiplans",
+      "fh-144887717",
+      "t-oraclescashburnendswithinanother10monthsperjimlebenthalmicha",
+      "fh-144887758",
+      "t-coreweavehasa132billionrevenuebackloghowmuchcouldthatbeworth",
+      "fh-144887661",
+      "t-applemadetwiceasmuchfreecashflowasmicrosoftmetaalphabetandam"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
@@ -5625,12 +5625,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144625696",
-      "t-intelstockcouldhaveasecondchanceatbecomingawallstreetfavorit",
-      "fh-144625711",
-      "t-amdisup97thisyearbuthastumbled21inthepastmonthcanamdstockcli",
-      "fh-144627023",
-      "t-hefindshedgefundsburiedinthedefaultfundofhis11million401kand",
       "fh-144627455",
       "t-amdbuybefore2027",
       "fh-144627578",
@@ -6124,7 +6118,13 @@
       "fh-144887235",
       "t-benzingabullsandbearsanthropicintelkbhome",
       "fh-144887259",
-      "t-consumertechdec2124elonmusksneuralinkreadytoimplantdeviceinh"
+      "t-consumertechdec2124elonmusksneuralinkreadytoimplantdeviceinh",
+      "fh-144887685",
+      "t-trumpsgovernmentportfoliosettoend2026withstakesin41companies",
+      "fh-144887719",
+      "t-intelstockishavingitsworstquartersinceatleast1980",
+      "fh-144887672",
+      "t-amazonschipbusinessisbecomingamoatofitsown"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
