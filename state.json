@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798282514.7626848,
+    "last_insider_check": 1798286169.9134638,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798283948.4390464,
+    "last_volume_at": 1798286981.0359552,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798282808.9960895
+    "last_movers_at": 1798286401.0246549
   },
   "t_c27c6260da38": {
     "news": [
@@ -4193,8 +4193,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144605083",
-      "t-terawulfisdown32inamonthdespiteitspivotfrombitcoinminingtoai",
       "fh-144604577",
       "t-davidteppersappaloosaaddedcoreweaveshareslastquarterthestock",
       "fh-144605076",
@@ -4692,7 +4690,9 @@
       "fh-144877011",
       "t-coreweaveisdownover20in2026isitabuyfor2027oravaluetrap",
       "fh-144878733",
-      "t-oracleisdown38thisyearwhilemichaelburryissuesacouldfailwarni"
+      "t-oracleisdown38thisyearwhilemichaelburryissuesacouldfailwarni",
+      "fh-144886189",
+      "t-whatmovedmarketsthisweek"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5623,8 +5623,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144624459",
-      "t-armsoars6asoraclebeatsandsaysitsaibuildoutisfullyfunded",
       "fh-144624386",
       "t-qualcommstockhitsitslowestsincejuly",
       "fh-144625812",
@@ -6122,7 +6120,9 @@
       "fh-144877594",
       "t-telecombubbleendedwithexcesscapacitybutcathiewoodsaysaiboomf",
       "fh-144877933",
-      "t-newnancypelosiacongresswomanjustdisclosed3013stocktradesaton"
+      "t-newnancypelosiacongresswomanjustdisclosed3013stocktradesaton",
+      "fh-144886189",
+      "t-whatmovedmarketsthisweek"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
