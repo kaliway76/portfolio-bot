@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798331811.9398668,
+    "last_insider_check": 1798335474.50765,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798332506.2791235,
+    "last_volume_at": 1798335536.0274677,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798331402.1052392
+    "last_movers_at": 1798335001.5726924
   },
   "t_c27c6260da38": {
     "news": [
@@ -4193,10 +4193,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144605324",
-      "t-nvidiasdiscountistoobigtolast",
-      "fh-144605749",
-      "t-oraclenvidiaanthropicbristolmyersboeingmetadjtandmorestockst",
       "fh-144607064",
       "t-coreweavejustfoundacheaperwaytofunditsaibuildout",
       "fh-144607304",
@@ -4692,7 +4688,11 @@
       "fh-144887303",
       "t-americansarespendingbillionsonaisubscriptionsbutmoststillare",
       "fh-144887234",
-      "t-leveragedetfslostnearlytheirentirevaluein2026whyaiquantumand"
+      "t-leveragedetfslostnearlytheirentirevaluein2026whyaiquantumand",
+      "fh-144887758",
+      "t-coreweavehasa132billionrevenuebackloghowmuchcouldthatbeworth",
+      "fh-144891067",
+      "t-longorshortcoreweavesleveragedetfscrushedeveryonewhoheldthem"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
