@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798344601.0801132,
+    "last_insider_check": 1798346420.4736655,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798344661.2306712,
+    "last_volume_at": 1798347694.2936902,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798344003.0827332
+    "last_movers_at": 1798347600.6019704
   },
   "t_c27c6260da38": {
     "news": [
@@ -5115,8 +5115,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144733909",
-      "t-michaelburryseesnewriskfornvidiaandoraclestock",
       "fh-144734049",
       "t-northamericaelectronichealthrecordmarketforecasttogrowfrom22",
       "fh-144733975",
@@ -5614,7 +5612,9 @@
       "fh-144887661",
       "t-applemadetwiceasmuchfreecashflowasmicrosoftmetaalphabetandam",
       "fh-144888949",
-      "t-oraclestemptingstockpricehides5billionquestion"
+      "t-oraclestemptingstockpricehides5billionquestion",
+      "fh-144892557",
+      "t-micronsgreatearningswentunrewardedunderaispendingscrutinyora"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
