@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798386755.6225464,
+    "last_insider_check": 1798388568.4128292,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798387181.3545263,
+    "last_volume_at": 1798390173.9334846,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798385404.5321362
+    "last_movers_at": 1798389002.0105894
   },
   "t_c27c6260da38": {
     "news": [
@@ -4076,7 +4076,11 @@
       "fh-144895464",
       "t-marketbeatweekinreview12211225",
       "fh-144896512",
-      "t-anthropicstockhassurgedsinceitsipobutkeyrisksloomin2027"
+      "t-anthropicstockhassurgedsinceitsipobutkeyrisksloomin2027",
+      "fh-144896820",
+      "t-3spacesupplierstockstowatchin2027asaidatacentersstartmovingi",
+      "fh-144896921",
+      "t-missionsuccessrocketlabclosesoutrecordbreaking2026with105the"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -5637,8 +5641,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144637918",
-      "t-whatinteldoubtersoverlooked",
       "fh-144637875",
       "t-nvdaavgomuamdjumpovernightchinareportedlysaystrumpisopentomo",
       "fh-144639038",
@@ -6136,7 +6138,9 @@
       "fh-144888983",
       "t-intelintcwhyisthisfreshdevelopmentdrawingsomuchattention",
       "fh-144893302",
-      "t-3exportstockswithlimitedchinaexposureasrecessionfearsrise"
+      "t-3exportstockswithlimitedchinaexposureasrecessionfearsrise",
+      "fh-144896839",
+      "t-aicodingagentsspendverydifferentmachinetimeonintelandamdchip"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
