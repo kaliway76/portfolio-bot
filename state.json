@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798328164.2062426,
+    "last_insider_check": 1798331811.9398668,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798329485.6408544,
+    "last_volume_at": 1798332506.2791235,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798327801.9188056
+    "last_movers_at": 1798331402.1052392
   },
   "t_c27c6260da38": {
     "news": [
@@ -5069,7 +5069,9 @@
       "fh-144881996",
       "t-nuscalejustgained13inaweekandstilltradesbelowitscashtakeprof",
       "fh-144878765",
-      "t-the1nuclearenergystockidaddtoalongtermportfoliorightnow"
+      "t-the1nuclearenergystockidaddtoalongtermportfoliorightnow",
+      "fh-144889897",
+      "t-lookingback2026business"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
