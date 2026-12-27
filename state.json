@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798379433.872789,
+    "last_insider_check": 1798383062.0656312,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798381116.1527557,
+    "last_volume_at": 1798384122.4576988,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798380003.9853113
+    "last_movers_at": 1798383604.7010996
   },
   "t_c27c6260da38": {
     "news": [
@@ -5077,7 +5077,9 @@
       "fh-144878765",
       "t-the1nuclearenergystockidaddtoalongtermportfoliorightnow",
       "fh-144889897",
-      "t-lookingback2026business"
+      "t-lookingback2026business",
+      "fh-144895714",
+      "t-whatoklooklosisotopesupplyplanmeansforshareholders"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -5119,8 +5121,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144733975",
-      "t-weeklyearningsresultsjabilsurgesonguidancewhilemicronnikeand",
       "fh-144632934",
       "t-oracleholderspayaboutthesamemultiplefor30growthinsteadof3per",
       "fh-144693335",
@@ -5618,7 +5618,9 @@
       "fh-144892557",
       "t-micronsgreatearningswentunrewardedunderaispendingscrutinyora",
       "fh-144895432",
-      "t-arthurhayessaysanoracleorsoftbankbankruptcywouldsignaltheaib"
+      "t-arthurhayessaysanoracleorsoftbankbankruptcywouldsignaltheaib",
+      "fh-144896344",
+      "t-ifaibreakseverythingidretireonthese2dividends"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
