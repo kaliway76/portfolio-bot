@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798350115.992796,
+    "last_insider_check": 1798353792.5699394,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798350748.7800405,
+    "last_volume_at": 1798353792.5699394,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798349403.8905284
+    "last_movers_at": 1798353001.1713598
   },
   "t_c27c6260da38": {
     "news": [
@@ -5629,8 +5629,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144634181",
-      "t-whysomeinvestorsshouldconsiderbuyingintelstockhere",
       "fh-144637918",
       "t-whatinteldoubtersoverlooked",
       "fh-144637875",
@@ -6128,7 +6126,9 @@
       "fh-144888355",
       "t-intelintcstockgetsfairvaluetrimasanalystsdebatedatacenterstr",
       "fh-144888983",
-      "t-intelintcwhyisthisfreshdevelopmentdrawingsomuchattention"
+      "t-intelintcwhyisthisfreshdevelopmentdrawingsomuchattention",
+      "fh-144893302",
+      "t-3exportstockswithlimitedchinaexposureasrecessionfearsrise"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
