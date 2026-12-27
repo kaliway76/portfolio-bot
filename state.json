@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798373964.9502559,
+    "last_insider_check": 1798377620.3141596,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798375015.5889513,
+    "last_volume_at": 1798378050.1112177,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798374604.039282
+    "last_movers_at": 1798376403.8898513
   },
   "t_c27c6260da38": {
     "news": [
@@ -4199,10 +4199,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144607064",
-      "t-coreweavejustfoundacheaperwaytofunditsaibuildout",
-      "fh-144607304",
-      "t-2027techsectoroutlookthisisthetimetobuyai",
       "fh-144607407",
       "t-oraclessecondchanceatbecomingamajorcloudprovider",
       "fh-144615802",
@@ -4698,7 +4694,11 @@
       "fh-144887758",
       "t-coreweavehasa132billionrevenuebackloghowmuchcouldthatbeworth",
       "fh-144891067",
-      "t-longorshortcoreweavesleveragedetfscrushedeveryonewhoheldthem"
+      "t-longorshortcoreweavesleveragedetfscrushedeveryonewhoheldthem",
+      "fh-144895020",
+      "t-whynebiusstockislikelytostrugglein2027",
+      "fh-144895638",
+      "t-jimchanosaskswhyanyaibusinesswhollydependentonnvidiashouldtr"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
