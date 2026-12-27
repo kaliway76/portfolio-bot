@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798383062.0656312,
+    "last_insider_check": 1798386755.6225464,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798384122.4576988,
+    "last_volume_at": 1798387181.3545263,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798383604.7010996
+    "last_movers_at": 1798385404.5321362
   },
   "t_c27c6260da38": {
     "news": [
@@ -4074,7 +4074,9 @@
       "fh-144891649",
       "t-the4beststockstobuyfor2027with200inholidaycash",
       "fh-144895464",
-      "t-marketbeatweekinreview12211225"
+      "t-marketbeatweekinreview12211225",
+      "fh-144896512",
+      "t-anthropicstockhassurgedsinceitsipobutkeyrisksloomin2027"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4199,8 +4201,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144607407",
-      "t-oraclessecondchanceatbecomingamajorcloudprovider",
       "fh-144615802",
       "t-bigshortsteveeismanseesorclcaughtbetweenbigtechandneocloudsb",
       "fh-144616331",
@@ -4698,7 +4698,9 @@
       "fh-144895020",
       "t-whynebiusstockislikelytostrugglein2027",
       "fh-144895638",
-      "t-jimchanosaskswhyanyaibusinesswhollydependentonnvidiashouldtr"
+      "t-jimchanosaskswhyanyaibusinesswhollydependentonnvidiashouldtr",
+      "fh-144896512",
+      "t-anthropicstockhassurgedsinceitsipobutkeyrisksloomin2027"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -6365,7 +6367,9 @@
       "fh-144889518",
       "t-weeklyindicatorslittlechangeonthesurface",
       "fh-144893536",
-      "t-weekendcommentaryjustthefactsfornow"
+      "t-weekendcommentaryjustthefactsfornow",
+      "fh-144896603",
+      "t-a2027liquiditystormcouldtriggerthefirstbearmarketsince2022"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
@@ -6743,7 +6747,9 @@
       "fh-144887098",
       "t-supermicrowantspermissiontoissuemorethandoubleitssharecount",
       "fh-144888400",
-      "t-whyissupermicrocomputersmciseeking175billionauthorizedshares"
+      "t-whyissupermicrocomputersmciseeking175billionauthorizedshares",
+      "fh-144896532",
+      "t-aresandiskandsupermicrothesp500sbestbargainsfor2027"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
