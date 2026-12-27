@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798395893.8920038,
+    "last_insider_check": 1798397704.7212565,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798396267.8977163,
+    "last_volume_at": 1798399315.229175,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798396200.321238
+    "last_movers_at": 1798398001.6317182
   },
   "t_c27c6260da38": {
     "news": [
@@ -6375,7 +6375,9 @@
       "fh-144893536",
       "t-weekendcommentaryjustthefactsfornow",
       "fh-144896603",
-      "t-a2027liquiditystormcouldtriggerthefirstbearmarketsince2022"
+      "t-a2027liquiditystormcouldtriggerthefirstbearmarketsince2022",
+      "fh-144897761",
+      "t-thesantarallyreclaimsthe200day"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
