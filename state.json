@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798364784.442694,
+    "last_insider_check": 1798368446.848201,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798365912.2037184,
+    "last_volume_at": 1798368935.1580925,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798365606.273677
+    "last_movers_at": 1798367405.1232514
   },
   "t_c27c6260da38": {
     "news": [
@@ -4178,7 +4178,9 @@
       "fh-144850789",
       "t-figmavsuipathwhichtechstockisabetterbuyfor2027",
       "fh-144864621",
-      "t-softwareis46ofibmssalesandalmost100ofoperatingprofitsperstep"
+      "t-softwareis46ofibmssalesandalmost100ofoperatingprofitsperstep",
+      "fh-144895022",
+      "t-uipathvssentinelonehereswhatrevenuetrendsoverthelasteightqua"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
