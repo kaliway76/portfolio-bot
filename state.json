@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798370298.8841434,
+    "last_insider_check": 1798373964.9502559,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798372008.6752176,
+    "last_volume_at": 1798375015.5889513,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798371000.06417
+    "last_movers_at": 1798374604.039282
   },
   "t_c27c6260da38": {
     "news": [
@@ -4072,7 +4072,9 @@
       "fh-144878803",
       "t-rocketlabclosedearlyandstillbleedswhyicantstopbuyingaspacexr",
       "fh-144891649",
-      "t-the4beststockstobuyfor2027with200inholidaycash"
+      "t-the4beststockstobuyfor2027with200inholidaycash",
+      "fh-144895464",
+      "t-marketbeatweekinreview12211225"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -5117,8 +5119,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144734049",
-      "t-northamericaelectronichealthrecordmarketforecasttogrowfrom22",
       "fh-144733975",
       "t-weeklyearningsresultsjabilsurgesonguidancewhilemicronnikeand",
       "fh-144632934",
@@ -5616,7 +5616,9 @@
       "fh-144888949",
       "t-oraclestemptingstockpricehides5billionquestion",
       "fh-144892557",
-      "t-micronsgreatearningswentunrewardedunderaispendingscrutinyora"
+      "t-micronsgreatearningswentunrewardedunderaispendingscrutinyora",
+      "fh-144895432",
+      "t-arthurhayessaysanoracleorsoftbankbankruptcywouldsignaltheaib"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
