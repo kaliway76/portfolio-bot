@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798463152.1789386,
+    "last_insider_check": 1798466777.8315032,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798464203.2950878,
+    "last_volume_at": 1798467256.0263784,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798462802.8577788
+    "last_movers_at": 1798466400.2550976
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-28 08:21:00-05:00",
+    "last_checked_bar": "2026-12-28 09:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:51:00-05:00",
     "last_spike_at": 1798134735.4095452,
-    "last_checked_bar": "2026-12-28 08:15:50-05:00",
+    "last_checked_bar": "2026-12-28 08:54:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4215,8 +4215,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144616771",
-      "t-nvidiasfastestgrowingcustomersarentmicrosoftormetabuttheyreg",
       "fh-144616919",
       "t-coreweaverisinggpurentalratesoutweighthedebtoverhang",
       "fh-144618800",
@@ -4714,7 +4712,9 @@
       "fh-144898283",
       "t-atleastfourneocloudacquisitionsarecomingin2027persemianalysi",
       "fh-144899658",
-      "t-muskspacewillbebyfarthecheapestplacetoputaiwithin36monthstha"
+      "t-muskspacewillbebyfarthecheapestplacetoputaiwithin36monthstha",
+      "fh-144925523",
+      "t-whitefiberspivotcantoutrunitspast"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 08:22:00-05:00",
+    "last_checked_bar": "2026-12-28 09:12:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -4917,7 +4917,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:36:00-05:00",
     "last_spike_at": 1798133821.1334307,
-    "last_checked_bar": "2026-12-28 08:21:18-05:00",
+    "last_checked_bar": "2026-12-28 09:12:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -5134,7 +5134,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135537.3546236,
-    "last_checked_bar": "2026-12-28 08:22:00-05:00",
+    "last_checked_bar": "2026-12-28 09:12:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -5650,7 +5650,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-28 08:22:19-05:00",
+    "last_checked_bar": "2026-12-28 09:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6164,7 +6164,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 08:22:00-05:00",
+    "last_checked_bar": "2026-12-28 09:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6396,12 +6396,14 @@
       "fh-144897761",
       "t-thesantarallyreclaimsthe200day",
       "fh-144925265",
-      "t-2etfstokeepyouontherightsideofanunpredictablemarketin2027"
+      "t-2etfstokeepyouontherightsideofanunpredictablemarketin2027",
+      "fh-144925556",
+      "t-trumpbombscubawhythisisntiran"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
     "last_spike_at": 1798051575.1054494,
-    "last_checked_bar": "2026-12-28 07:14:00-05:00",
+    "last_checked_bar": "2026-12-28 08:49:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-28-pre",
@@ -6782,12 +6784,14 @@
       "fh-144916335",
       "t-whyissmcidown7overnight",
       "fh-144924109",
-      "t-usstrikeoncubaweighsonstocksnvdasmcimsftskhyinfocus"
+      "t-usstrikeoncubaweighsonstocksnvdasmcimsftskhyinfocus",
+      "fh-144925585",
+      "t-sp500premarketlosersfordec28supermicroleadsdeclines"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-28 08:22:00-05:00",
+    "last_checked_bar": "2026-12-28 09:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
