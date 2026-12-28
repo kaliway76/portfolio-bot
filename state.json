@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798475865.479684,
+    "last_insider_check": 1798477724.257663,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798476307.9700673,
+    "last_volume_at": 1798479367.8908317,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798475409.7944527
+    "last_movers_at": 1798479004.9013407
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-28 11:44:00-05:00",
+    "last_checked_bar": "2026-12-28 12:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:51:00-05:00",
     "last_spike_at": 1798134735.4095452,
-    "last_checked_bar": "2026-12-28 11:44:00-05:00",
+    "last_checked_bar": "2026-12-28 12:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4215,8 +4215,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144619583",
-      "t-bigshortinvestorsteveeismansaystheeraofcheapmoneyisoverasnvi",
       "fh-144619847",
       "t-oraclesbacklogisoldnewscapexistheheadlinetonight",
       "fh-144619401",
@@ -4714,7 +4712,9 @@
       "fh-144926455",
       "t-whyisgalaxydigitalstockfallingmonday",
       "fh-144926850",
-      "t-techsectoroutlook2026wasmerelyawarning"
+      "t-techsectoroutlook2026wasmerelyawarning",
+      "fh-144927747",
+      "t-coreweavethe16billionestimatethatisnotcalledcritical"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 11:44:00-05:00",
+    "last_checked_bar": "2026-12-28 12:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -4917,7 +4917,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:36:00-05:00",
     "last_spike_at": 1798133821.1334307,
-    "last_checked_bar": "2026-12-28 11:44:00-05:00",
+    "last_checked_bar": "2026-12-28 12:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -5134,7 +5134,7 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-28 11:44:00-05:00",
+    "last_checked_bar": "2026-12-28 12:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -5146,8 +5146,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144638391",
-      "t-amzngooglorclothercloudstocksinfocusaspentagonreportedlyseek",
       "fh-144638952",
       "t-themagnificent7areattheirlowestvaluationsince2018perjoshbrow",
       "fh-144638979",
@@ -5645,12 +5643,14 @@
       "fh-144926881",
       "t-stockoftheyearapple",
       "fh-144926901",
-      "t-amds10yearreturnisextraordinarycanaifuelanotherrun"
+      "t-amds10yearreturnisextraordinarycanaifuelanotherrun",
+      "fh-144927747",
+      "t-coreweavethe16billionestimatethatisnotcalledcritical"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-28 11:44:00-05:00",
+    "last_checked_bar": "2026-12-28 12:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6164,7 +6164,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 11:44:00-05:00",
+    "last_checked_bar": "2026-12-28 12:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6398,12 +6398,14 @@
       "fh-144925265",
       "t-2etfstokeepyouontherightsideofanunpredictablemarketin2027",
       "fh-144925556",
-      "t-trumpbombscubawhythisisntiran"
+      "t-trumpbombscubawhythisisntiran",
+      "fh-144927695",
+      "t-theusattackscubaletsseeifthisisthestartoftheiranwar20"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-28 11:42:00-05:00",
+    "last_checked_bar": "2026-12-28 12:35:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-28-pre",
@@ -6807,7 +6809,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-28 11:44:00-05:00",
+    "last_checked_bar": "2026-12-28 12:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
