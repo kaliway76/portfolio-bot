@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798430313.3601933,
+    "last_insider_check": 1798432161.8845134,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798430824.37817,
+    "last_volume_at": 1798433880.029719,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798430402.9155185
+    "last_movers_at": 1798432202.0914795
   },
   "t_c27c6260da38": {
     "news": [
@@ -5651,12 +5651,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144640095",
-      "t-nancypelosistockpicksneartheirendcongresswomanspends21xsalar",
-      "fh-144639954",
-      "t-reportedearliertrumpsaysuswillingtoexportmorechipstochinainm",
-      "fh-144640056",
-      "t-generalmotorstorallyaround30hereare10topanalystforecastsforw",
       "fh-144640767",
       "t-cantorfitzgeraldmaintainsneutralonintellowerspricetargetto60",
       "fh-144640167",
@@ -6150,7 +6144,13 @@
       "fh-144897529",
       "t-isitbettertobuyintelstockbeforeorafteritsnextearningsreport",
       "fh-144898766",
-      "t-bernsteinseesservercpushitting223billionby203035x2026thatsgr"
+      "t-bernsteinseesservercpushitting223billionby203035x2026thatsgr",
+      "fh-144901259",
+      "t-trumpsayschinachipbillisbadanddangerousbutwillletitpassnvdaa",
+      "fh-144901791",
+      "t-spcxgooglamznmetaintcwhyretailtraderscouldnttaketheireyesoff",
+      "fh-144901810",
+      "t-dowsp500nasdaqfuturesslipovernightaftertrumpletstighterchipe"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
