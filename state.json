@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798441246.174402,
+    "last_insider_check": 1798444923.2682164,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798442953.2227268,
+    "last_volume_at": 1798445994.7223666,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798441201.7461748
+    "last_movers_at": 1798444803.492973
   },
   "t_c27c6260da38": {
     "news": [
@@ -6765,7 +6765,9 @@
       "fh-144888400",
       "t-whyissupermicrocomputersmciseeking175billionauthorizedshares",
       "fh-144896532",
-      "t-aresandiskandsupermicrothesp500sbestbargainsfor2027"
+      "t-aresandiskandsupermicrothesp500sbestbargainsfor2027",
+      "fh-144912486",
+      "t-thezacksanalystbloghighlightssupermicrocomputerandteradata"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
