@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798457606.4559784,
+    "last_insider_check": 1798459457.016104,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798458106.5844889,
+    "last_volume_at": 1798461157.3296285,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,14 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798457402.9640143
+    "last_movers_at": 1798461000.3044682
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144400067",
-      "fh-144401316",
-      "fh-144402726",
-      "fh-144400669",
       "fh-144402832",
       "fh-144398432",
       "fh-144402567",
@@ -4090,7 +4086,11 @@
       "fh-144909115",
       "t-rklbstockheadsfordecemberwinrocketlabseals2026withrecord26el",
       "fh-144919963",
-      "t-predictionthese4growthstockswilldoubleormorebetween2027and20"
+      "t-predictionthese4growthstockswilldoubleormorebetween2027and20",
+      "fh-144925267",
+      "t-rocketlabenters2027withover100launchesinbacklog",
+      "fh-144925266",
+      "t-rocketlabeyesbigger2027afterrecordelectronyear"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-28 06:38:00-05:00",
+    "last_checked_bar": "2026-12-28 07:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:51:00-05:00",
     "last_spike_at": 1798134735.4095452,
-    "last_checked_bar": "2026-12-28 06:12:00-05:00",
+    "last_checked_bar": "2026-12-28 07:18:32-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 06:40:00-05:00",
+    "last_checked_bar": "2026-12-28 07:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -4917,11 +4917,12 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:36:00-05:00",
     "last_spike_at": 1798133821.1334307,
-    "last_checked_bar": "2026-12-28 06:34:00-05:00",
+    "last_checked_bar": "2026-12-28 07:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
-        "-3"
+        "-3",
+        "-5"
       ]
     },
     "name": "Nuscale",
@@ -5133,7 +5134,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135537.3546236,
-    "last_checked_bar": "2026-12-28 06:39:18-05:00",
+    "last_checked_bar": "2026-12-28 07:31:02-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -5649,7 +5650,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-28 06:32:40-05:00",
+    "last_checked_bar": "2026-12-28 07:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -5659,8 +5660,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144640167",
-      "t-amdisup100inayearongigawattgpudealstakeprofitsorbuymore",
       "fh-144640287",
       "t-armsinks18inamonthasaichipsslideandsoftbankquestionsmounttim",
       "fh-144640124",
@@ -6158,12 +6157,14 @@
       "fh-144901810",
       "t-dowsp500nasdaqfuturesslipovernightaftertrumpletstighterchipe",
       "fh-144904869",
-      "t-nvdaintcmureratingcomingworldtradesecuritiesseeschiprecovery"
+      "t-nvdaintcmureratingcomingworldtradesecuritiesseeschiprecovery",
+      "fh-144925008",
+      "t-asrockdefinestomorrowwithnextgenerationmotherboardsandinnova"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 06:40:00-05:00",
+    "last_checked_bar": "2026-12-28 07:30:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6393,12 +6394,14 @@
       "fh-144896603",
       "t-a2027liquiditystormcouldtriggerthefirstbearmarketsince2022",
       "fh-144897761",
-      "t-thesantarallyreclaimsthe200day"
+      "t-thesantarallyreclaimsthe200day",
+      "fh-144925265",
+      "t-2etfstokeepyouontherightsideofanunpredictablemarketin2027"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-23 13:45:00-05:00",
     "last_spike_at": 1798051575.1054494,
-    "last_checked_bar": "2026-12-28 06:29:38-05:00",
+    "last_checked_bar": "2026-12-28 07:14:25-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-28-pre",
@@ -6777,12 +6780,14 @@
       "fh-144912486",
       "t-thezacksanalystbloghighlightssupermicrocomputerandteradata",
       "fh-144916335",
-      "t-whyissmcidown7overnight"
+      "t-whyissmcidown7overnight",
+      "fh-144924109",
+      "t-usstrikeoncubaweighsonstocksnvdasmcimsftskhyinfocus"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-28 06:40:44-05:00",
+    "last_checked_bar": "2026-12-28 07:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
