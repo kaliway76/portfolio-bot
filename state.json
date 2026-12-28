@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798485044.643164,
+    "last_insider_check": 1798486848.7824004,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798485418.1265595,
+    "last_volume_at": 1798488491.337067,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798484401.651278
+    "last_movers_at": 1798488000.1090748
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-28 14:15:00-05:00",
+    "last_checked_bar": "2026-12-28 15:07:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4203,9 +4203,9 @@
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
-    "last_spike_bar": "2026-12-24 12:51:00-05:00",
-    "last_spike_at": 1798134735.4095452,
-    "last_checked_bar": "2026-12-28 14:15:00-05:00",
+    "last_spike_bar": "2026-12-28 14:56:00-05:00",
+    "last_spike_at": 1798487858.1263666,
+    "last_checked_bar": "2026-12-28 15:07:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 14:15:00-05:00",
+    "last_checked_bar": "2026-12-28 15:07:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -4915,9 +4915,9 @@
       "t-forgetnuscalebwxtechnologiesisthesmarternuclearstocktobuyfor"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-28 13:28:00-05:00",
-    "last_spike_at": 1798482564.7375658,
-    "last_checked_bar": "2026-12-28 14:15:00-05:00",
+    "last_spike_bar": "2026-12-28 14:43:00-05:00",
+    "last_spike_at": 1798487038.9411619,
+    "last_checked_bar": "2026-12-28 15:07:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -5134,7 +5134,7 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-28 14:15:00-05:00",
+    "last_checked_bar": "2026-12-28 15:07:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -5650,7 +5650,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-28 14:15:00-05:00",
+    "last_checked_bar": "2026-12-28 15:07:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6164,7 +6164,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 14:16:00-05:00",
+    "last_checked_bar": "2026-12-28 15:07:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6405,7 +6405,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-28 14:15:00-05:00",
+    "last_checked_bar": "2026-12-28 15:07:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-28-pre",
@@ -6813,7 +6813,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-28 14:16:00-05:00",
+    "last_checked_bar": "2026-12-28 15:07:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
