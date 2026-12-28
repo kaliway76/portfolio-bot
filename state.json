@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798435786.8344347,
+    "last_insider_check": 1798439431.7747705,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798436928.9907095,
+    "last_volume_at": 1798439960.6182768,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798435801.1124148
+    "last_movers_at": 1798439403.8819542
   },
   "t_c27c6260da38": {
     "news": [
@@ -5651,8 +5651,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144640767",
-      "t-cantorfitzgeraldmaintainsneutralonintellowerspricetargetto60",
       "fh-144640167",
       "t-amdisup100inayearongigawattgpudealstakeprofitsorbuymore",
       "fh-144640287",
@@ -6150,7 +6148,9 @@
       "fh-144901791",
       "t-spcxgooglamznmetaintcwhyretailtraderscouldnttaketheireyesoff",
       "fh-144901810",
-      "t-dowsp500nasdaqfuturesslipovernightaftertrumpletstighterchipe"
+      "t-dowsp500nasdaqfuturesslipovernightaftertrumpletstighterchipe",
+      "fh-144904869",
+      "t-nvdaintcmureratingcomingworldtradesecuritiesseeschiprecovery"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
