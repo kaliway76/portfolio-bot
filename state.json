@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798419555.8549037,
+    "last_insider_check": 1798426634.7405016,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798420544.000383,
+    "last_volume_at": 1798427774.6098683,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798419603.475264
+    "last_movers_at": 1798426804.1675806
   },
   "t_c27c6260da38": {
     "news": [
@@ -4213,10 +4213,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144615802",
-      "t-bigshortsteveeismanseesorclcaughtbetweenbigtechandneocloudsb",
-      "fh-144616331",
-      "t-nbiscrwvsndkintctumbleover50inq4retailtraderssayaipullbackis",
       "fh-144616771",
       "t-nvidiasfastestgrowingcustomersarentmicrosoftormetabuttheyreg",
       "fh-144616919",
@@ -4712,7 +4708,11 @@
       "fh-144895638",
       "t-jimchanosaskswhyanyaibusinesswhollydependentonnvidiashouldtr",
       "fh-144896512",
-      "t-anthropicstockhassurgedsinceitsipobutkeyrisksloomin2027"
+      "t-anthropicstockhassurgedsinceitsipobutkeyrisksloomin2027",
+      "fh-144898283",
+      "t-atleastfourneocloudacquisitionsarecomingin2027persemianalysi",
+      "fh-144899658",
+      "t-muskspacewillbebyfarthecheapestplacetoputaiwithin36monthstha"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4906,7 +4906,9 @@
       "fh-144878765",
       "t-the1nuclearenergystockidaddtoalongtermportfoliorightnow",
       "fh-144887234",
-      "t-leveragedetfslostnearlytheirentirevaluein2026whyaiquantumand"
+      "t-leveragedetfslostnearlytheirentirevaluein2026whyaiquantumand",
+      "fh-144899693",
+      "t-forgetnuscalebwxtechnologiesisthesmarternuclearstocktobuyfor"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:36:00-05:00",
