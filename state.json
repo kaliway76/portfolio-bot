@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798444923.2682164,
+    "last_insider_check": 1798448571.6377296,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798445994.7223666,
+    "last_volume_at": 1798449000.4540603,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798444803.492973
+    "last_movers_at": 1798448404.150656
   },
   "t_c27c6260da38": {
     "news": [
@@ -4088,7 +4088,9 @@
       "fh-144898878",
       "t-rocketlabrklbmapsout2027after26electronmissionssetanewmark",
       "fh-144899521",
-      "t-rocketlabjustclosedits8billioniridiumdealhereswhatthecombine"
+      "t-rocketlabjustclosedits8billioniridiumdealhereswhatthecombine",
+      "fh-144909115",
+      "t-rklbstockheadsfordecemberwinrocketlabseals2026withrecord26el"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4131,9 +4133,9 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-24 16:59:00-05:00",
+    "last_checked_bar": "2026-12-28 04:08:00-05:00",
     "ext_levels": {
-      "key": "2026-12-24-post",
+      "key": "2026-12-28-pre",
       "hit": []
     },
     "name": "Rocket",
@@ -4735,10 +4737,12 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-24 16:59:00-05:00",
+    "last_checked_bar": "2026-12-28 04:07:00-05:00",
     "ext_levels": {
-      "key": "2026-12-24-post",
-      "hit": []
+      "key": "2026-12-28-pre",
+      "hit": [
+        "-3"
+      ]
     },
     "name": "CoreWeave",
     "ext_move_at": 1797627907.6902936
@@ -4913,10 +4917,12 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:36:00-05:00",
     "last_spike_at": 1798133821.1334307,
-    "last_checked_bar": "2026-12-24 16:59:00-05:00",
+    "last_checked_bar": "2026-12-28 04:07:00-05:00",
     "ext_levels": {
-      "key": "2026-12-24-post",
-      "hit": []
+      "key": "2026-12-28-pre",
+      "hit": [
+        "-3"
+      ]
     },
     "name": "Nuscale",
     "ext_move_at": 1798060099.0218291
@@ -5129,7 +5135,7 @@
     "last_spike_at": 1798135537.3546236,
     "last_checked_bar": "2026-12-24 16:47:00-05:00",
     "ext_levels": {
-      "key": "2026-12-24-post",
+      "key": "2026-12-28-pre",
       "hit": []
     },
     "ext_move_at": 1797863444.8174183,
@@ -5643,7 +5649,7 @@
     "last_spike_at": 1798135269.7647943,
     "last_checked_bar": "2026-12-24 16:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-24-post",
+      "key": "2026-12-28-pre",
       "hit": []
     },
     "name": "Oracle",
@@ -6155,9 +6161,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-24 16:59:00-05:00",
+    "last_checked_bar": "2026-12-28 04:08:00-05:00",
     "ext_levels": {
-      "key": "2026-12-24-post",
+      "key": "2026-12-28-pre",
       "hit": []
     },
     "name": "Intel",
@@ -6772,10 +6778,12 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-24 16:59:00-05:00",
+    "last_checked_bar": "2026-12-28 04:08:00-05:00",
     "ext_levels": {
-      "key": "2026-12-24-post",
-      "hit": []
+      "key": "2026-12-28-pre",
+      "hit": [
+        "-3"
+      ]
     },
     "ext_move_at": 1797541966.3772392,
     "name": "Super"
