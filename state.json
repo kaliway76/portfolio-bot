@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798448571.6377296,
+    "last_insider_check": 1798453924.6667707,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798449000.4540603,
+    "last_volume_at": 1798455098.0757842,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,12 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798448404.150656
+    "last_movers_at": 1798453808.2024658
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144392365",
-      "fh-144393494",
       "fh-144400067",
       "fh-144401316",
       "fh-144402726",
@@ -4090,7 +4088,9 @@
       "fh-144899521",
       "t-rocketlabjustclosedits8billioniridiumdealhereswhatthecombine",
       "fh-144909115",
-      "t-rklbstockheadsfordecemberwinrocketlabseals2026withrecord26el"
+      "t-rklbstockheadsfordecemberwinrocketlabseals2026withrecord26el",
+      "fh-144919963",
+      "t-predictionthese4growthstockswilldoubleormorebetween2027and20"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-28 04:08:00-05:00",
+    "last_checked_bar": "2026-12-28 05:48:40-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4205,9 +4205,9 @@
     ],
     "last_spike_bar": "2026-12-24 12:51:00-05:00",
     "last_spike_at": 1798134735.4095452,
-    "last_checked_bar": "2026-12-24 16:38:00-05:00",
+    "last_checked_bar": "2026-12-28 05:11:00-05:00",
     "ext_levels": {
-      "key": "2026-12-24-post",
+      "key": "2026-12-28-pre",
       "hit": []
     },
     "name": "UiPath",
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 04:07:00-05:00",
+    "last_checked_bar": "2026-12-28 05:49:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -4917,7 +4917,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:36:00-05:00",
     "last_spike_at": 1798133821.1334307,
-    "last_checked_bar": "2026-12-28 04:07:00-05:00",
+    "last_checked_bar": "2026-12-28 05:50:37-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -5133,18 +5133,18 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135537.3546236,
-    "last_checked_bar": "2026-12-24 16:47:00-05:00",
+    "last_checked_bar": "2026-12-28 05:35:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
-      "hit": []
+      "hit": [
+        "-3"
+      ]
     },
     "ext_move_at": 1797863444.8174183,
     "name": "Oklo"
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144631077",
-      "t-whatisalphabetgooglsignalingwithitsnewaiinfrastructurepartne",
       "fh-144632295",
       "t-reviewpreviewwipedout",
       "fh-144629283",
@@ -5642,12 +5642,14 @@
       "fh-144897444",
       "t-aidebtinsurancesurgestorecordlevel",
       "fh-144898812",
-      "t-issoftbankgrouptse9984stilltradingatadiscountorisitsaistoryp"
+      "t-issoftbankgrouptse9984stilltradingatadiscountorisitsaistoryp",
+      "fh-144918341",
+      "t-crwvnbisorclopenaisuppliersplungepremarketasailabreportedlym"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 13:00:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-24 16:59:00-05:00",
+    "last_checked_bar": "2026-12-28 05:48:35-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6161,7 +6163,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 04:08:00-05:00",
+    "last_checked_bar": "2026-12-28 05:49:20-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6399,7 +6401,7 @@
     "last_checked_bar": "2026-12-24 16:18:00-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-24-post",
+      "key": "2026-12-28-pre",
       "hit": []
     }
   },
@@ -6773,16 +6775,19 @@
       "fh-144896532",
       "t-aresandiskandsupermicrothesp500sbestbargainsfor2027",
       "fh-144912486",
-      "t-thezacksanalystbloghighlightssupermicrocomputerandteradata"
+      "t-thezacksanalystbloghighlightssupermicrocomputerandteradata",
+      "fh-144916335",
+      "t-whyissmcidown7overnight"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-28 04:08:00-05:00",
+    "last_checked_bar": "2026-12-28 05:49:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
-        "-3"
+        "-3",
+        "-5"
       ]
     },
     "ext_move_at": 1797541966.3772392,
