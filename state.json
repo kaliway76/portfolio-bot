@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798481412.5088758,
+    "last_insider_check": 1798485044.643164,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798482438.7594748,
+    "last_volume_at": 1798485418.1265595,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,14 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798480803.2656357
+    "last_movers_at": 1798484401.651278
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144424101",
-      "fh-144424211",
-      "fh-144425640",
-      "fh-144431229",
       "fh-144463099",
       "t-rocketlabmytop2027ideaisastrongbuybeyondneutron",
       "fh-144463888",
@@ -4090,7 +4086,11 @@
       "fh-144927388",
       "t-spacexvsrocketlabwhichspacestocktobuyfor2027",
       "fh-144927393",
-      "t-rocketlabenters2027withabigadvantage"
+      "t-rocketlabenters2027withabigadvantage",
+      "fh-144928302",
+      "t-muskstarshipwillbeabsurdlyoffscaleintonnagetoorbitsowheredoe",
+      "fh-144928299",
+      "t-starshipwillenableradicalbreakthroughsinunderstandingtheuniv"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-28 13:26:00-05:00",
+    "last_checked_bar": "2026-12-28 14:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:51:00-05:00",
     "last_spike_at": 1798134735.4095452,
-    "last_checked_bar": "2026-12-28 13:26:00-05:00",
+    "last_checked_bar": "2026-12-28 14:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 13:26:00-05:00",
+    "last_checked_bar": "2026-12-28 14:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -4915,9 +4915,9 @@
       "t-forgetnuscalebwxtechnologiesisthesmarternuclearstocktobuyfor"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-24 12:36:00-05:00",
-    "last_spike_at": 1798133821.1334307,
-    "last_checked_bar": "2026-12-28 13:26:00-05:00",
+    "last_spike_bar": "2026-12-28 13:28:00-05:00",
+    "last_spike_at": 1798482564.7375658,
+    "last_checked_bar": "2026-12-28 14:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -5134,7 +5134,7 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-28 13:26:00-05:00",
+    "last_checked_bar": "2026-12-28 14:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
@@ -5650,7 +5650,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-28 13:26:00-05:00",
+    "last_checked_bar": "2026-12-28 14:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6164,7 +6164,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 13:26:00-05:00",
+    "last_checked_bar": "2026-12-28 14:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": []
@@ -6405,7 +6405,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-28 13:23:00-05:00",
+    "last_checked_bar": "2026-12-28 14:15:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-28-pre",
@@ -6813,7 +6813,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-28 13:26:00-05:00",
+    "last_checked_bar": "2026-12-28 14:16:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-pre",
       "hit": [
