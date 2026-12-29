@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798548160.8429778,
+    "last_insider_check": 1798551850.0711844,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798549104.80654,
+    "last_volume_at": 1798552163.5928378,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,12 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798547400.3581076
+    "last_movers_at": 1798551004.3710055
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144467989",
-      "t-whyisrocketlabcorporationrklbdown89sincelastearningsreport",
       "fh-144466668",
       "t-astspacemobilevsrocketlabwhichspacestockisreadytosoar",
       "fh-144467963",
@@ -4090,7 +4088,9 @@
       "fh-144934712",
       "t-muskstarlinkisnotmeantforoffensivemilitaryactionsthateasesth",
       "fh-144935964",
-      "t-6spacestocksrankedfrombesttoworstfor2027"
+      "t-6spacestocksrankedfrombesttoworstfor2027",
+      "fh-144939454",
+      "t-ifwallstreetisrightthisiswhererocketlabstockwillbeattheendof"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-29 07:54:00-05:00",
+    "last_checked_bar": "2026-12-29 08:47:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-28 14:56:00-05:00",
     "last_spike_at": 1798487858.1263666,
-    "last_checked_bar": "2026-12-29 07:41:05-05:00",
+    "last_checked_bar": "2026-12-29 08:46:38-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4215,16 +4215,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144624375",
-      "t-stockmarkettodaydowsinks500pointsonhotinflationbiotechnameva",
-      "fh-144625530",
-      "t-oraclethereboundisjustgettingstarted",
-      "fh-144626034",
-      "t-zacksinvestmentideasfeaturehighlightsspacexnvidiaanthropicne",
-      "fh-144625800",
-      "t-anthropicgetsaneliteclubseatthedaycoreweavelosesone",
-      "fh-144625695",
-      "t-oraclejumps11ascloudinfrastructurerevenuesurges146evenasthem",
       "fh-144626061",
       "t-coreweavestocksrise48afternewstreetstartscoveragewithbuy75ta",
       "fh-144625707",
@@ -4714,7 +4704,17 @@
       "fh-144929980",
       "t-theyneedthemoneyopenaisreportedq4misstestsamdsupto6gigawattd",
       "fh-144929964",
-      "t-thebullmarketlooksstrongbutanearningsshockcouldsendstockstum"
+      "t-thebullmarketlooksstrongbutanearningsshockcouldsendstockstum",
+      "fh-144933671",
+      "t-rentingoutchipstotakeadvantageoftheshortageendswhentheshorta",
+      "fh-144934419",
+      "t-coreweavecrwvwasremovedfromthenasdaq100index",
+      "fh-144938649",
+      "t-bullofthedayvertivvrt",
+      "fh-144939833",
+      "t-80upsideforcoreweavecantorfitzgeraldthinkssoandhereshow",
+      "fh-144939427",
+      "t-jensenhuangsfamilystillholds115billionofnvidiaaftera126milli"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-29 07:57:00-05:00",
+    "last_checked_bar": "2026-12-29 08:48:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4919,7 +4919,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 15:13:00-05:00",
     "last_spike_at": 1798488870.7788298,
-    "last_checked_bar": "2026-12-29 07:54:30-05:00",
+    "last_checked_bar": "2026-12-29 08:48:22-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5101,7 +5101,11 @@
       "fh-144889897",
       "t-lookingback2026business",
       "fh-144895714",
-      "t-whatoklooklosisotopesupplyplanmeansforshareholders"
+      "t-whatoklooklosisotopesupplyplanmeansforshareholders",
+      "fh-144939767",
+      "t-what4of2026shardesthitstockscanteachinvestorsheadinginto2027",
+      "fh-144940093",
+      "t-oklovsnnewhichnuclearstockoffersbetterprospects"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -5133,7 +5137,7 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-29 07:54:00-05:00",
+    "last_checked_bar": "2026-12-29 08:47:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5647,7 +5651,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-29 07:55:00-05:00",
+    "last_checked_bar": "2026-12-29 08:47:34-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -6161,7 +6165,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 16:04:00-05:00",
     "last_spike_at": 1798491949.3670015,
-    "last_checked_bar": "2026-12-29 07:56:00-05:00",
+    "last_checked_bar": "2026-12-29 08:48:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -6404,7 +6408,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-29 07:39:52-05:00",
+    "last_checked_bar": "2026-12-29 07:39:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-29-pre",
@@ -6819,12 +6823,14 @@
       "fh-144937971",
       "t-sp500topmoverstodayssessiongainersandlosers",
       "fh-144938648",
-      "t-companynewsfordec292026"
+      "t-companynewsfordec292026",
+      "fh-144939439",
+      "t-supermicrocomputershed38ofitsmarketcapin3monthsthiswallstree"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-29 07:57:19-05:00",
+    "last_checked_bar": "2026-12-29 08:47:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
