@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798520724.8242664,
+    "last_insider_check": 1798524339.4088688,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798521843.6666977,
+    "last_volume_at": 1798524877.6637745,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798520409.689287
+    "last_movers_at": 1798524004.114214
   },
   "t_c27c6260da38": {
     "news": [
@@ -5655,8 +5655,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144690065",
-      "t-lutnicktotoutaugmentedandenhancedexportcontrolsinopeningrema",
       "fh-144690006",
       "t-semiconductorstockscouldkeepbouncingbut2028visibilitylimited",
       "fh-144689924",
@@ -6154,7 +6152,9 @@
       "fh-144929952",
       "t-semiconductorstocksjusthadtheirwildestyearsincethedotcombust",
       "fh-144935852",
-      "t-tsmcreportedlyeyesupto10hikeinadvancedchippricessurchargefor"
+      "t-tsmcreportedlyeyesupto10hikeinadvancedchippricessurchargefor",
+      "fh-144936915",
+      "t-thetrumpeffect5thingsthepresidentsaidin2026thatmovedmarkets"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 16:04:00-05:00",
@@ -6395,7 +6395,9 @@
       "fh-144925556",
       "t-trumpbombscubawhythisisntiran",
       "fh-144927695",
-      "t-theusattackscubaletsseeifthisisthestartoftheiranwar20"
+      "t-theusattackscubaletsseeifthisisthestartoftheiranwar20",
+      "fh-144936802",
+      "t-aidatacentermaniablowsouttradedeficit"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
