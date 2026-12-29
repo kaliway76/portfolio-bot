@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798560940.016484,
+    "last_insider_check": 1798562794.182989,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798561264.131542,
+    "last_volume_at": 1798564317.562583,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,14 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798560003.0054517
+    "last_movers_at": 1798563603.5928128
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144467961",
-      "t-berenbergjustnamedrocketlabthebestplacedpublicplayonlaunchas",
-      "fh-144468655",
-      "t-rocketlabisdownmorethan60andstillisntcheapheresthepricewhere",
       "fh-144469881",
       "t-cathiewoodsarkinvestbuysamdrklbandmoreoffloadsnvdashares",
       "fh-144469859",
@@ -4090,7 +4086,11 @@
       "fh-144940782",
       "t-usstockmarkettodaysp500futuresedgelowerashigherratestightens",
       "fh-144941520",
-      "t-whatisgoingonwithrocketlabstockontuesday"
+      "t-whatisgoingonwithrocketlabstockontuesday",
+      "fh-144942139",
+      "t-jimcramerstrustboughtspacexthisweekcallingitsmallbuttobuildt",
+      "fh-144942292",
+      "t-rocketlabsrealriskisthepriceyoupay"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-29 11:20:00-05:00",
+    "last_checked_bar": "2026-12-29 12:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-28 14:56:00-05:00",
     "last_spike_at": 1798487858.1263666,
-    "last_checked_bar": "2026-12-29 11:20:00-05:00",
+    "last_checked_bar": "2026-12-29 12:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-29 11:20:00-05:00",
+    "last_checked_bar": "2026-12-29 12:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4919,7 +4919,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 09:36:00-05:00",
     "last_spike_at": 1798555050.443961,
-    "last_checked_bar": "2026-12-29 11:20:00-05:00",
+    "last_checked_bar": "2026-12-29 12:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5137,7 +5137,7 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-29 11:20:00-05:00",
+    "last_checked_bar": "2026-12-29 12:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5651,7 +5651,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-29 11:20:00-05:00",
+    "last_checked_bar": "2026-12-29 12:10:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -6165,7 +6165,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 16:04:00-05:00",
     "last_spike_at": 1798491949.3670015,
-    "last_checked_bar": "2026-12-29 11:20:00-05:00",
+    "last_checked_bar": "2026-12-29 12:11:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -6408,7 +6408,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-29 11:19:00-05:00",
+    "last_checked_bar": "2026-12-29 12:08:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-29-pre",
@@ -6832,7 +6832,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-29 11:20:00-05:00",
+    "last_checked_bar": "2026-12-29 12:11:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
