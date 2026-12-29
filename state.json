@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798575559.586484,
+    "last_insider_check": 1798579188.0970595,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798576448.426194,
+    "last_volume_at": 1798579464.4891682,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798576205.3345218
+    "last_movers_at": 1798578005.2789752
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,9 +4133,9 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-29 15:33:00-05:00",
+    "last_checked_bar": "2026-12-29 16:23:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-pre",
+      "key": "2026-12-29-post",
       "hit": []
     },
     "name": "Rocket",
@@ -4205,9 +4205,9 @@
     ],
     "last_spike_bar": "2026-12-29 13:38:00-05:00",
     "last_spike_at": 1798569548.496126,
-    "last_checked_bar": "2026-12-29 15:33:00-05:00",
+    "last_checked_bar": "2026-12-29 16:10:50-05:00",
     "ext_levels": {
-      "key": "2026-12-29-pre",
+      "key": "2026-12-29-post",
       "hit": []
     },
     "name": "UiPath",
@@ -4737,9 +4737,9 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-29 15:33:00-05:00",
+    "last_checked_bar": "2026-12-29 16:23:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-pre",
+      "key": "2026-12-29-post",
       "hit": []
     },
     "name": "CoreWeave",
@@ -4919,9 +4919,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-29 15:33:00-05:00",
+    "last_checked_bar": "2026-12-29 16:22:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-pre",
+      "key": "2026-12-29-post",
       "hit": []
     },
     "name": "Nuscale",
@@ -5137,9 +5137,9 @@
     ],
     "last_spike_bar": "2026-12-29 15:14:00-05:00",
     "last_spike_at": 1798575303.0461316,
-    "last_checked_bar": "2026-12-29 15:33:00-05:00",
+    "last_checked_bar": "2026-12-29 16:23:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-pre",
+      "key": "2026-12-29-post",
       "hit": []
     },
     "ext_move_at": 1797863444.8174183,
@@ -5651,9 +5651,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 14:32:00-05:00",
     "last_spike_at": 1798572815.726342,
-    "last_checked_bar": "2026-12-29 15:33:00-05:00",
+    "last_checked_bar": "2026-12-29 16:23:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-pre",
+      "key": "2026-12-29-post",
       "hit": []
     },
     "name": "Oracle",
@@ -6163,11 +6163,11 @@
       "t-whyintelcouldbethemostimportantamericancompanyifchinamoveson"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-28 16:04:00-05:00",
-    "last_spike_at": 1798491949.3670015,
-    "last_checked_bar": "2026-12-29 15:33:00-05:00",
+    "last_spike_bar": "2026-12-29 16:04:00-05:00",
+    "last_spike_at": 1798578337.5932896,
+    "last_checked_bar": "2026-12-29 16:23:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-pre",
+      "key": "2026-12-29-post",
       "hit": []
     },
     "name": "Intel",
@@ -6410,7 +6410,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-29 15:33:00-05:00",
+    "last_checked_bar": "2026-12-29 15:59:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-29-pre",
@@ -6836,9 +6836,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-29 15:33:00-05:00",
+    "last_checked_bar": "2026-12-29 16:23:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-pre",
+      "key": "2026-12-29-post",
       "hit": []
     },
     "ext_move_at": 1797541966.3772392,
