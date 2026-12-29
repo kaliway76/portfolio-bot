@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798503340.1898708,
+    "last_insider_check": 1798505168.4946299,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798503595.1929822,
+    "last_volume_at": 1798506650.0859308,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798502403.8289657
+    "last_movers_at": 1798506003.7467372
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-28 19:18:46-05:00",
+    "last_checked_bar": "2026-12-28 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-post",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-28 14:56:00-05:00",
     "last_spike_at": 1798487858.1263666,
-    "last_checked_bar": "2026-12-28 19:18:06-05:00",
+    "last_checked_bar": "2026-12-28 19:52:10-05:00",
     "ext_levels": {
       "key": "2026-12-28-post",
       "hit": []
@@ -4215,38 +4215,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144619401",
-      "t-applieddigitalstockdropsamidaifundingworriesanddelays",
-      "fh-144620352",
-      "t-coreweavesimmediatebankruptcyfearsmaybeoverblownstrategistsa",
-      "fh-144620776",
-      "t-googleandamazondontevenhavetogivemoneytonvidiasaysstackoverf",
-      "fh-144620775",
-      "t-masayoshisonsaicomputebethintsat112forcoreweavein2027",
-      "fh-144620774",
-      "t-coreweavejustborrowed43billionathalfitsjunkbondrate",
-      "fh-144621486",
-      "t-bigshortinvestorsteveeismanslamscoreweavesrazorthinmarginsde",
-      "fh-144623410",
-      "t-applieddigitalistherealwinnerofcoreweaves43billioninvestment",
-      "fh-144623409",
-      "t-demandcontinuestooutstripsupplysayscoreweavescfonvidiajustfl",
-      "fh-144623160",
-      "t-dellsinks11inaweekasnvidiaplanstoretainownershipofaisystemst",
-      "fh-140772140",
-      "t-goldmandowngradedblockupgradedwallstreetstopanalystcalls",
-      "fh-144623729",
-      "t-coreweavebackto40theneocloudbubblehasalreadypoppedratingdown",
-      "fh-144624193",
-      "t-oraclelovethebusinesshatethecustomer",
-      "fh-144624867",
-      "t-opinionneocloudsaregoingtodefaultnextyearperedelsoncoreweave",
-      "fh-144624490",
-      "t-5best10xstockstobuynow",
-      "fh-144624360",
-      "t-coreweavestockmypricetargetreflectsamajorgrowthopportunity",
-      "fh-144624549",
-      "t-coreweaverises5asoraclebeatandnewstreetbuyeasefundingfears",
       "fh-144624375",
       "t-stockmarkettodaydowsinks500pointsonhotinflationbiotechnameva",
       "fh-144625530",
@@ -4714,7 +4682,39 @@
       "fh-144927747",
       "t-coreweavethe16billionestimatethatisnotcalledcritical",
       "fh-144929224",
-      "t-nvidiawhat576gpuscouldrevealaboutthefutureoftheaicapexcycler"
+      "t-nvidiawhat576gpuscouldrevealaboutthefutureoftheaicapexcycler",
+      "fh-144928069",
+      "t-theaiselloffmayhavegonetoofar3stockstobuyand2toavoidfor2027",
+      "fh-144921480",
+      "t-michaelburryisgettingclosetoshortinganthropicwhyantstocksroc",
+      "fh-144918341",
+      "t-crwvnbisorclopenaisuppliersplungepremarketasailabreportedlym",
+      "fh-144927422",
+      "t-irenbuildsonmanagedaiservicescanitscalefurther",
+      "fh-144925670",
+      "t-microsoftceosatyanadellajustdeliveredawarningontheaispending",
+      "fh-144925718",
+      "t-whatsthebestcaseforcoreweavestock",
+      "fh-144931552",
+      "t-coreweavesinterestbillissettotop1billionaquarterassharesfall",
+      "fh-144927117",
+      "t-nebiusandcoreweavefall4asopenaireportedlymissesitsinternalfo",
+      "fh-144931550",
+      "t-wallstreetexpectscoreweavestocktojump58bytheendof2027canitre",
+      "fh-144927948",
+      "t-rightitwouldbeashortanditisgettingclosesaysmichaelburryabout",
+      "fh-144930668",
+      "t-coreweavestockbankruptcyriskorthenextexplosiveshortsqueeze",
+      "fh-144929071",
+      "t-badnewsfororacleopenaimustgopublicnextyearanditreportedlyjus",
+      "fh-144928979",
+      "t-nvidiaamdandmicronstocksleadschipselloffasusexportcurbsloom",
+      "fh-144928983",
+      "t-moneyisthenewbottlenecksemianalysisseesanaicloudshakeoutin20",
+      "fh-144929980",
+      "t-theyneedthemoneyopenaisreportedq4misstestsamdsupto6gigawattd",
+      "fh-144929964",
+      "t-thebullmarketlooksstrongbutanearningsshockcouldsendstockstum"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 19:18:00-05:00",
+    "last_checked_bar": "2026-12-28 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-post",
       "hit": []
@@ -4915,7 +4915,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 15:13:00-05:00",
     "last_spike_at": 1798488870.7788298,
-    "last_checked_bar": "2026-12-28 19:18:09-05:00",
+    "last_checked_bar": "2026-12-28 19:56:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-post",
       "hit": []
@@ -5129,7 +5129,7 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-28 19:17:35-05:00",
+    "last_checked_bar": "2026-12-28 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-post",
       "hit": []
@@ -5643,7 +5643,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-28 19:17:25-05:00",
+    "last_checked_bar": "2026-12-28 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-post",
       "hit": []
@@ -6157,7 +6157,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 16:04:00-05:00",
     "last_spike_at": 1798491949.3670015,
-    "last_checked_bar": "2026-12-28 19:18:00-05:00",
+    "last_checked_bar": "2026-12-28 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-post",
       "hit": []
@@ -6398,7 +6398,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-28 16:57:00-05:00",
+    "last_checked_bar": "2026-12-28 19:38:11-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-28-post",
@@ -6808,7 +6808,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-28 19:17:00-05:00",
+    "last_checked_bar": "2026-12-28 19:55:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-post",
       "hit": []
