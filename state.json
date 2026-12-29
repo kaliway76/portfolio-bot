@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798553655.7503164,
+    "last_insider_check": 1798557304.3040564,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798555177.495108,
+    "last_volume_at": 1798558248.7098255,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,12 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798554600.891792
+    "last_movers_at": 1798558200.146092
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144467962",
-      "t-rocketlabohbnamedberenbergstopspacepicksfor2027amidtightenin",
       "fh-144467961",
       "t-berenbergjustnamedrocketlabthebestplacedpublicplayonlaunchas",
       "fh-144468655",
@@ -4090,7 +4088,9 @@
       "fh-144940244",
       "t-canrklbsiridiumacquisitiontransformitssatelliteservices",
       "fh-144940782",
-      "t-usstockmarkettodaysp500futuresedgelowerashigherratestightens"
+      "t-usstockmarkettodaysp500futuresedgelowerashigherratestightens",
+      "fh-144941520",
+      "t-whatisgoingonwithrocketlabstockontuesday"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-29 09:38:00-05:00",
+    "last_checked_bar": "2026-12-29 10:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-28 14:56:00-05:00",
     "last_spike_at": 1798487858.1263666,
-    "last_checked_bar": "2026-12-29 09:38:00-05:00",
+    "last_checked_bar": "2026-12-29 10:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-29 09:38:00-05:00",
+    "last_checked_bar": "2026-12-29 10:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4919,7 +4919,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 09:36:00-05:00",
     "last_spike_at": 1798555050.443961,
-    "last_checked_bar": "2026-12-29 09:38:00-05:00",
+    "last_checked_bar": "2026-12-29 10:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5137,7 +5137,7 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-29 09:38:00-05:00",
+    "last_checked_bar": "2026-12-29 10:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5147,8 +5147,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144745181",
-      "t-microsoftisntwaitinguntil2029forquantumsafeencryptionspeedsu",
       "fh-144745179",
       "t-anthropicmicronoracleandmore5stocksinvestorscouldntstopbuzzi",
       "fh-144745483",
@@ -5646,12 +5644,14 @@
       "fh-144941136",
       "t-cerebrasstockslides8asopenaiworrieschinachipcurbsweigh",
       "fh-144941078",
-      "t-whyisoraclestockfallingmonday"
+      "t-whyisoraclestockfallingmonday",
+      "fh-144941431",
+      "t-quicksparkoraclestockheadsforfifthstraightquarterlydroplonge"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-29 09:38:00-05:00",
+    "last_checked_bar": "2026-12-29 10:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5661,14 +5661,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144692218",
-      "t-lutnickmakesopeningstatementbeforesenatebankingcommittee",
-      "fh-144692481",
-      "t-usarareearthstandstogetover32billioninfederalspendinglutnick",
-      "fh-144693403",
-      "t-secretarylutnickdeliversopeningremarkstothesenatebankingcomm",
-      "fh-144693793",
-      "t-muskdisputesspacexchipreportasbroadcomsays5customersdrivehal",
       "fh-144693861",
       "t-intelclimbs6onanikkeireportofatoraychippackagingdealdespitew",
       "fh-144693752",
@@ -6160,12 +6152,20 @@
       "fh-144940443",
       "t-waitingonnvidiapaidoffonlyhalfthetime",
       "fh-144940541",
-      "t-warningforintelholders2027estimatesareprobablytoohighperdann"
+      "t-warningforintelholders2027estimatesareprobablytoohighperdann",
+      "fh-144941401",
+      "t-repkevinherntrimsintelholdingsagainsellingupto50000",
+      "fh-144941400",
+      "t-alibabastockfallsastrumpclearspathforchipcurbs",
+      "fh-144941397",
+      "t-whatsgoingonwithintelstocktuesday",
+      "fh-144941761",
+      "t-tsmccriticalaichipmakerabargainafterirrationalselloff"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 16:04:00-05:00",
     "last_spike_at": 1798491949.3670015,
-    "last_checked_bar": "2026-12-29 09:38:00-05:00",
+    "last_checked_bar": "2026-12-29 10:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -6408,7 +6408,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-29 09:38:00-05:00",
+    "last_checked_bar": "2026-12-29 10:28:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-29-pre",
@@ -6830,7 +6830,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-29 09:38:00-05:00",
+    "last_checked_bar": "2026-12-29 10:29:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
