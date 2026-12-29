@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798562794.182989,
+    "last_insider_check": 1798566424.0481167,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798564317.562583,
+    "last_volume_at": 1798567321.0339904,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798563603.5928128
+    "last_movers_at": 1798567203.9412172
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-29 12:10:00-05:00",
+    "last_checked_bar": "2026-12-29 13:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-28 14:56:00-05:00",
     "last_spike_at": 1798487858.1263666,
-    "last_checked_bar": "2026-12-29 12:10:00-05:00",
+    "last_checked_bar": "2026-12-29 13:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-29 12:10:00-05:00",
+    "last_checked_bar": "2026-12-29 13:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4919,7 +4919,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 09:36:00-05:00",
     "last_spike_at": 1798555050.443961,
-    "last_checked_bar": "2026-12-29 12:10:00-05:00",
+    "last_checked_bar": "2026-12-29 13:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5137,7 +5137,7 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-29 12:10:00-05:00",
+    "last_checked_bar": "2026-12-29 13:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5651,7 +5651,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-29 12:10:00-05:00",
+    "last_checked_bar": "2026-12-29 13:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5661,8 +5661,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144694973",
-      "t-takeawaysfromlutnicktestimonyeconomicwarningsignsonwallstree",
       "fh-144696236",
       "t-wellsfargoslasheschipstocktargetswallstreetislookingbeyondth",
       "fh-144696328",
@@ -6160,12 +6158,14 @@
       "fh-144942065",
       "t-jimcramerrobotsuseahugeamountofcpusnotgpusisamdtheroboticswi",
       "fh-144942073",
-      "t-alibabaisdown54fromitsjanuaryhighwhatwillittaketogetbackto18"
+      "t-alibabaisdown54fromitsjanuaryhighwhatwillittaketogetbackto18",
+      "fh-144942898",
+      "t-marketsshrugoffusstrikeoncuba"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 16:04:00-05:00",
     "last_spike_at": 1798491949.3670015,
-    "last_checked_bar": "2026-12-29 12:11:00-05:00",
+    "last_checked_bar": "2026-12-29 13:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -6403,12 +6403,14 @@
       "fh-144927695",
       "t-theusattackscubaletsseeifthisisthestartoftheiranwar20",
       "fh-144936802",
-      "t-aidatacentermaniablowsouttradedeficit"
+      "t-aidatacentermaniablowsouttradedeficit",
+      "fh-144942883",
+      "t-thestockmarketfacesasteepdeclinein2027asthefedfightsinflatio"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-29 12:08:00-05:00",
+    "last_checked_bar": "2026-12-29 13:01:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-29-pre",
@@ -6832,7 +6834,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-29 12:11:00-05:00",
+    "last_checked_bar": "2026-12-29 13:01:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
