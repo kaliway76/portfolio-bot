@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798566424.0481167,
+    "last_insider_check": 1798570055.000584,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798567321.0339904,
+    "last_volume_at": 1798570369.5831437,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798567203.9412172
+    "last_movers_at": 1798569003.7968397
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-29 13:01:00-05:00",
+    "last_checked_bar": "2026-12-29 13:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4203,9 +4203,9 @@
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
-    "last_spike_bar": "2026-12-28 14:56:00-05:00",
-    "last_spike_at": 1798487858.1263666,
-    "last_checked_bar": "2026-12-29 13:01:00-05:00",
+    "last_spike_bar": "2026-12-29 13:38:00-05:00",
+    "last_spike_at": 1798569548.496126,
+    "last_checked_bar": "2026-12-29 13:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-29 13:01:00-05:00",
+    "last_checked_bar": "2026-12-29 13:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4917,9 +4917,9 @@
       "t-3keytakeawaysinvestorsshouldknowaboutnuscalepowerstock"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-29 09:36:00-05:00",
-    "last_spike_at": 1798555050.443961,
-    "last_checked_bar": "2026-12-29 13:01:00-05:00",
+    "last_spike_bar": "2026-12-29 13:17:00-05:00",
+    "last_spike_at": 1798568292.6579807,
+    "last_checked_bar": "2026-12-29 13:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5137,7 +5137,7 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-29 13:01:00-05:00",
+    "last_checked_bar": "2026-12-29 13:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5147,10 +5147,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144746150",
-      "t-4idealsaferdividogsleadbarronspixpackof2627",
-      "fh-144746314",
-      "t-thepentagonreportedlywantsa50billioncomputeinfusionamazonmic",
       "fh-144746738",
       "t-jimcramersguidetoinvestingwhyangerisoneofaninvestorsworstene",
       "fh-144746874",
@@ -5646,12 +5642,16 @@
       "fh-144942058",
       "t-openaicouldown77billionofamdforalmostnothing",
       "fh-144942230",
-      "t-oraclestockis3daysfromitslongestrunoflosingquarterssincethe1"
+      "t-oraclestockis3daysfromitslongestrunoflosingquarterssincethe1",
+      "fh-144943222",
+      "t-openaiisreportedlymissingitstargetsandcoreweavestockshrugged",
+      "fh-144943191",
+      "t-salesforceisdownroughly40thisyearbuthasraiseditsdividendtwic"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-29 13:01:00-05:00",
+    "last_checked_bar": "2026-12-29 13:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5661,12 +5661,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144696236",
-      "t-wellsfargoslasheschipstocktargetswallstreetislookingbeyondth",
-      "fh-144696328",
-      "t-intelintcstockcouldbe33undervalueddespiteexporteasingtalk",
-      "fh-144696327",
-      "t-intelpicksbechtelforepcroleon20barizonasemiconductorfabproje",
       "fh-144696911",
       "t-mostactivesp500stockstodaynvdasndkandintcleadvolume",
       "fh-144697238",
@@ -6160,12 +6154,18 @@
       "fh-144942073",
       "t-alibabaisdown54fromitsjanuaryhighwhatwillittaketogetbackto18",
       "fh-144942898",
-      "t-marketsshrugoffusstrikeoncuba"
+      "t-marketsshrugoffusstrikeoncuba",
+      "fh-144938823",
+      "t-worldsharesadvancedespitelossesinustechnologystocksafterstri",
+      "fh-144943299",
+      "t-nasdaqfuturesslipasrisingbondyieldsweighonchipstocks",
+      "fh-144943298",
+      "t-whyintelcouldbethemostimportantamericancompanyifchinamoveson"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 16:04:00-05:00",
     "last_spike_at": 1798491949.3670015,
-    "last_checked_bar": "2026-12-29 13:01:00-05:00",
+    "last_checked_bar": "2026-12-29 13:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -6410,7 +6410,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-29 13:01:00-05:00",
+    "last_checked_bar": "2026-12-29 13:51:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-29-pre",
@@ -6829,12 +6829,14 @@
       "fh-144939439",
       "t-supermicrocomputershed38ofitsmarketcapin3monthsthiswallstree",
       "fh-144942467",
-      "t-supermicrossalesjumped298itsstockisstilldown137in2026"
+      "t-supermicrossalesjumped298itsstockisstilldown137in2026",
+      "fh-144943305",
+      "t-whatwouldmakesupermicrostockabuy"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-24 12:46:00-05:00",
-    "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-29 13:01:00-05:00",
+    "last_spike_bar": "2026-12-29 13:37:00-05:00",
+    "last_spike_at": 1798569487.2883778,
+    "last_checked_bar": "2026-12-29 13:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
