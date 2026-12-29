@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798533526.5129154,
+    "last_insider_check": 1798535334.8054948,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798533963.7733686,
+    "last_volume_at": 1798536957.772444,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798533003.9614174
+    "last_movers_at": 1798536604.8267133
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,9 +4133,9 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-28 19:59:00-05:00",
+    "last_checked_bar": "2026-12-29 04:32:00-05:00",
     "ext_levels": {
-      "key": "2026-12-28-post",
+      "key": "2026-12-29-pre",
       "hit": []
     },
     "name": "Rocket",
@@ -4737,9 +4737,9 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-28 19:59:00-05:00",
+    "last_checked_bar": "2026-12-29 04:34:00-05:00",
     "ext_levels": {
-      "key": "2026-12-28-post",
+      "key": "2026-12-29-pre",
       "hit": []
     },
     "name": "CoreWeave",
@@ -4917,9 +4917,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 15:13:00-05:00",
     "last_spike_at": 1798488870.7788298,
-    "last_checked_bar": "2026-12-28 19:56:00-05:00",
+    "last_checked_bar": "2026-12-29 04:33:53-05:00",
     "ext_levels": {
-      "key": "2026-12-28-post",
+      "key": "2026-12-29-pre",
       "hit": []
     },
     "name": "Nuscale",
@@ -5131,9 +5131,9 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-28 19:59:00-05:00",
+    "last_checked_bar": "2026-12-29 04:18:00-05:00",
     "ext_levels": {
-      "key": "2026-12-28-post",
+      "key": "2026-12-29-pre",
       "hit": []
     },
     "ext_move_at": 1797863444.8174183,
@@ -5141,10 +5141,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144734991",
-      "t-rentinggpusnowmeanspayingasmuchas40or50upfrontthatsbadnewsfo",
-      "fh-144734945",
-      "t-thismarketbounceisforrealactaccordingly",
       "fh-144734988",
       "t-3trendingstocksanalystsarewatchingtodaydecember18",
       "fh-144734875",
@@ -5640,14 +5636,18 @@
       "fh-144929980",
       "t-theyneedthemoneyopenaisreportedq4misstestsamdsupto6gigawattd",
       "fh-144937638",
-      "t-cubesmartjusthikeditsdividendbyunder2ifyoubuycubestockprepar"
+      "t-cubesmartjusthikeditsdividendbyunder2ifyoubuycubestockprepar",
+      "fh-144937964",
+      "t-sp500gapdownmoversintodayssessionmrnanclhcoinleaddeclines",
+      "fh-144937966",
+      "t-sp500topmoversfordec28dollartreeandhersheyleadgainersmoderna"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-28 19:59:00-05:00",
+    "last_checked_bar": "2026-12-29 04:20:00-05:00",
     "ext_levels": {
-      "key": "2026-12-28-post",
+      "key": "2026-12-29-pre",
       "hit": []
     },
     "name": "Oracle",
@@ -5655,8 +5655,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144690006",
-      "t-semiconductorstockscouldkeepbouncingbut2028visibilitylimited",
       "fh-144689924",
       "t-muskdisputesspacexchipreportasbroadcomstop5customersdrivehal",
       "fh-144689881",
@@ -6154,14 +6152,16 @@
       "fh-144935852",
       "t-tsmcreportedlyeyesupto10hikeinadvancedchippricessurchargefor",
       "fh-144936915",
-      "t-thetrumpeffect5thingsthepresidentsaidin2026thatmovedmarkets"
+      "t-thetrumpeffect5thingsthepresidentsaidin2026thatmovedmarkets",
+      "fh-144937969",
+      "t-mostactivesp500stocksnvidialeadstodayssessionvolume"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 16:04:00-05:00",
     "last_spike_at": 1798491949.3670015,
-    "last_checked_bar": "2026-12-28 19:59:00-05:00",
+    "last_checked_bar": "2026-12-29 04:34:00-05:00",
     "ext_levels": {
-      "key": "2026-12-28-post",
+      "key": "2026-12-29-pre",
       "hit": []
     },
     "name": "Intel",
@@ -6807,14 +6807,22 @@
       "fh-144928129",
       "t-supermicrofalls4astrumpletschipbillbecomelawbadanddangerous",
       "fh-144930120",
-      "t-updateusequitiesfallonchinachipexportcurbscubastrike"
+      "t-updateusequitiesfallonchinachipexportcurbscubastrike",
+      "fh-144937964",
+      "t-sp500gapdownmoversintodayssessionmrnanclhcoinleaddeclines",
+      "fh-144937966",
+      "t-sp500topmoversfordec28dollartreeandhersheyleadgainersmoderna",
+      "fh-144937969",
+      "t-mostactivesp500stocksnvidialeadstodayssessionvolume",
+      "fh-144937971",
+      "t-sp500topmoverstodayssessiongainersandlosers"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-28 19:55:00-05:00",
+    "last_checked_bar": "2026-12-29 04:31:00-05:00",
     "ext_levels": {
-      "key": "2026-12-28-post",
+      "key": "2026-12-29-pre",
       "hit": []
     },
     "ext_move_at": 1797541966.3772392,
