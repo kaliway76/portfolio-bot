@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798544514.0480452,
+    "last_insider_check": 1798548160.8429778,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798546088.6658442,
+    "last_volume_at": 1798549104.80654,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798545603.8332577
+    "last_movers_at": 1798547400.3581076
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-29 07:06:05-05:00",
+    "last_checked_bar": "2026-12-29 07:54:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-28 14:56:00-05:00",
     "last_spike_at": 1798487858.1263666,
-    "last_checked_bar": "2026-12-29 06:41:00-05:00",
+    "last_checked_bar": "2026-12-29 07:41:05-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-29 07:06:00-05:00",
+    "last_checked_bar": "2026-12-29 07:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -4912,12 +4912,14 @@
       "fh-144899693",
       "t-forgetnuscalebwxtechnologiesisthesmarternuclearstocktobuyfor",
       "fh-144929963",
-      "t-isthereafuturefornuscalepowersmrafterlosingromania"
+      "t-isthereafuturefornuscalepowersmrafterlosingromania",
+      "fh-144938997",
+      "t-3keytakeawaysinvestorsshouldknowaboutnuscalepowerstock"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 15:13:00-05:00",
     "last_spike_at": 1798488870.7788298,
-    "last_checked_bar": "2026-12-29 07:05:00-05:00",
+    "last_checked_bar": "2026-12-29 07:54:30-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5131,7 +5133,7 @@
     ],
     "last_spike_bar": "2026-12-28 11:39:00-05:00",
     "last_spike_at": 1798476056.8366776,
-    "last_checked_bar": "2026-12-29 07:02:59-05:00",
+    "last_checked_bar": "2026-12-29 07:54:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -5141,10 +5143,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144734988",
-      "t-3trendingstocksanalystsarewatchingtodaydecember18",
-      "fh-144734875",
-      "t-appleand4morestocksgetanalystattention",
       "fh-144740846",
       "t-oraclestockisdownnearly40in2026butthisanalystsaysitisatopbuy",
       "fh-144742305",
@@ -5640,12 +5638,16 @@
       "fh-144937964",
       "t-sp500gapdownmoversintodayssessionmrnanclhcoinleaddeclines",
       "fh-144937966",
-      "t-sp500topmoversfordec28dollartreeandhersheyleadgainersmoderna"
+      "t-sp500topmoversfordec28dollartreeandhersheyleadgainersmoderna",
+      "fh-144938752",
+      "t-michaelburrywarnedoraclecouldfailifopenaididsamaltmansopenai",
+      "fh-144938634",
+      "t-whysalesforcestocksworstmaynotbeover"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
     "last_spike_at": 1798476307.9700673,
-    "last_checked_bar": "2026-12-29 07:05:00-05:00",
+    "last_checked_bar": "2026-12-29 07:55:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -6159,7 +6161,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 16:04:00-05:00",
     "last_spike_at": 1798491949.3670015,
-    "last_checked_bar": "2026-12-29 07:07:00-05:00",
+    "last_checked_bar": "2026-12-29 07:56:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
@@ -6402,7 +6404,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-28 19:59:00-05:00",
+    "last_checked_bar": "2026-12-29 07:39:52-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-29-pre",
@@ -6815,12 +6817,14 @@
       "fh-144937969",
       "t-mostactivesp500stocksnvidialeadstodayssessionvolume",
       "fh-144937971",
-      "t-sp500topmoverstodayssessiongainersandlosers"
+      "t-sp500topmoverstodayssessiongainersandlosers",
+      "fh-144938648",
+      "t-companynewsfordec292026"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-24 12:46:00-05:00",
     "last_spike_at": 1798134472.0585997,
-    "last_checked_bar": "2026-12-29 07:06:40-05:00",
+    "last_checked_bar": "2026-12-29 07:57:19-05:00",
     "ext_levels": {
       "key": "2026-12-29-pre",
       "hit": []
