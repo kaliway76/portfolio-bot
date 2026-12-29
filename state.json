@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798515261.671531,
+    "last_insider_check": 1798517065.6206946,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798515769.127109,
+    "last_volume_at": 1798518793.864885,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,12 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798515002.1486216
+    "last_movers_at": 1798518603.7838466
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144466690",
-      "t-rocketlabrklbwinsnasaspacecraftcontractforallelectricphotond",
       "fh-144467989",
       "t-whyisrocketlabcorporationrklbdown89sincelastearningsreport",
       "fh-144466668",
@@ -4090,7 +4088,9 @@
       "fh-144934998",
       "t-muskstarshipwillliftrivalsentireyearofpayloadinadaywithin3or",
       "fh-144934712",
-      "t-muskstarlinkisnotmeantforoffensivemilitaryactionsthateasesth"
+      "t-muskstarlinkisnotmeantforoffensivemilitaryactionsthateasesth",
+      "fh-144935964",
+      "t-6spacestocksrankedfrombesttoworstfor2027"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -5655,8 +5655,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144690020",
-      "t-intelisup45in2026but62belowitsjunehightimetobuybeforejanuary",
       "fh-144690065",
       "t-lutnicktotoutaugmentedandenhancedexportcontrolsinopeningrema",
       "fh-144690006",
@@ -6154,7 +6152,9 @@
       "fh-144930042",
       "t-intelsdatacentersalesjumped78butitsforecastpointslower",
       "fh-144929952",
-      "t-semiconductorstocksjusthadtheirwildestyearsincethedotcombust"
+      "t-semiconductorstocksjusthadtheirwildestyearsincethedotcombust",
+      "fh-144935852",
+      "t-tsmcreportedlyeyesupto10hikeinadvancedchippricessurchargefor"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 16:04:00-05:00",
