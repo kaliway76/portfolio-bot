@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798505168.4946299,
+    "last_insider_check": 1798511584.6943898,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798506650.0859308,
+    "last_volume_at": 1798512721.4380305,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,16 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798506003.7467372
+    "last_movers_at": 1798511402.9395607
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144464325",
-      "t-thiscompanysbacklogcouldbethebiggestclueaboutitsfuture",
-      "fh-144466691",
-      "t-rocketlabsreboundistakingshapeandwashingtonjustaddedanotherc",
-      "fh-144466102",
-      "t-elonmuskmustwaituntiljunetosellspacexsharesbutteslas29billio",
       "fh-144466690",
       "t-rocketlabrklbwinsnasaspacecraftcontractforallelectricphotond",
       "fh-144467989",
@@ -4090,7 +4084,13 @@
       "fh-144929287",
       "t-rocketlabisnolongerjustarocketcompanythisishowmuchofitsreven",
       "fh-144929270",
-      "t-rocketlabisdown23thisyearevenafterwinningfccapprovalforits8b"
+      "t-rocketlabisdown23thisyearevenafterwinningfccapprovalforits8b",
+      "fh-144935014",
+      "t-rocketlabcompletedarecord26launchesin2026itsstockdidntgetthe",
+      "fh-144934998",
+      "t-muskstarshipwillliftrivalsentireyearofpayloadinadaywithin3or",
+      "fh-144934712",
+      "t-muskstarlinkisnotmeantforoffensivemilitaryactionsthateasesth"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-28 14:56:00-05:00",
     "last_spike_at": 1798487858.1263666,
-    "last_checked_bar": "2026-12-28 19:52:10-05:00",
+    "last_checked_bar": "2026-12-28 19:58:00-05:00",
     "ext_levels": {
       "key": "2026-12-28-post",
       "hit": []
@@ -4910,7 +4910,9 @@
       "fh-144887234",
       "t-leveragedetfslostnearlytheirentirevaluein2026whyaiquantumand",
       "fh-144899693",
-      "t-forgetnuscalebwxtechnologiesisthesmarternuclearstocktobuyfor"
+      "t-forgetnuscalebwxtechnologiesisthesmarternuclearstocktobuyfor",
+      "fh-144929963",
+      "t-isthereafuturefornuscalepowersmrafterlosingromania"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 15:13:00-05:00",
@@ -6398,7 +6400,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-28 19:38:11-05:00",
+    "last_checked_bar": "2026-12-28 19:59:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-28-post",
