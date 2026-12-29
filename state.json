@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798529841.70659,
+    "last_insider_check": 1798533526.5129154,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798530914.412241,
+    "last_volume_at": 1798533963.7733686,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798529408.244641
+    "last_movers_at": 1798533003.9614174
   },
   "t_c27c6260da38": {
     "news": [
@@ -5141,8 +5141,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144694976",
-      "t-istheaiboomover",
       "fh-144734991",
       "t-rentinggpusnowmeanspayingasmuchas40or50upfrontthatsbadnewsfo",
       "fh-144734945",
@@ -5640,7 +5638,9 @@
       "fh-144929943",
       "t-applestockaaplapremiumbusinessworthapremiumprice",
       "fh-144929980",
-      "t-theyneedthemoneyopenaisreportedq4misstestsamdsupto6gigawattd"
+      "t-theyneedthemoneyopenaisreportedq4misstestsamdsupto6gigawattd",
+      "fh-144937638",
+      "t-cubesmartjusthikeditsdividendbyunder2ifyoubuycubestockprepar"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-28 11:44:00-05:00",
