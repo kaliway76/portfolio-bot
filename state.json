@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798606498.109805,
+    "last_insider_check": 1798611717.5800068,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798606747.2983062,
+    "last_volume_at": 1798612860.8571956,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798606808.7777157
+    "last_movers_at": 1798612203.0469122
   },
   "t_c27c6260da38": {
     "news": [
@@ -5155,10 +5155,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144769263",
-      "t-hyperscalerspendingcouldreach33ofgdpin2027whatdoaistockinves",
-      "fh-144768887",
-      "t-a160yearoldparadoxbehindtheaiboommaybebreakingchartoftheday",
       "fh-144769669",
       "t-oraclesjupiterpipelineisthreemonthslatebloomenergyhasupto245",
       "fh-144770770",
@@ -5654,7 +5650,11 @@
       "fh-144950876",
       "t-metastockoracleandalphabetoffernewwaystoplayaibeyondnvidia",
       "fh-144950875",
-      "t-oracleseekstoborrowupto16blntobuyopenaischipstheinformation"
+      "t-oracleseekstoborrowupto16blntobuyopenaischipstheinformation",
+      "fh-144951242",
+      "t-asiastocksmixedasaiconcernsweighonchipmakersfedminuteseyed",
+      "fh-144952178",
+      "t-oraclereportedlyseeks16bloantobuyopenaisaichipsaftersayingno"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 14:32:00-05:00",
