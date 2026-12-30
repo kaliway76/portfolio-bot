@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798652109.65245,
+    "last_insider_check": 1798653920.3991113,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798652297.1523852,
+    "last_volume_at": 1798655343.0893703,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798651802.0465827
+    "last_movers_at": 1798653615.5303087
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-30 12:37:00-05:00",
+    "last_checked_bar": "2026-12-30 13:28:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4203,9 +4203,9 @@
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
-    "last_spike_bar": "2026-12-29 13:38:00-05:00",
-    "last_spike_at": 1798569548.496126,
-    "last_checked_bar": "2026-12-30 12:37:00-05:00",
+    "last_spike_bar": "2026-12-30 13:13:00-05:00",
+    "last_spike_at": 1798654480.435557,
+    "last_checked_bar": "2026-12-30 13:28:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-30 12:37:00-05:00",
+    "last_checked_bar": "2026-12-30 13:28:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4925,7 +4925,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-30 12:37:00-05:00",
+    "last_checked_bar": "2026-12-30 13:28:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5145,7 +5145,7 @@
     ],
     "last_spike_bar": "2026-12-29 15:14:00-05:00",
     "last_spike_at": 1798575303.0461316,
-    "last_checked_bar": "2026-12-30 12:37:00-05:00",
+    "last_checked_bar": "2026-12-30 13:28:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5155,28 +5155,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144783609",
-      "t-oraclecoceosays500peoplecouldrunitscloudbusiness93fewerthano",
-      "fh-144783792",
-      "t-oracle15xisagift",
-      "fh-144784380",
-      "t-michaelburrysaysoraclecouldfailifopenaifalters",
-      "fh-144784821",
-      "t-forgetmicrosoftcloudflarehasmoretolosefromopenaistougherlend",
-      "fh-144783749",
-      "t-sailannouncesexpansionofleadershipandmembershipwiththreelead",
-      "fh-144784999",
-      "t-oracles70billionaispendingplanfacesanewtest",
-      "fh-144784816",
-      "t-broadcomstockwaversafterreportrevealsdeeperfinancialtiestoop",
-      "fh-144785002",
-      "t-openaismomentumisdistinctlynegativeafterlosingno1toanthropic",
-      "fh-144785009",
-      "t-michaelburrysayshesgettingclosetoshortinganthropicaftera27we",
-      "fh-144784798",
-      "t-oraclestockrisesonaitradeoptimismusgovernmentdatainitiative",
-      "fh-144785008",
-      "t-whatwasquantinuumtellingyoubeforeitsstockran",
       "fh-144784763",
       "t-waystosurvivetheaitradein2027catalyststonvidiarally",
       "fh-144784794",
@@ -5654,12 +5632,34 @@
       "fh-144955948",
       "t-whydoesitkeepdoingbrokestuffedzitronaskswhyoraclenotopenaiis",
       "fh-144955897",
-      "t-morganstanleysaysoraclewouldcrackfirstifaispendingstopsourmo"
+      "t-morganstanleysaysoraclewouldcrackfirstifaispendingstopsourmo",
+      "fh-144956922",
+      "t-oraclelinesupto157billionfrombroadcomforopenaichipsreportsay",
+      "fh-144956794",
+      "t-wallstreetlooksforcluesonnextratehike",
+      "fh-144957147",
+      "t-broadcomagreedtolendupto157billionreportedlytooracletheloani",
+      "fh-144957288",
+      "t-whatoracledoubterssawbeforethedrop",
+      "fh-144957287",
+      "t-cangrowingdemandforaicomputingcapacitydriveoraclesorcllongte",
+      "fh-144957137",
+      "t-oraclestockfacesabiggeraitrapafter16billiondeal",
+      "fh-144957285",
+      "t-michaelburryhasbluntwarningfororaclestockinvestors",
+      "fh-144957153",
+      "t-topmiddaystoriesspacexcovertlyusedanthropicaimodelstotraingr",
+      "fh-144957152",
+      "t-whyoraclesnewchiploancouldpointsomeinvestorstoetfs",
+      "fh-144957121",
+      "t-broadcomoraclechipfinancingdealmayaddpressureonnvidiawedbush",
+      "fh-144957115",
+      "t-oracleisdown399in2026aftera244billioncashburnbuythediporwait"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 10:39:00-05:00",
     "last_spike_at": 1798645253.6180532,
-    "last_checked_bar": "2026-12-30 12:37:00-05:00",
+    "last_checked_bar": "2026-12-30 13:28:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5669,10 +5669,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-139938650",
-      "t-imfcutsglobalgrowthforecastcitingbrexitblowback",
-      "fh-144728341",
-      "t-chipstocksadd900billioninadaynvidiaalonejustgainedanentirein",
       "fh-144728358",
       "t-nvidiaismakingaicloudproviderspolicetheircustomerscustomerdo",
       "fh-144727726",
@@ -6168,12 +6164,16 @@
       "fh-144954978",
       "t-shouldyoubeworriedaboutmicronstocknow",
       "fh-144955978",
-      "t-amdhasripped121inayearisittoolatetobuy"
+      "t-amdhasripped121inayearisittoolatetobuy",
+      "fh-144957264",
+      "t-stockmarkettodaymajorindexesgiveupearlygainsastradersawaitfe",
+      "fh-144957118",
+      "t-intelistrappedat57withchinaorderspilingupwhy2027breakstheloc"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 16:04:00-05:00",
     "last_spike_at": 1798578337.5932896,
-    "last_checked_bar": "2026-12-30 12:37:00-05:00",
+    "last_checked_bar": "2026-12-30 13:28:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -6419,12 +6419,14 @@
       "fh-144955532",
       "t-2027outlookthebullmarketturns5ondisinflationandafedpivot",
       "fh-144955840",
-      "t-chartofthedaywhatthistoppickchartsaysaboutmarkets"
+      "t-chartofthedaywhatthistoppickchartsaysaboutmarkets",
+      "fh-144957079",
+      "t-chicagopmiexpandsforfourthconsecutivemonth"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 09:36:00-05:00",
     "last_spike_at": 1798641441.2205281,
-    "last_checked_bar": "2026-12-30 12:36:00-05:00",
+    "last_checked_bar": "2026-12-30 13:27:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-30-pre",
@@ -6864,7 +6866,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-30 12:37:00-05:00",
+    "last_checked_bar": "2026-12-30 13:28:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
