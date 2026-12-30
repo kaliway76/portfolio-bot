@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798624564.2392466,
+    "last_insider_check": 1798626367.217555,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798625009.9881978,
+    "last_volume_at": 1798628053.3117468,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798624801.119732
+    "last_movers_at": 1798626600.4379015
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-30 05:02:06-05:00",
+    "last_checked_bar": "2026-12-30 05:41:59-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-29 13:38:00-05:00",
     "last_spike_at": 1798569548.496126,
-    "last_checked_bar": "2026-12-30 05:02:20-05:00",
+    "last_checked_bar": "2026-12-30 05:09:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-30 05:02:00-05:00",
+    "last_checked_bar": "2026-12-30 05:46:22-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4925,7 +4925,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-30 04:59:33-05:00",
+    "last_checked_bar": "2026-12-30 05:51:47-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5145,7 +5145,7 @@
     ],
     "last_spike_bar": "2026-12-29 15:14:00-05:00",
     "last_spike_at": 1798575303.0461316,
-    "last_checked_bar": "2026-12-29 19:59:00-05:00",
+    "last_checked_bar": "2026-12-30 05:36:30-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5155,8 +5155,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144769669",
-      "t-oraclesjupiterpipelineisthreemonthslatebloomenergyhasupto245",
       "fh-144770770",
       "t-oraclebuyfullyfundeddisbelief",
       "fh-144771734",
@@ -5654,12 +5652,14 @@
       "fh-144951242",
       "t-asiastocksmixedasaiconcernsweighonchipmakersfedminuteseyed",
       "fh-144952178",
-      "t-oraclereportedlyseeks16bloantobuyopenaisaichipsaftersayingno"
+      "t-oraclereportedlyseeks16bloantobuyopenaisaichipsaftersayingno",
+      "fh-144953663",
+      "t-fedminutesaifinancingandcyberattackswhatsmovingmarkets"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 14:32:00-05:00",
     "last_spike_at": 1798572815.726342,
-    "last_checked_bar": "2026-12-30 04:55:05-05:00",
+    "last_checked_bar": "2026-12-30 05:45:03-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5669,10 +5669,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144705366",
-      "t-cgclandraninauguratesagenticailabincollaborationwithintelind",
-      "fh-144709166",
-      "t-chipstocksenterbullmarketcrdolscccohrmrvlleadyearendrebound",
       "fh-144721095",
       "t-wellsfargojustcutitsinteltargetfrom80to50",
       "fh-144716918",
@@ -6168,12 +6164,16 @@
       "fh-144952969",
       "t-anauthorsviewof2027investing",
       "fh-144953386",
-      "t-mostactivesp500stocksfallondecember29nvidialeadsvolume"
+      "t-mostactivesp500stocksfallondecember29nvidialeadsvolume",
+      "fh-144953653",
+      "t-nvdaintcmufaceemboldenedchinain2027huaweitoutsrecord150bsale",
+      "fh-144953691",
+      "t-shouldyoubuyintelstockbeforejan28"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 16:04:00-05:00",
     "last_spike_at": 1798578337.5932896,
-    "last_checked_bar": "2026-12-30 05:02:00-05:00",
+    "last_checked_bar": "2026-12-30 05:53:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -6850,7 +6850,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-30 05:02:00-05:00",
+    "last_checked_bar": "2026-12-30 05:08:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
