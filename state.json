@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798617225.762493,
+    "last_insider_check": 1798620894.5358813,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798618941.0296743,
+    "last_volume_at": 1798621929.483049,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798617604.0766082
+    "last_movers_at": 1798621200.9697804
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,9 +4133,9 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-29 19:57:00-05:00",
+    "last_checked_bar": "2026-12-30 04:11:09-05:00",
     "ext_levels": {
-      "key": "2026-12-29-post",
+      "key": "2026-12-30-pre",
       "hit": []
     },
     "name": "Rocket",
@@ -4737,9 +4737,9 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-29 19:59:00-05:00",
+    "last_checked_bar": "2026-12-30 04:10:31-05:00",
     "ext_levels": {
-      "key": "2026-12-29-post",
+      "key": "2026-12-30-pre",
       "hit": []
     },
     "name": "CoreWeave",
@@ -4927,7 +4927,7 @@
     "last_spike_at": 1798574921.87152,
     "last_checked_bar": "2026-12-29 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-post",
+      "key": "2026-12-30-pre",
       "hit": []
     },
     "name": "Nuscale",
@@ -5659,9 +5659,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 14:32:00-05:00",
     "last_spike_at": 1798572815.726342,
-    "last_checked_bar": "2026-12-29 19:59:00-05:00",
+    "last_checked_bar": "2026-12-30 04:09:44-05:00",
     "ext_levels": {
-      "key": "2026-12-29-post",
+      "key": "2026-12-30-pre",
       "hit": []
     },
     "name": "Oracle",
@@ -5669,8 +5669,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144703554",
-      "t-top5debtfreestockstobuyfor2027",
       "fh-144705318",
       "t-micronneededamuchbiggernumberbuybackjimcramersaysasmustocksl",
       "fh-144705366",
@@ -6168,14 +6166,16 @@
       "fh-144950169",
       "t-dearintelstockfansmarkyourcalendarsforjanuary1",
       "fh-144952830",
-      "t-intelintciscentraltouschipsupplysecurity"
+      "t-intelintciscentraltouschipsupplysecurity",
+      "fh-144952969",
+      "t-anauthorsviewof2027investing"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 16:04:00-05:00",
     "last_spike_at": 1798578337.5932896,
-    "last_checked_bar": "2026-12-29 19:59:00-05:00",
+    "last_checked_bar": "2026-12-30 04:10:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-post",
+      "key": "2026-12-30-pre",
       "hit": []
     },
     "name": "Intel",
@@ -6852,7 +6852,7 @@
     "last_spike_at": 1798569487.2883778,
     "last_checked_bar": "2026-12-29 19:57:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-post",
+      "key": "2026-12-30-pre",
       "hit": []
     },
     "ext_move_at": 1797541966.3772392,
