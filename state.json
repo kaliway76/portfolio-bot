@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798602865.888928,
+    "last_insider_check": 1798606498.109805,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798603752.477718,
+    "last_volume_at": 1798606747.2983062,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798603203.9242558
+    "last_movers_at": 1798606808.7777157
   },
   "t_c27c6260da38": {
     "news": [
@@ -5155,10 +5155,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144768280",
-      "t-oraclehasjustdeliveredincrediblenewsfornvidiainvestorsmaking",
-      "fh-144768902",
-      "t-oracleandopenaisprojectjupitergaspipelineisdelayedagaintomay",
       "fh-144769263",
       "t-hyperscalerspendingcouldreach33ofgdpin2027whatdoaistockinves",
       "fh-144768887",
@@ -5654,7 +5650,11 @@
       "fh-144948415",
       "t-trackingpolencapitalmanagements13fportfolioq32026update",
       "fh-144947170",
-      "t-oraclecommodityholdingcorptsxvorclclosesprivateplacementfor1"
+      "t-oraclecommodityholdingcorptsxvorclclosesprivateplacementfor1",
+      "fh-144950876",
+      "t-metastockoracleandalphabetoffernewwaystoplayaibeyondnvidia",
+      "fh-144950875",
+      "t-oracleseekstoborrowupto16blntobuyopenaischipstheinformation"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 14:32:00-05:00",
@@ -5669,8 +5669,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144697337",
-      "t-cloudflareceothomasseifertjustdeliveredgreatnewsforintelamda",
       "fh-144699288",
       "t-nvidiasold65billionofintelstockandboughtmorespacexstockheres",
       "fh-144703554",
@@ -6168,7 +6166,9 @@
       "fh-144944860",
       "t-mizuhopicksbloomenergyovernvidiaandmicronasitstopstockfor202",
       "fh-144945796",
-      "t-intelintcsuffersalargerdropthanthegeneralmarketkeyinsights"
+      "t-intelintcsuffersalargerdropthanthegeneralmarketkeyinsights",
+      "fh-144950169",
+      "t-dearintelstockfansmarkyourcalendarsforjanuary1"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 16:04:00-05:00",
