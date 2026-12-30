@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798666323.9213762,
+    "last_insider_check": 1798669965.5744965,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798667468.0435781,
+    "last_volume_at": 1798670478.3733356,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798666215.7695467
+    "last_movers_at": 1798669804.1344757
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-30 16:49:00-05:00",
+    "last_checked_bar": "2026-12-30 17:40:18-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:27:00-05:00",
     "last_spike_at": 1798658884.1868558,
-    "last_checked_bar": "2026-12-30 16:49:22-05:00",
+    "last_checked_bar": "2026-12-30 17:32:31-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-30 16:49:28-05:00",
+    "last_checked_bar": "2026-12-30 17:39:58-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -4925,7 +4925,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-30 16:49:00-05:00",
+    "last_checked_bar": "2026-12-30 17:39:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -5147,7 +5147,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:31:00-05:00",
     "last_spike_at": 1798659141.7055926,
-    "last_checked_bar": "2026-12-30 16:37:56-05:00",
+    "last_checked_bar": "2026-12-30 17:31:35-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -5157,16 +5157,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144786105",
-      "t-bloomenergyisup116in2026andoracleisfullyfundedtakeprofitsorb",
-      "fh-144786104",
-      "t-bloomenergybeseeskeyfuelcellprojectdelayedthreemonths",
-      "fh-144787134",
-      "t-4questionsaibullsshouldbeasking",
-      "fh-144787185",
-      "t-anthropicsaihiringspreesendssignaltostockinvestors",
-      "fh-144787593",
-      "t-oraclewhytheaiinfrastructureboomstillwarrantsabuy",
       "fh-144787960",
       "t-2027marketpredictiontheendofbigtechsinvincibility",
       "fh-144788357",
@@ -5656,27 +5646,31 @@
       "fh-144958157",
       "t-sectorupdatetechstocksfallwednesdayafternoon",
       "fh-144958176",
-      "t-aisbuildoutisacreditproblemnottheunderlyingrateproblemoracle"
+      "t-aisbuildoutisacreditproblemnottheunderlyingrateproblemoracle",
+      "fh-144959064",
+      "t-michaelburryswappedhisnvidiacallsforbroadcomlastweekbroadcom",
+      "fh-144959131",
+      "t-oracleisdown40in2026whilepalantirisup28whichisthebetterbuy",
+      "fh-144959068",
+      "t-sectorupdatetechstocksfalllateafternoon",
+      "fh-144959051",
+      "t-theairaceisbecomingacustomchiprace",
+      "fh-144959049",
+      "t-whybroadcoms157bailoandeservesacloserlook"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:43:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-30 16:47:00-05:00",
+    "last_checked_bar": "2026-12-30 17:36:49-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
     },
     "name": "Oracle",
-    "ext_move_at": 1797894662.8954353
+    "ext_move_at": 1798669983.5591795
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144728171",
-      "t-whyisintelstockfallingtoday",
-      "fh-144729202",
-      "t-intelbuybeforetheturnaroundpicksuppacein2027ratingupgrade",
-      "fh-144729357",
-      "t-wellsfargomaintainsequalweightonintellowerspricetargetto50",
       "fh-144729354",
       "t-berniesanderssaysextraordinarydangertohumanitydemandsainatio",
       "fh-144729339",
@@ -6170,12 +6164,18 @@
       "fh-144958254",
       "t-5hedgefundfavoriteswiththemostupsideiftheyreturntotheir2026h",
       "fh-144958192",
-      "t-teslaisoutspacexisinmeetthetop5newcomerstohedgefundstop30hea"
+      "t-teslaisoutspacexisinmeetthetop5newcomerstohedgefundstop30hea",
+      "fh-144959080",
+      "t-5megacapstockshedgefundsarepilingintoaheadof2027",
+      "fh-144959144",
+      "t-intelintchasfallen53sinceseptemberdidbillionairesbuythetop",
+      "fh-144959145",
+      "t-quantumcomputingstockssentimentfundamentalsandarelativeranki"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-30 16:50:00-05:00",
+    "last_checked_bar": "2026-12-30 17:40:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -6428,7 +6428,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 09:36:00-05:00",
     "last_spike_at": 1798641441.2205281,
-    "last_checked_bar": "2026-12-30 16:24:00-05:00",
+    "last_checked_bar": "2026-12-30 16:49:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-30-post",
@@ -6863,12 +6863,16 @@
       "fh-144955448",
       "t-tdsynnexischeaponlyifcashcomesback",
       "fh-144956201",
-      "t-supermicroisdown12inayearwhatwillittaketogetsmcistockbackto3"
+      "t-supermicroisdown12inayearwhatwillittaketogetsmcistockbackto3",
+      "fh-144959262",
+      "t-supermicrosmcitradesatfourtimesearningsbargainorvaluetrap",
+      "fh-144959052",
+      "t-supermicrosbacklogwaitsoncustomerbuildouts"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-30 16:49:40-05:00",
+    "last_checked_bar": "2026-12-30 17:39:50-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
