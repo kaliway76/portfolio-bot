@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798635500.4707625,
+    "last_insider_check": 1798639192.4271488,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798637147.737639,
+    "last_volume_at": 1798640204.9703739,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798635603.8782253
+    "last_movers_at": 1798639201.7179773
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-30 08:24:00-05:00",
+    "last_checked_bar": "2026-12-30 09:15:44-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-29 13:38:00-05:00",
     "last_spike_at": 1798569548.496126,
-    "last_checked_bar": "2026-12-30 08:24:08-05:00",
+    "last_checked_bar": "2026-12-30 09:15:31-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-30 08:24:00-05:00",
+    "last_checked_bar": "2026-12-30 09:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4925,7 +4925,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-30 08:24:00-05:00",
+    "last_checked_bar": "2026-12-30 09:14:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5145,7 +5145,7 @@
     ],
     "last_spike_bar": "2026-12-29 15:14:00-05:00",
     "last_spike_at": 1798575303.0461316,
-    "last_checked_bar": "2026-12-30 08:22:00-05:00",
+    "last_checked_bar": "2026-12-30 09:13:48-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5659,7 +5659,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 14:32:00-05:00",
     "last_spike_at": 1798572815.726342,
-    "last_checked_bar": "2026-12-30 08:24:00-05:00",
+    "last_checked_bar": "2026-12-30 09:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5669,16 +5669,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144725540",
-      "t-utmvsparallelsonapplesilicon2026comparingx86appcompatibility",
-      "fh-144725554",
-      "t-nvidiavsbroadcomvsmicronwhichisthebestchipstocktobuyfor2027",
-      "fh-144725615",
-      "t-asmlholdingvsdelltechnologieswhichaidrivencompanyisseeingstr",
-      "fh-144726157",
-      "t-micronnikesandiskandmorestocksthatexplaintodaysmarkets",
-      "fh-144726264",
-      "t-micronnikecryptoexposedstocksslippremarketaccenturerises",
       "fh-144727525",
       "t-sp500premarketlosersledbymicronsandiskandcoinbase",
       "fh-139938650",
@@ -6168,12 +6158,22 @@
       "fh-144954124",
       "t-davidtepperandotherbigfundspiledintochipstockscredoisdown54s",
       "fh-144954611",
-      "t-spmotechlostitsmomentumthatswhatmakesthisetfabuy"
+      "t-spmotechlostitsmomentumthatswhatmakesthisetfabuy",
+      "fh-144955022",
+      "t-c3aiplummeted52overthelastmonththisboutiqueinvestmentbankpre",
+      "fh-144954997",
+      "t-amdisup123thisyearwhileintelisonlyup56whichisthebetterbuy",
+      "fh-144955002",
+      "t-whichdatescouldmoveintelstockthemost",
+      "fh-144955000",
+      "t-theworryfortexasinstrumentsholdersistheprice",
+      "fh-144954978",
+      "t-shouldyoubeworriedaboutmicronstocknow"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 16:04:00-05:00",
     "last_spike_at": 1798578337.5932896,
-    "last_checked_bar": "2026-12-30 08:24:00-05:00",
+    "last_checked_bar": "2026-12-30 09:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -6850,7 +6850,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-30 08:19:57-05:00",
+    "last_checked_bar": "2026-12-30 09:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
