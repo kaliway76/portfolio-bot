@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798593718.1777909,
+    "last_insider_check": 1798597386.9885156,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798594603.7454863,
+    "last_volume_at": 1798597692.2125523,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798594201.9651265
+    "last_movers_at": 1798596000.9372523
   },
   "t_c27c6260da38": {
     "news": [
@@ -5155,8 +5155,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144764823",
-      "t-oracleisdown33inayearwhatwillittaketogetorclstockbackto175",
       "fh-144768280",
       "t-oraclehasjustdeliveredincrediblenewsfornvidiainvestorsmaking",
       "fh-144768902",
@@ -5654,7 +5652,9 @@
       "fh-144945812",
       "t-oraclecommodityclosesnonbrokeredprivateplacementforgrossproc",
       "fh-144948415",
-      "t-trackingpolencapitalmanagements13fportfolioq32026update"
+      "t-trackingpolencapitalmanagements13fportfolioq32026update",
+      "fh-144947170",
+      "t-oraclecommodityholdingcorptsxvorclclosesprivateplacementfor1"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 14:32:00-05:00",
