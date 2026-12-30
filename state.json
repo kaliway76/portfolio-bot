@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798620894.5358813,
+    "last_insider_check": 1798624564.2392466,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798621929.483049,
+    "last_volume_at": 1798625009.9881978,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,12 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798621200.9697804
+    "last_movers_at": 1798624801.119732
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144505403",
-      "t-cathiewoodownsthese2spaceandevtolstocksherestheoneidbuyfirst",
       "fh-144506565",
       "t-morganstanleysadamjonassaysspacexmayneeda1trillionleadoverte",
       "fh-144507073",
@@ -4090,7 +4088,9 @@
       "fh-144945204",
       "t-rocketlabfellnearlytwothirdsandstillisntcheap",
       "fh-144946147",
-      "t-rocketlabwrapsrecordyearwithamassivetestahead"
+      "t-rocketlabwrapsrecordyearwithamassivetestahead",
+      "fh-144953496",
+      "t-rocketlabtheneutroniridiumcombinationscenario"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-30 04:11:09-05:00",
+    "last_checked_bar": "2026-12-30 05:02:06-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4205,9 +4205,9 @@
     ],
     "last_spike_bar": "2026-12-29 13:38:00-05:00",
     "last_spike_at": 1798569548.496126,
-    "last_checked_bar": "2026-12-29 19:51:00-05:00",
+    "last_checked_bar": "2026-12-30 05:02:20-05:00",
     "ext_levels": {
-      "key": "2026-12-29-post",
+      "key": "2026-12-30-pre",
       "hit": []
     },
     "name": "UiPath",
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-30 04:10:31-05:00",
+    "last_checked_bar": "2026-12-30 05:02:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -4925,7 +4925,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-29 19:59:00-05:00",
+    "last_checked_bar": "2026-12-30 04:59:33-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5147,7 +5147,7 @@
     "last_spike_at": 1798575303.0461316,
     "last_checked_bar": "2026-12-29 19:59:00-05:00",
     "ext_levels": {
-      "key": "2026-12-29-post",
+      "key": "2026-12-30-pre",
       "hit": []
     },
     "ext_move_at": 1797863444.8174183,
@@ -5659,7 +5659,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 14:32:00-05:00",
     "last_spike_at": 1798572815.726342,
-    "last_checked_bar": "2026-12-30 04:09:44-05:00",
+    "last_checked_bar": "2026-12-30 04:55:05-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -5669,8 +5669,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144705318",
-      "t-micronneededamuchbiggernumberbuybackjimcramersaysasmustocksl",
       "fh-144705366",
       "t-cgclandraninauguratesagenticailabincollaborationwithintelind",
       "fh-144709166",
@@ -6168,12 +6166,14 @@
       "fh-144952830",
       "t-intelintciscentraltouschipsupplysecurity",
       "fh-144952969",
-      "t-anauthorsviewof2027investing"
+      "t-anauthorsviewof2027investing",
+      "fh-144953386",
+      "t-mostactivesp500stocksfallondecember29nvidialeadsvolume"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 16:04:00-05:00",
     "last_spike_at": 1798578337.5932896,
-    "last_checked_bar": "2026-12-30 04:10:00-05:00",
+    "last_checked_bar": "2026-12-30 05:02:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
@@ -6423,7 +6423,7 @@
     "last_checked_bar": "2026-12-29 19:24:00-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-29-post",
+      "key": "2026-12-30-pre",
       "hit": []
     }
   },
@@ -6850,7 +6850,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-29 19:57:00-05:00",
+    "last_checked_bar": "2026-12-30 05:02:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-pre",
       "hit": []
