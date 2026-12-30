@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798590090.7109792,
+    "last_insider_check": 1798593718.1777909,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798591605.2651103,
+    "last_volume_at": 1798594603.7454863,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798590604.5836213
+    "last_movers_at": 1798594201.9651265
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:59:00-05:00",
     "last_spike_at": 1798135269.7647943,
-    "last_checked_bar": "2026-12-29 19:45:08-05:00",
+    "last_checked_bar": "2026-12-29 19:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-post",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-29 13:38:00-05:00",
     "last_spike_at": 1798569548.496126,
-    "last_checked_bar": "2026-12-29 19:09:00-05:00",
+    "last_checked_bar": "2026-12-29 19:51:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-post",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-24 12:55:00-05:00",
     "last_spike_at": 1798134999.4984384,
-    "last_checked_bar": "2026-12-29 19:45:00-05:00",
+    "last_checked_bar": "2026-12-29 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-post",
       "hit": []
@@ -4914,12 +4914,18 @@
       "fh-144929963",
       "t-isthereafuturefornuscalepowersmrafterlosingromania",
       "fh-144938997",
-      "t-3keytakeawaysinvestorsshouldknowaboutnuscalepowerstock"
+      "t-3keytakeawaysinvestorsshouldknowaboutnuscalepowerstock",
+      "fh-144939767",
+      "t-what4of2026shardesthitstockscanteachinvestorsheadinginto2027",
+      "fh-144942591",
+      "t-hypestocksthatcrashlikenuscalefollowapatternhereswhatusually",
+      "fh-144943526",
+      "t-nuscaleisnowworthlessthanitscashpile"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-29 19:44:00-05:00",
+    "last_checked_bar": "2026-12-29 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-post",
       "hit": []
@@ -5105,7 +5111,9 @@
       "fh-144939767",
       "t-what4of2026shardesthitstockscanteachinvestorsheadinginto2027",
       "fh-144940093",
-      "t-oklovsnnewhichnuclearstockoffersbetterprospects"
+      "t-oklovsnnewhichnuclearstockoffersbetterprospects",
+      "fh-144948732",
+      "t-whynuclearstartupsaresupersizingtheirsmallmodularreactors"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -5137,7 +5145,7 @@
     ],
     "last_spike_bar": "2026-12-29 15:14:00-05:00",
     "last_spike_at": 1798575303.0461316,
-    "last_checked_bar": "2026-12-29 19:39:00-05:00",
+    "last_checked_bar": "2026-12-29 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-post",
       "hit": []
@@ -5147,8 +5155,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144762305",
-      "t-oracleriskrewarddynamicstillfavorsthebuyers",
       "fh-144764823",
       "t-oracleisdown33inayearwhatwillittaketogetorclstockbackto175",
       "fh-144768280",
@@ -5646,12 +5652,14 @@
       "fh-144945730",
       "t-oraclestockhalvedyetbuyingnowmaybeearly",
       "fh-144945812",
-      "t-oraclecommodityclosesnonbrokeredprivateplacementforgrossproc"
+      "t-oraclecommodityclosesnonbrokeredprivateplacementforgrossproc",
+      "fh-144948415",
+      "t-trackingpolencapitalmanagements13fportfolioq32026update"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 14:32:00-05:00",
     "last_spike_at": 1798572815.726342,
-    "last_checked_bar": "2026-12-29 19:45:36-05:00",
+    "last_checked_bar": "2026-12-29 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-post",
       "hit": []
@@ -6165,7 +6173,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 16:04:00-05:00",
     "last_spike_at": 1798578337.5932896,
-    "last_checked_bar": "2026-12-29 19:44:00-05:00",
+    "last_checked_bar": "2026-12-29 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-post",
       "hit": []
@@ -6412,7 +6420,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-28 09:34:00-05:00",
     "last_spike_at": 1798468549.2329586,
-    "last_checked_bar": "2026-12-29 18:45:00-05:00",
+    "last_checked_bar": "2026-12-29 19:24:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-29-post",
@@ -6842,7 +6850,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-29 19:43:00-05:00",
+    "last_checked_bar": "2026-12-29 19:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-29-post",
       "hit": []
