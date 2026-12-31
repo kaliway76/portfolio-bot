@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798697471.735968,
+    "last_insider_check": 1798699315.824218,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798697808.1012573,
+    "last_volume_at": 1798700817.9467015,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,12 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798696803.5335948
+    "last_movers_at": 1798700400.1846693
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144536966",
-      "t-karmanthemissiledefenseboomisjustgettingstarted",
       "fh-144538362",
       "t-howjeffbezosblueoriginplanstochallengespacexin2027",
       "fh-144538659",
@@ -4090,7 +4088,9 @@
       "fh-144958344",
       "t-notgoodubssbullishspacexmodelshowsonlya14pretaxreturnoncapit",
       "fh-144958248",
-      "t-thefinalfrontierbankofamericasaysbuythese2spacestocks"
+      "t-thefinalfrontierbankofamericasaysbuythese2spacestocks",
+      "fh-144967061",
+      "t-spacexshootsforthemoonin2026sfinalweeklyspaceracespcxslipsbu"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
