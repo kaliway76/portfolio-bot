@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798732594.4867897,
+    "last_insider_check": 1798736216.133851,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798734186.742465,
+    "last_volume_at": 1798737241.896241,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798732801.0916018
+    "last_movers_at": 1798736415.8926675
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 11:22:00-05:00",
+    "last_checked_bar": "2026-12-31 12:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4207,7 +4207,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:27:00-05:00",
     "last_spike_at": 1798658884.1868558,
-    "last_checked_bar": "2026-12-31 11:22:00-05:00",
+    "last_checked_bar": "2026-12-31 12:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4217,8 +4217,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144646179",
-      "t-tokenspendisbroadlyacceleratingindecemberpergavinbakerthatsg",
       "fh-144646185",
       "t-stocksareincorrectionterritoryfourinvestingprosexplainwhatco",
       "fh-144646181",
@@ -4716,7 +4714,9 @@
       "fh-144969363",
       "t-aiinfrastructureoutlook2027powerandcostofcapital",
       "fh-144970404",
-      "t-fomcminutesrevealmuchaboutwhereoneshouldinvestinthe2027aieco"
+      "t-fomcminutesrevealmuchaboutwhereoneshouldinvestinthe2027aieco",
+      "fh-144971307",
+      "t-armdatacenterroyaltiesdoublesbutfcfcollapsesdowntohold"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4739,7 +4739,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-31 11:22:00-05:00",
+    "last_checked_bar": "2026-12-31 12:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4943,7 +4943,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-31 11:22:00-05:00",
+    "last_checked_bar": "2026-12-31 12:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -5183,7 +5183,7 @@
     ],
     "last_spike_bar": "2026-12-31 10:02:00-05:00",
     "last_spike_at": 1798729388.815295,
-    "last_checked_bar": "2026-12-31 11:22:00-05:00",
+    "last_checked_bar": "2026-12-31 12:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -5695,9 +5695,9 @@
       "t-broadcomreportedlyagreestolendoracleupto157billionforopenais"
     ],
     "insider": [],
-    "last_spike_bar": "2026-12-30 15:43:00-05:00",
-    "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 11:22:00-05:00",
+    "last_spike_bar": "2026-12-31 11:34:00-05:00",
+    "last_spike_at": 1798734900.089699,
+    "last_checked_bar": "2026-12-31 12:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -5707,8 +5707,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144731667",
-      "t-microns800billionfantasyappledealandq1earningswontstoptheplu",
       "fh-144730809",
       "t-micronsandisknvidiapaloaltonikecarnivalandmorestocksthatexpl",
       "fh-144730824",
@@ -6206,12 +6204,14 @@
       "fh-144970647",
       "t-cbrshyperscalerdealsliftdemandvisibilitycanitbeatamdintc",
       "fh-144970637",
-      "t-nvidiaisdown27in2026asthemegaspeedchipprobehangsoverthestock"
+      "t-nvidiaisdown27in2026asthemegaspeedchipprobehangsoverthestock",
+      "fh-144971307",
+      "t-armdatacenterroyaltiesdoublesbutfcfcollapsesdowntohold"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 11:22:00-05:00",
+    "last_checked_bar": "2026-12-31 12:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -6464,7 +6464,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 09:36:00-05:00",
     "last_spike_at": 1798641441.2205281,
-    "last_checked_bar": "2026-12-31 11:21:00-05:00",
+    "last_checked_bar": "2026-12-31 12:13:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-31-pre",
@@ -6924,7 +6924,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-31 11:22:00-05:00",
+    "last_checked_bar": "2026-12-31 12:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
