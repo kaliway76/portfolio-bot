@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798736216.133851,
+    "last_insider_check": 1798739890.145435,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798737241.896241,
+    "last_volume_at": 1798740276.2725627,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798736415.8926675
+    "last_movers_at": 1798740003.316538
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 12:13:00-05:00",
+    "last_checked_bar": "2026-12-31 13:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4207,7 +4207,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:27:00-05:00",
     "last_spike_at": 1798658884.1868558,
-    "last_checked_bar": "2026-12-31 12:13:00-05:00",
+    "last_checked_bar": "2026-12-31 13:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4739,7 +4739,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-31 12:13:00-05:00",
+    "last_checked_bar": "2026-12-31 13:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4943,7 +4943,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-31 12:13:00-05:00",
+    "last_checked_bar": "2026-12-31 13:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -5183,7 +5183,7 @@
     ],
     "last_spike_bar": "2026-12-31 10:02:00-05:00",
     "last_spike_at": 1798729388.815295,
-    "last_checked_bar": "2026-12-31 12:13:00-05:00",
+    "last_checked_bar": "2026-12-31 13:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -5193,10 +5193,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144814436",
-      "t-githubrunsover20frontiermodelsmicrosoftsdeveloperbusinessdoe",
-      "fh-144814498",
-      "t-fundmanagersno2tailriskisanaihyperscalercrediteventperbofath",
       "fh-144814435",
       "t-microsoftinvestorslost10inamonthoneanalystpredictsa57surgefr",
       "fh-144814447",
@@ -5692,12 +5688,16 @@
       "fh-144970650",
       "t-marketswrapuptradingyearrestaurantbankruptciessurgein2026",
       "fh-144970686",
-      "t-broadcomreportedlyagreestolendoracleupto157billionforopenais"
+      "t-broadcomreportedlyagreestolendoracleupto157billionforopenais",
+      "fh-144971453",
+      "t-theaibuildoutsborrowingbinge",
+      "fh-144971469",
+      "t-dannathanonfundingtheaibuildoutin2027"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
     "last_spike_at": 1798734900.089699,
-    "last_checked_bar": "2026-12-31 12:13:00-05:00",
+    "last_checked_bar": "2026-12-31 13:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -6211,7 +6211,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 12:13:00-05:00",
+    "last_checked_bar": "2026-12-31 13:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -6464,7 +6464,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 09:36:00-05:00",
     "last_spike_at": 1798641441.2205281,
-    "last_checked_bar": "2026-12-31 12:13:00-05:00",
+    "last_checked_bar": "2026-12-31 13:02:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-31-pre",
@@ -6924,7 +6924,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-31 12:13:00-05:00",
+    "last_checked_bar": "2026-12-31 13:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
