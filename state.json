@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798721524.6971638,
+    "last_insider_check": 1798723341.3603451,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798722119.4055538,
+    "last_volume_at": 1798725119.5580378,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,12 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798722002.9053335
+    "last_movers_at": 1798723803.0677762
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144538362",
-      "t-howjeffbezosblueoriginplanstochallengespacexin2027",
       "fh-144538659",
       "t-jimcramerseessunshinefornextpowercloudsaheadforrocketlab",
       "fh-144539558",
@@ -4090,7 +4088,9 @@
       "fh-144958248",
       "t-thefinalfrontierbankofamericasaysbuythese2spacestocks",
       "fh-144967061",
-      "t-spacexshootsforthemoonin2026sfinalweeklyspaceracespcxslipsbu"
+      "t-spacexshootsforthemoonin2026sfinalweeklyspaceracespcxslipsbu",
+      "fh-144969587",
+      "t-spacestockslookresilientbutasinglemegacapismaskingadoubledig"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 07:59:00-05:00",
+    "last_checked_bar": "2026-12-31 08:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4207,7 +4207,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:27:00-05:00",
     "last_spike_at": 1798658884.1868558,
-    "last_checked_bar": "2026-12-31 07:56:11-05:00",
+    "last_checked_bar": "2026-12-31 08:38:38-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4739,7 +4739,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-31 08:00:00-05:00",
+    "last_checked_bar": "2026-12-31 08:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4943,7 +4943,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-31 08:00:35-05:00",
+    "last_checked_bar": "2026-12-31 08:47:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -5183,7 +5183,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:31:00-05:00",
     "last_spike_at": 1798659141.7055926,
-    "last_checked_bar": "2026-12-31 08:00:00-05:00",
+    "last_checked_bar": "2026-12-31 08:46:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -5697,7 +5697,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 15:43:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 07:59:21-05:00",
+    "last_checked_bar": "2026-12-31 08:50:17-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -6211,7 +6211,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 08:00:00-05:00",
+    "last_checked_bar": "2026-12-31 08:50:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -6464,7 +6464,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 09:36:00-05:00",
     "last_spike_at": 1798641441.2205281,
-    "last_checked_bar": "2026-12-30 17:55:00-05:00",
+    "last_checked_bar": "2026-12-31 08:24:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-31-pre",
@@ -6912,7 +6912,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-31 07:58:00-05:00",
+    "last_checked_bar": "2026-12-31 08:49:34-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
