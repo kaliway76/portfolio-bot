@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798750847.0754957,
+    "last_insider_check": 1798754500.1320693,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798752357.9552581,
+    "last_volume_at": 1798755438.833671,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798750806.3175657
+    "last_movers_at": 1798754400.5976334
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 16:24:00-05:00",
+    "last_checked_bar": "2026-12-31 17:13:52-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -4209,7 +4209,7 @@
     ],
     "last_spike_bar": "2026-12-31 15:20:00-05:00",
     "last_spike_at": 1798748496.736324,
-    "last_checked_bar": "2026-12-31 16:22:00-05:00",
+    "last_checked_bar": "2026-12-31 17:07:27-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -4741,7 +4741,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-31 16:24:00-05:00",
+    "last_checked_bar": "2026-12-31 17:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -4945,7 +4945,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-31 15:29:00-05:00",
     "last_spike_at": 1798749001.1978478,
-    "last_checked_bar": "2026-12-31 16:24:00-05:00",
+    "last_checked_bar": "2026-12-31 17:15:04-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -5185,7 +5185,7 @@
     ],
     "last_spike_bar": "2026-12-31 15:06:00-05:00",
     "last_spike_at": 1798747674.1690557,
-    "last_checked_bar": "2026-12-31 16:24:00-05:00",
+    "last_checked_bar": "2026-12-31 17:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -5699,22 +5699,16 @@
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
     "last_spike_at": 1798734900.089699,
-    "last_checked_bar": "2026-12-31 16:24:00-05:00",
+    "last_checked_bar": "2026-12-31 17:13:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
     },
     "name": "Oracle",
-    "ext_move_at": 1798669983.5591795
+    "ext_move_at": 1798754689.4507182
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144730824",
-      "t-mostofthemarketisclimbingchipstocksarent",
-      "fh-144731826",
-      "t-whydidintelstockmove",
-      "fh-144731824",
-      "t-isintelstockstilltellingyouthesamething",
       "fh-144731723",
       "t-amdcouldbeheadedforadifferentkindofrallyhereswhatinvestorssh",
       "fh-144731724",
@@ -6208,12 +6202,18 @@
       "fh-144971307",
       "t-armdatacenterroyaltiesdoublesbutfcfcollapsesdowntohold",
       "fh-144971807",
-      "t-wallstreetbetsonastrong2027despitecracksintheaiboom"
+      "t-wallstreetbetsonastrong2027despitecracksintheaiboom",
+      "fh-144973510",
+      "t-topanalystreportsforchevronpaloaltonetworksintel",
+      "fh-144973499",
+      "t-amdvsintelheresthe1idbuyheadinginto2027",
+      "fh-144973467",
+      "t-whycredotechnologygroupholdingcrdoisgettingattentiontoday"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 16:24:00-05:00",
+    "last_checked_bar": "2026-12-31 17:15:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -6470,10 +6470,10 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 09:36:00-05:00",
     "last_spike_at": 1798641441.2205281,
-    "last_checked_bar": "2026-12-31 15:59:00-05:00",
+    "last_checked_bar": "2026-12-31 17:05:28-05:00",
     "name": "",
     "ext_levels": {
-      "key": "2026-12-31-pre",
+      "key": "2026-12-31-post",
       "hit": []
     }
   },
@@ -6932,7 +6932,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-31 16:21:34-05:00",
+    "last_checked_bar": "2026-12-31 17:15:46-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
