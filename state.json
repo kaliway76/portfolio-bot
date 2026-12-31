@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798671823.5548384,
+    "last_insider_check": 1798675487.7962053,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798673529.1423302,
+    "last_volume_at": 1798676531.0144277,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798673412.7981613
+    "last_movers_at": 1798675202.603454
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-30 18:30:56-05:00",
+    "last_checked_bar": "2026-12-30 19:18:16-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:27:00-05:00",
     "last_spike_at": 1798658884.1868558,
-    "last_checked_bar": "2026-12-30 18:18:23-05:00",
+    "last_checked_bar": "2026-12-30 19:14:02-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-30 18:31:00-05:00",
+    "last_checked_bar": "2026-12-30 19:20:38-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -4925,7 +4925,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-30 18:30:00-05:00",
+    "last_checked_bar": "2026-12-30 19:21:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -5147,7 +5147,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:31:00-05:00",
     "last_spike_at": 1798659141.7055926,
-    "last_checked_bar": "2026-12-30 18:24:31-05:00",
+    "last_checked_bar": "2026-12-30 19:00:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -5157,14 +5157,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144787960",
-      "t-2027marketpredictiontheendofbigtechsinvincibility",
-      "fh-144788357",
-      "t-anthropicinflationandsanta3thingstowatch",
-      "fh-144788305",
-      "t-canfedhikesstopamazonsaibuildout",
-      "fh-144788304",
-      "t-oraclesoffbookpromisesequal69yearsofcash",
       "fh-144788411",
       "t-someoracleexecutiveswanttoshrinkworkforcebelow100000reportsa",
       "fh-144788413",
@@ -5656,12 +5648,20 @@
       "fh-144959051",
       "t-theairaceisbecomingacustomchiprace",
       "fh-144959049",
-      "t-whybroadcoms157bailoandeservesacloserlook"
+      "t-whybroadcoms157bailoandeservesacloserlook",
+      "fh-144959846",
+      "t-oracleisdonewiththecapitalraisingforfouryearsperjimlebenthal",
+      "fh-144959828",
+      "t-openaischipbetcouldchangeitsipostory",
+      "fh-144959827",
+      "t-hydrahostcofounderthinksopenaijalapenochipunlikelytodentnvid",
+      "fh-144959845",
+      "t-oraclecouldborrow157billionat55foropenaischips"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:43:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-30 18:30:29-05:00",
+    "last_checked_bar": "2026-12-30 19:17:58-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -5671,8 +5671,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144729354",
-      "t-berniesanderssaysextraordinarydangertohumanitydemandsainatio",
       "fh-144729339",
       "t-intels14aproductionprogressintactfor2028asyieldsimprovetsmch",
       "fh-144730540",
@@ -6170,12 +6168,14 @@
       "fh-144959144",
       "t-intelintchasfallen53sinceseptemberdidbillionairesbuythetop",
       "fh-144959145",
-      "t-quantumcomputingstockssentimentfundamentalsandarelativeranki"
+      "t-quantumcomputingstockssentimentfundamentalsandarelativeranki",
+      "fh-144959955",
+      "t-inteleyesnewcpubetasitlookstostrengthendatacenterbusiness"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-30 18:28:00-05:00",
+    "last_checked_bar": "2026-12-30 19:20:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -6872,7 +6872,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-30 18:29:25-05:00",
+    "last_checked_bar": "2026-12-30 19:21:08-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
