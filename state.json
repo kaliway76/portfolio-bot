@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798693847.8625126,
+    "last_insider_check": 1798697471.735968,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798694807.480291,
+    "last_volume_at": 1798697808.1012573,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798693203.2101862
+    "last_movers_at": 1798696803.5335948
   },
   "t_c27c6260da38": {
     "news": [
@@ -5705,8 +5705,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144730540",
-      "t-micronnikesandiskandmorestocksthatexplaintodaysmarket",
       "fh-144728074",
       "t-micronsdisappointingguidancedragsdownnvidiasandiskandotherch",
       "fh-144730536",
@@ -6204,7 +6202,9 @@
       "fh-144959955",
       "t-inteleyesnewcpubetasitlookstostrengthendatacenterbusiness",
       "fh-144960326",
-      "t-sp500nasdaqdropforthirdsessionamidbroadertechweaknesswhilefe"
+      "t-sp500nasdaqdropforthirdsessionamidbroadertechweaknesswhilefe",
+      "fh-144966977",
+      "t-amdcouldstealthespotlightfromnvidiaandintelin2027sayssemiana"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
