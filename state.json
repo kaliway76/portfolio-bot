@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798702954.5377095,
+    "last_insider_check": 1798706570.4732044,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798703903.5754662,
+    "last_volume_at": 1798706892.4610338,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798702205.1553602
+    "last_movers_at": 1798705801.4802475
   },
   "t_c27c6260da38": {
     "news": [
@@ -6901,7 +6901,9 @@
       "fh-144959262",
       "t-supermicrosmcitradesatfourtimesearningsbargainorvaluetrap",
       "fh-144959052",
-      "t-supermicrosbacklogwaitsoncustomerbuildouts"
+      "t-supermicrosbacklogwaitsoncustomerbuildouts",
+      "fh-144967806",
+      "t-cashbribesandrestrictednvidiachipssupermicrolawsuitliftslido"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
