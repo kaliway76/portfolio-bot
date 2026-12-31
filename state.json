@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798727035.2798662,
+    "last_insider_check": 1798730739.662869,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798728137.6647842,
+    "last_volume_at": 1798731170.4243593,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798727413.5720851
+    "last_movers_at": 1798731004.6381304
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 09:41:00-05:00",
+    "last_checked_bar": "2026-12-31 10:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4207,7 +4207,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:27:00-05:00",
     "last_spike_at": 1798658884.1868558,
-    "last_checked_bar": "2026-12-31 09:41:00-05:00",
+    "last_checked_bar": "2026-12-31 10:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4217,8 +4217,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144646172",
-      "t-oracleisdown42thisyearevenaftera15reboundinthepastweekwhatwi",
       "fh-144646179",
       "t-tokenspendisbroadlyacceleratingindecemberpergavinbakerthatsg",
       "fh-144646185",
@@ -4716,7 +4714,9 @@
       "fh-144969310",
       "t-coreweavecanstillborrowatmorelike7percentlessthanhalfwhatits",
       "fh-144969363",
-      "t-aiinfrastructureoutlook2027powerandcostofcapital"
+      "t-aiinfrastructureoutlook2027powerandcostofcapital",
+      "fh-144970404",
+      "t-fomcminutesrevealmuchaboutwhereoneshouldinvestinthe2027aieco"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -4739,7 +4739,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-31 09:41:00-05:00",
+    "last_checked_bar": "2026-12-31 10:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -4943,7 +4943,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-31 09:41:00-05:00",
+    "last_checked_bar": "2026-12-31 10:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -5181,9 +5181,9 @@
       "Narayanadas Vivek|2026-12-21|2026-12-18|-192|20.5695|S",
       "Narayanadas Vivek|2026-12-22|2026-12-21|-88|22.75|S"
     ],
-    "last_spike_bar": "2026-12-30 14:31:00-05:00",
-    "last_spike_at": 1798659141.7055926,
-    "last_checked_bar": "2026-12-31 09:41:00-05:00",
+    "last_spike_bar": "2026-12-31 10:02:00-05:00",
+    "last_spike_at": 1798729388.815295,
+    "last_checked_bar": "2026-12-31 10:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -5697,7 +5697,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 15:43:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 09:41:00-05:00",
+    "last_checked_bar": "2026-12-31 10:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -6211,7 +6211,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 09:41:00-05:00",
+    "last_checked_bar": "2026-12-31 10:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
@@ -6464,7 +6464,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 09:36:00-05:00",
     "last_spike_at": 1798641441.2205281,
-    "last_checked_bar": "2026-12-31 09:41:00-05:00",
+    "last_checked_bar": "2026-12-31 10:26:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-31-pre",
@@ -6920,7 +6920,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-31 09:41:00-05:00",
+    "last_checked_bar": "2026-12-31 10:31:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-pre",
       "hit": []
