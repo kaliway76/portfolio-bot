@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798749042.308268,
+    "last_insider_check": 1798750847.0754957,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798749378.4282227,
+    "last_volume_at": 1798752357.9552581,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798749006.5716894
+    "last_movers_at": 1798750806.3175657
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,9 +4133,9 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 15:35:00-05:00",
+    "last_checked_bar": "2026-12-31 16:24:00-05:00",
     "ext_levels": {
-      "key": "2026-12-31-pre",
+      "key": "2026-12-31-post",
       "hit": []
     },
     "name": "Rocket",
@@ -4209,9 +4209,9 @@
     ],
     "last_spike_bar": "2026-12-31 15:20:00-05:00",
     "last_spike_at": 1798748496.736324,
-    "last_checked_bar": "2026-12-31 15:35:00-05:00",
+    "last_checked_bar": "2026-12-31 16:22:00-05:00",
     "ext_levels": {
-      "key": "2026-12-31-pre",
+      "key": "2026-12-31-post",
       "hit": []
     },
     "name": "UiPath",
@@ -4741,9 +4741,9 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-31 15:35:00-05:00",
+    "last_checked_bar": "2026-12-31 16:24:00-05:00",
     "ext_levels": {
-      "key": "2026-12-31-pre",
+      "key": "2026-12-31-post",
       "hit": []
     },
     "name": "CoreWeave",
@@ -4945,9 +4945,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-31 15:29:00-05:00",
     "last_spike_at": 1798749001.1978478,
-    "last_checked_bar": "2026-12-31 15:35:00-05:00",
+    "last_checked_bar": "2026-12-31 16:24:00-05:00",
     "ext_levels": {
-      "key": "2026-12-31-pre",
+      "key": "2026-12-31-post",
       "hit": []
     },
     "name": "Nuscale",
@@ -5185,9 +5185,9 @@
     ],
     "last_spike_bar": "2026-12-31 15:06:00-05:00",
     "last_spike_at": 1798747674.1690557,
-    "last_checked_bar": "2026-12-31 15:35:00-05:00",
+    "last_checked_bar": "2026-12-31 16:24:00-05:00",
     "ext_levels": {
-      "key": "2026-12-31-pre",
+      "key": "2026-12-31-post",
       "hit": []
     },
     "ext_move_at": 1797863444.8174183,
@@ -5699,9 +5699,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
     "last_spike_at": 1798734900.089699,
-    "last_checked_bar": "2026-12-31 15:35:00-05:00",
+    "last_checked_bar": "2026-12-31 16:24:00-05:00",
     "ext_levels": {
-      "key": "2026-12-31-pre",
+      "key": "2026-12-31-post",
       "hit": []
     },
     "name": "Oracle",
@@ -6213,9 +6213,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 15:35:00-05:00",
+    "last_checked_bar": "2026-12-31 16:24:00-05:00",
     "ext_levels": {
-      "key": "2026-12-31-pre",
+      "key": "2026-12-31-post",
       "hit": []
     },
     "name": "Intel",
@@ -6463,12 +6463,14 @@
       "fh-144957079",
       "t-chicagopmiexpandsforfourthconsecutivemonth",
       "fh-144972239",
-      "t-whymorefedratehikesdontderailmybullish2027outlook"
+      "t-whymorefedratehikesdontderailmybullish2027outlook",
+      "fh-144973139",
+      "t-wheressantawhystocksstumbledtoend2026andwhatsnextin2027"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 09:36:00-05:00",
     "last_spike_at": 1798641441.2205281,
-    "last_checked_bar": "2026-12-31 15:34:00-05:00",
+    "last_checked_bar": "2026-12-31 15:59:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-31-pre",
@@ -6930,9 +6932,9 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-31 15:35:00-05:00",
+    "last_checked_bar": "2026-12-31 16:21:34-05:00",
     "ext_levels": {
-      "key": "2026-12-31-pre",
+      "key": "2026-12-31-post",
       "hit": []
     },
     "ext_move_at": 1797541966.3772392,
