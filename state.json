@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798754500.1320693,
+    "last_insider_check": 1798758145.9811919,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798755438.833671,
+    "last_volume_at": 1798758463.6306334,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,14 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798754400.5976334
+    "last_movers_at": 1798758003.4840424
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144543259",
-      "t-planetlabsstockplunges17despitebeatingestimates",
-      "fh-144544339",
-      "t-astspacemobileisdown28inamonthand67thisyearaslaunchdelayswei",
       "fh-144545585",
       "t-rocketlabthespacepureplayisastealatthisprice",
       "fh-144546135",
@@ -4090,7 +4086,11 @@
       "fh-144972032",
       "t-a65yearoldwhobought1000astspacemobilesharesat8justwatchedasp",
       "fh-144972785",
-      "t-cathiewoodholdsrocketlabinthreearkfundstodayitsdropping4assp"
+      "t-cathiewoodholdsrocketlabinthreearkfundstodayitsdropping4assp",
+      "fh-144973454",
+      "t-rocketlabsbiggestbusinessisntrockets",
+      "fh-144973596",
+      "t-rklblunrcathiewoodloadsupononespacestocktrimstheother"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 17:13:52-05:00",
+    "last_checked_bar": "2026-12-31 18:05:38-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -4209,7 +4209,7 @@
     ],
     "last_spike_bar": "2026-12-31 15:20:00-05:00",
     "last_spike_at": 1798748496.736324,
-    "last_checked_bar": "2026-12-31 17:07:27-05:00",
+    "last_checked_bar": "2026-12-31 17:58:53-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -4741,7 +4741,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-31 17:15:00-05:00",
+    "last_checked_bar": "2026-12-31 18:06:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -4945,7 +4945,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-31 15:29:00-05:00",
     "last_spike_at": 1798749001.1978478,
-    "last_checked_bar": "2026-12-31 17:15:04-05:00",
+    "last_checked_bar": "2026-12-31 18:06:13-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -5185,7 +5185,7 @@
     ],
     "last_spike_bar": "2026-12-31 15:06:00-05:00",
     "last_spike_at": 1798747674.1690557,
-    "last_checked_bar": "2026-12-31 17:15:00-05:00",
+    "last_checked_bar": "2026-12-31 18:03:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -5699,7 +5699,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
     "last_spike_at": 1798734900.089699,
-    "last_checked_bar": "2026-12-31 17:13:00-05:00",
+    "last_checked_bar": "2026-12-31 18:05:54-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -6213,7 +6213,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 17:15:00-05:00",
+    "last_checked_bar": "2026-12-31 18:05:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -6470,7 +6470,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 09:36:00-05:00",
     "last_spike_at": 1798641441.2205281,
-    "last_checked_bar": "2026-12-31 17:05:28-05:00",
+    "last_checked_bar": "2026-12-31 17:24:00-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-31-post",
@@ -6932,7 +6932,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-31 17:15:46-05:00",
+    "last_checked_bar": "2026-12-31 18:04:14-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
