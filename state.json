@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798675487.7962053,
+    "last_insider_check": 1798679163.6333184,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798676531.0144277,
+    "last_volume_at": 1798679598.1056447,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798675202.603454
+    "last_movers_at": 1798678801.1908069
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-30 19:18:16-05:00",
+    "last_checked_bar": "2026-12-30 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -4205,7 +4205,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:27:00-05:00",
     "last_spike_at": 1798658884.1868558,
-    "last_checked_bar": "2026-12-30 19:14:02-05:00",
+    "last_checked_bar": "2026-12-30 19:36:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -4737,7 +4737,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-30 19:20:38-05:00",
+    "last_checked_bar": "2026-12-30 19:58:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -4925,7 +4925,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 15:07:00-05:00",
     "last_spike_at": 1798574921.87152,
-    "last_checked_bar": "2026-12-30 19:21:00-05:00",
+    "last_checked_bar": "2026-12-30 19:59:46-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -5115,7 +5115,25 @@
       "fh-144948732",
       "t-whynuclearstartupsaresupersizingtheirsmallmodularreactors",
       "fh-144958009",
-      "t-oklothe3billionillusion"
+      "t-oklothe3billionillusion",
+      "fh-144956220",
+      "t-okloisdown83fromitsjanuaryhighwhatwillittaketogetbackto115",
+      "fh-144960406",
+      "t-trumpmediastockissliding8todayandhaslost87thisyearcoulddjtbe",
+      "fh-144957292",
+      "t-okloisdown74in2026whilegevernovaisup19whichisthebetterbuy",
+      "fh-144957162",
+      "t-fervoenergyisdown62fromitsmayhighwhatwillittaketogetbackto42",
+      "fh-144957177",
+      "t-oklostockjustgavebacktwoyearsofgains",
+      "fh-144958178",
+      "t-oklostockhas3catalyststhatcoulddriveitsnextmajormove",
+      "fh-144960847",
+      "t-iloveoklobuthighgrowthinvestorsshouldactuallybuythisnuclears",
+      "fh-144958249",
+      "t-okloisdown5todayand73thisyearasnuscaleandothernuclearstockss",
+      "fh-144960845",
+      "t-oklooklostockmaybebelowfairvalueasisotopeplansexpand"
     ],
     "insider": [
       "Goodwin William Carroll Murphy|2026-11-16|2026-11-13|-11366|23.5633|S",
@@ -5147,7 +5165,7 @@
     ],
     "last_spike_bar": "2026-12-30 14:31:00-05:00",
     "last_spike_at": 1798659141.7055926,
-    "last_checked_bar": "2026-12-30 19:00:00-05:00",
+    "last_checked_bar": "2026-12-30 19:44:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -5661,7 +5679,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 15:43:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-30 19:17:58-05:00",
+    "last_checked_bar": "2026-12-30 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -5671,8 +5689,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144729339",
-      "t-intels14aproductionprogressintactfor2028asyieldsimprovetsmch",
       "fh-144730540",
       "t-micronnikesandiskandmorestocksthatexplaintodaysmarket",
       "fh-144728074",
@@ -6170,12 +6186,14 @@
       "fh-144959145",
       "t-quantumcomputingstockssentimentfundamentalsandarelativeranki",
       "fh-144959955",
-      "t-inteleyesnewcpubetasitlookstostrengthendatacenterbusiness"
+      "t-inteleyesnewcpubetasitlookstostrengthendatacenterbusiness",
+      "fh-144960326",
+      "t-sp500nasdaqdropforthirdsessionamidbroadertechweaknesswhilefe"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-30 19:20:00-05:00",
+    "last_checked_bar": "2026-12-30 19:59:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
@@ -6872,7 +6890,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-30 19:21:08-05:00",
+    "last_checked_bar": "2026-12-30 19:57:00-05:00",
     "ext_levels": {
       "key": "2026-12-30-post",
       "hit": []
