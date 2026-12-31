@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798688340.7640014,
+    "last_insider_check": 1798690162.270782,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798688724.3686519,
+    "last_volume_at": 1798691758.4403481,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798687803.2004519
+    "last_movers_at": 1798691402.630908
   },
   "t_c27c6260da38": {
     "news": [
@@ -5191,8 +5191,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144791672",
-      "t-oraclecommodityannouncesamendmenttooutstandingwarrants",
       "fh-144804069",
       "t-cognizantintroducesagenticaiofferingfororacleenterprisefinan",
       "fh-144804017",
@@ -5690,7 +5688,9 @@
       "fh-144964299",
       "t-cgdvsperfectdiprecordsayslessthanitseems",
       "fh-144965266",
-      "t-whyaihardwarewinsorlosesbeforecustomerseveruseit"
+      "t-whyaihardwarewinsorlosesbeforecustomerseveruseit",
+      "fh-144966070",
+      "t-crwvstockheadsfordecemberwincoreweavecreditspreadsinksintoye"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:43:00-05:00",
