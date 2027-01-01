@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798759975.9735312,
+    "last_insider_check": 1798763582.1571815,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798761504.0776906,
+    "last_volume_at": 1798764492.9884636,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798759805.039269
+    "last_movers_at": 1798763405.2974303
   },
   "t_c27c6260da38": {
     "news": [
@@ -4133,7 +4133,7 @@
     ],
     "last_spike_bar": "2026-12-30 15:26:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 18:55:28-05:00",
+    "last_checked_bar": "2026-12-31 19:46:25-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -4202,14 +4202,16 @@
       "fh-144969223",
       "t-isgendigitalstockstillsayingthesamething",
       "fh-144971921",
-      "t-oktavsuipathwhichsoftwareinfrastructurestockisabetterbuyfor2"
+      "t-oktavsuipathwhichsoftwareinfrastructurestockisabetterbuyfor2",
+      "fh-144974711",
+      "t-stockmarkettodaydec31blackberrystockslipstodayaftera12surgec"
     ],
     "insider": [
       "Brubaker Brad|2026-11-10|2026-11-09|-27404|13.0271|S"
     ],
     "last_spike_bar": "2026-12-31 15:20:00-05:00",
     "last_spike_at": 1798748496.736324,
-    "last_checked_bar": "2026-12-31 18:39:00-05:00",
+    "last_checked_bar": "2026-12-31 19:23:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -4741,7 +4743,7 @@
     ],
     "last_spike_bar": "2026-12-30 11:47:00-05:00",
     "last_spike_at": 1798649333.8514447,
-    "last_checked_bar": "2026-12-31 18:57:00-05:00",
+    "last_checked_bar": "2026-12-31 19:45:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -4945,7 +4947,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-31 15:29:00-05:00",
     "last_spike_at": 1798749001.1978478,
-    "last_checked_bar": "2026-12-31 18:54:22-05:00",
+    "last_checked_bar": "2026-12-31 19:46:22-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -5185,7 +5187,7 @@
     ],
     "last_spike_bar": "2026-12-31 15:06:00-05:00",
     "last_spike_at": 1798747674.1690557,
-    "last_checked_bar": "2026-12-31 18:56:00-05:00",
+    "last_checked_bar": "2026-12-31 19:32:38-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -5195,8 +5197,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144814618",
-      "t-howfarcouldoraclestockfallifcasharriveslate",
       "fh-144814442",
       "t-nvidiastockbargainorgovernancetrap",
       "fh-144814432",
@@ -5694,12 +5694,14 @@
       "fh-144972582",
       "t-in2028anthropicwillbebroadcomslargestcustomerpergilluriabroa",
       "fh-144972559",
-      "t-bigtechs12trillionspendingbillfor2027beatstherestofthesp500p"
+      "t-bigtechs12trillionspendingbillfor2027beatstherestofthesp500p",
+      "fh-144974162",
+      "t-amazonistheonlyhyperscalerbeatingthenasdaq100in2026hereswhy"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
     "last_spike_at": 1798734900.089699,
-    "last_checked_bar": "2026-12-31 18:56:00-05:00",
+    "last_checked_bar": "2026-12-31 19:44:52-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -5709,14 +5711,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144731723",
-      "t-amdcouldbeheadedforadifferentkindofrallyhereswhatinvestorssh",
-      "fh-144731724",
-      "t-a65yearoldwhobought1000intelsharesat36haswatchedasixmonthsli",
-      "fh-144733024",
-      "t-micronsandisknvidiacrowdstriketeslaandmorestocksthatexplaint",
-      "fh-144732986",
-      "t-intelstocksfall431asgfsecuritiescutstargetonpcweakness",
       "fh-144733884",
       "t-americaisontracktomanufacture4050ofitsadvancedchipssaystrump",
       "fh-144734023",
@@ -6208,12 +6202,20 @@
       "fh-144973499",
       "t-amdvsintelheresthe1idbuyheadinginto2027",
       "fh-144973467",
-      "t-whycredotechnologygroupholdingcrdoisgettingattentiontoday"
+      "t-whycredotechnologygroupholdingcrdoisgettingattentiontoday",
+      "fh-144974220",
+      "t-jensenhuangsintelbetisupnearly150investorsinintelsauguststoc",
+      "fh-144974219",
+      "t-intelstockanalystssee53upsidebutneartermchallengeswarrantcau",
+      "fh-144974218",
+      "t-intelintcstockcouldbecheapevenwithchinacashflowrisk",
+      "fh-144974164",
+      "t-stockmarkettodaydec31nvidiaends2026downamidaichipprobefallou"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
     "last_spike_at": 1798664491.8097534,
-    "last_checked_bar": "2026-12-31 18:54:00-05:00",
+    "last_checked_bar": "2026-12-31 19:46:00-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
@@ -6470,7 +6472,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-30 09:36:00-05:00",
     "last_spike_at": 1798641441.2205281,
-    "last_checked_bar": "2026-12-31 17:24:00-05:00",
+    "last_checked_bar": "2026-12-31 19:41:56-05:00",
     "name": "",
     "ext_levels": {
       "key": "2026-12-31-post",
@@ -6932,7 +6934,7 @@
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
     "last_spike_at": 1798569487.2883778,
-    "last_checked_bar": "2026-12-31 18:54:11-05:00",
+    "last_checked_bar": "2026-12-31 19:43:40-05:00",
     "ext_levels": {
       "key": "2026-12-31-post",
       "hit": []
