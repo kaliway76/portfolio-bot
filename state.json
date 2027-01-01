@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798809249.4076126,
+    "last_insider_check": 1798812910.6766012,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798810023.8141122,
+    "last_volume_at": 1798813055.0909653,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798808405.2702003
+    "last_movers_at": 1798812003.930787
   },
   "t_c27c6260da38": {
     "news": [
@@ -5209,14 +5209,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144814617",
-      "t-oraclesaibusinessisboomingbutisitcreatingshareholdervalue",
-      "fh-144815445",
-      "t-oraclestockriseswhatsgoingon",
-      "fh-144815316",
-      "t-cerebrasismytopchippickheadinginto2027",
-      "fh-144816399",
-      "t-santaclaudeiscomingforyourstocks",
       "fh-144816653",
       "t-cloudflaresoars21inaweekon86billionaidealasitsceowarnsofy2ke",
       "fh-144816497",
@@ -5708,7 +5700,15 @@
       "fh-144977534",
       "t-dividendchampioncontenderandchallengerhighlightsweekofjanuar",
       "fh-144980808",
-      "t-oraclehasfallen43inayearwhatwillittaketogetbackto195"
+      "t-oraclehasfallen43inayearwhatwillittaketogetbackto195",
+      "fh-144983387",
+      "t-sugarwaterbeataiagainascocacolaisnowworthmorethanoracle",
+      "fh-144982856",
+      "t-amds2027bullcasestartsat466withwallstreetstoptargetsittingmu",
+      "fh-144983314",
+      "t-salesforcessalesspedupwhileitsstocksank",
+      "fh-144983386",
+      "t-oracleorclstockmaybe41undervalueddespitefreshaichipfinancing"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
@@ -5723,8 +5723,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144734968",
-      "t-whatintelintctoldubsaboutserverchipdemand",
       "fh-144743126",
       "t-sp500stocksgappingdownandfallingintodayssession",
       "fh-144743132",
@@ -6222,7 +6220,9 @@
       "fh-144976992",
       "t-intelstockisupabout50in2026andamdshasmorethandoubledmychoice",
       "fh-144980103",
-      "t-mostactivesp500stocksinlatestsessionnvdaleadsvolumefcxjumps1"
+      "t-mostactivesp500stocksinlatestsessionnvdaleadsvolumefcxjumps1",
+      "fh-144982864",
+      "t-nvidiahaslostnearly26thisyearanyoneinvestinginthestockshould"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
