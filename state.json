@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798814767.2685578,
+    "last_insider_check": 1798821026.549528,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798816091.8646607,
+    "last_volume_at": 1798822170.7635317,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,12 +3587,10 @@
         }
       ]
     },
-    "last_movers_at": 1798815604.2555184
+    "last_movers_at": 1798821003.41057
   },
   "t_c27c6260da38": {
     "news": [
-      "fh-144545585",
-      "t-rocketlabthespacepureplayisastealatthisprice",
       "fh-144546135",
       "t-stockmarkettodaydec11spacexstockjumps4asteslamergertalksenda",
       "fh-144571187",
@@ -4090,7 +4088,9 @@
       "fh-144973454",
       "t-rocketlabsbiggestbusinessisntrockets",
       "fh-144973596",
-      "t-rklblunrcathiewoodloadsupononespacestocktrimstheother"
+      "t-rklblunrcathiewoodloadsupononespacestocktrimstheother",
+      "fh-144984455",
+      "t-trumpsfccclearsaseconddatacenterinspacespacexs1millionmodule"
     ],
     "insider": [
       "Clevenger Marvin Bradford|2026-11-25|2026-11-23|-743|51.747|S",
@@ -5209,12 +5209,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144816653",
-      "t-cloudflaresoars21inaweekon86billionaidealasitsceowarnsofy2ke",
-      "fh-144816497",
-      "t-goldmansees5techgiantsselling440billionofbondsin2027thatcoul",
-      "fh-144816729",
-      "t-goldmanvaluesspacexsaibusinessat3trillionjimchanosaskshowmuc",
       "fh-144816477",
       "t-michaelburrytheaibubblehaspoppedhesshortingpalantiragainandc",
       "fh-144817067",
@@ -5708,7 +5702,13 @@
       "fh-144983314",
       "t-salesforcessalesspedupwhileitsstocksank",
       "fh-144983386",
-      "t-oracleorclstockmaybe41undervalueddespitefreshaichipfinancing"
+      "t-oracleorclstockmaybe41undervalueddespitefreshaichipfinancing",
+      "fh-144984357",
+      "t-cerebrasisdown71fromitsmayhighwhatwillittaketogetbackto380",
+      "fh-144984356",
+      "t-singlebestlongideafor2027bloomenergyripped137in2026isittoola",
+      "fh-144984286",
+      "t-amazonwastheonlyhyperscalerstocktobeatthenasdaq100in2026"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
@@ -5723,14 +5723,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144743126",
-      "t-sp500stocksgappingdownandfallingintodayssession",
-      "fh-144743132",
-      "t-mostactivestocksintodaysussessionnivfnvdaandcdtleadvolume",
-      "fh-144743133",
-      "t-mostactivesp500stocksondecember18semiconductorandconsumernam",
-      "fh-144743718",
-      "t-charliemungersaidthemungersaredifferentwhenwarrenbuffettchos",
       "fh-144743674",
       "t-3aiinfrastructurestocksinvestorsarewatchingafternvidiastockf",
       "fh-144743828",
@@ -6222,7 +6214,15 @@
       "fh-144980103",
       "t-mostactivesp500stocksinlatestsessionnvdaleadsvolumefcxjumps1",
       "fh-144982864",
-      "t-nvidiahaslostnearly26thisyearanyoneinvestinginthestockshould"
+      "t-nvidiahaslostnearly26thisyearanyoneinvestinginthestockshould",
+      "fh-144984296",
+      "t-cathiewoodsarkkeptaddingtaiwansemiconductorsharesinlate2026t",
+      "fh-144984293",
+      "t-intelsceoadmittedcuttingedgechipsareincreasinglyexpensivewhi",
+      "fh-144984327",
+      "t-intelisdown61fromitsjunehighwhatwillittaketogetbackto140",
+      "fh-144984337",
+      "t-taiwansemiconductorsceodismissedrivalfabswiththerearenoshort"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
