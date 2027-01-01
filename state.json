@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798803746.5225453,
+    "last_insider_check": 1798805577.3876226,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798803935.631659,
+    "last_volume_at": 1798806979.9372087,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798803003.678522
+    "last_movers_at": 1798806602.14179
   },
   "t_c27c6260da38": {
     "news": [
@@ -4221,8 +4221,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144685558",
-      "t-apollos44bspacexdealandtheantiaitradereedrayman",
       "fh-144689716",
       "t-openaihasapproachedbanksinrecentweeksforbiggerlineofcreditan",
       "fh-144689679",
@@ -4720,7 +4718,9 @@
       "fh-144972017",
       "t-cathiewoodsarkownsabout16millionanthropicsharestodaythestock",
       "fh-144972568",
-      "t-coreweavecrwvstocklookslikeabargaindespiteits32slump"
+      "t-coreweavecrwvstocklookslikeabargaindespiteits32slump",
+      "fh-144980808",
+      "t-oraclehasfallen43inayearwhatwillittaketogetbackto195"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
@@ -5199,8 +5199,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144814432",
-      "t-anewmanufacturingcustomercouldchangethewayinvestorslookatint",
       "fh-144814617",
       "t-oraclesaibusinessisboomingbutisitcreatingshareholdervalue",
       "fh-144815445",
@@ -5698,7 +5696,9 @@
       "fh-144974162",
       "t-amazonistheonlyhyperscalerbeatingthenasdaq100in2026hereswhy",
       "fh-144977534",
-      "t-dividendchampioncontenderandchallengerhighlightsweekofjanuar"
+      "t-dividendchampioncontenderandchallengerhighlightsweekofjanuar",
+      "fh-144980808",
+      "t-oraclehasfallen43inayearwhatwillittaketogetbackto195"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
@@ -6931,7 +6931,9 @@
       "fh-144970683",
       "t-3aistocksthatcoulddoubleby2028",
       "fh-144972730",
-      "t-supermicrocomputersmciunveilednewaistoragehardwarewheredoesf"
+      "t-supermicrocomputersmciunveilednewaistoragehardwarewheredoesf",
+      "fh-144980854",
+      "t-annvidiainspectorwaspaidoffalawsuitclaimssupermicrohasmoreto"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-29 13:37:00-05:00",
