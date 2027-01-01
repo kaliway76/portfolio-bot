@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798794600.1408522,
+    "last_insider_check": 1798796456.1651638,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798794813.1355774,
+    "last_volume_at": 1798797859.600512,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798794000.5613737
+    "last_movers_at": 1798797604.69971
   },
   "t_c27c6260da38": {
     "news": [
@@ -5713,8 +5713,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144734023",
-      "t-cathiewoodsarktrimmeditsjobystakeinthethirdquarternowthestoc",
       "fh-144734968",
       "t-whatintelintctoldubsaboutserverchipdemand",
       "fh-144743126",
@@ -6212,7 +6210,9 @@
       "fh-144974164",
       "t-stockmarkettodaydec31nvidiaends2026downamidaichipprobefallou",
       "fh-144976992",
-      "t-intelstockisupabout50in2026andamdshasmorethandoubledmychoice"
+      "t-intelstockisupabout50in2026andamdshasmorethandoubledmychoice",
+      "fh-144980103",
+      "t-mostactivesp500stocksinlatestsessionnvdaleadsvolumefcxjumps1"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
