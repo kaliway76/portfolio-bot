@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798833723.2737024,
+    "last_insider_check": 1798835574.569343,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798834229.845689,
+    "last_volume_at": 1798837279.015534,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798833604.8045692
+    "last_movers_at": 1798837202.8503847
   },
   "t_c27c6260da38": {
     "news": [
@@ -5209,10 +5209,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144817614",
-      "t-jimcramerbreaksdownthecatalystsbehindwallstreetsremarkabletu",
-      "fh-144817556",
-      "t-mostmarketparticipantswerentfooledbythenegativeoraclerhetori",
       "fh-144817535",
       "t-itsnowonderthemarketisrallyingsaysjimcramer",
       "fh-144817521",
@@ -5708,7 +5704,11 @@
       "fh-144984808",
       "t-arielinvestmentscharlesbobrinskoycautiouslyoptimisticongold",
       "fh-144984973",
-      "t-aicomputeisreallyaraceoftwonvidiaandbroadcompergilluriasowhe"
+      "t-aicomputeisreallyaraceoftwonvidiaandbroadcompergilluriasowhe",
+      "fh-144985680",
+      "t-oracleandbroadcomlineup157billionbetonopenai",
+      "fh-144985682",
+      "t-oraclevsalphabetwhichisthebetteraicloudstocktoownforthenext3"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
