@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798772706.61402,
+    "last_insider_check": 1798776342.5029004,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798773625.400248,
+    "last_volume_at": 1798776614.0750077,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798772402.3984163
+    "last_movers_at": 1798776006.7100794
   },
   "t_c27c6260da38": {
     "news": [
@@ -5197,8 +5197,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144814442",
-      "t-nvidiastockbargainorgovernancetrap",
       "fh-144814432",
       "t-anewmanufacturingcustomercouldchangethewayinvestorslookatint",
       "fh-144814617",
@@ -5696,7 +5694,9 @@
       "fh-144972559",
       "t-bigtechs12trillionspendingbillfor2027beatstherestofthesp500p",
       "fh-144974162",
-      "t-amazonistheonlyhyperscalerbeatingthenasdaq100in2026hereswhy"
+      "t-amazonistheonlyhyperscalerbeatingthenasdaq100in2026hereswhy",
+      "fh-144977534",
+      "t-dividendchampioncontenderandchallengerhighlightsweekofjanuar"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
