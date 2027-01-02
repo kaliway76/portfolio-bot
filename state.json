@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798844646.9737284,
+    "last_insider_check": 1798848308.828322,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798846365.9902847,
+    "last_volume_at": 1798849391.0694094,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798846204.693954
+    "last_movers_at": 1798848006.6609588
   },
   "t_c27c6260da38": {
     "news": [
@@ -5209,8 +5209,6 @@
   },
   "t_71ed90c9c15c": {
     "news": [
-      "fh-144817535",
-      "t-itsnowonderthemarketisrallyingsaysjimcramer",
       "fh-144817521",
       "t-lowmultiplesinbeatendowntechhereswhatinvestorsneedtoknow",
       "fh-144818055",
@@ -5708,7 +5706,9 @@
       "fh-144985680",
       "t-oracleandbroadcomlineup157billionbetonopenai",
       "fh-144985682",
-      "t-oraclevsalphabetwhichisthebetteraicloudstocktoownforthenext3"
+      "t-oraclevsalphabetwhichisthebetteraicloudstocktoownforthenext3",
+      "fh-144987348",
+      "t-pffcharges045andyieldsabout64globalxspreferredstocketfcharge"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-31 11:34:00-05:00",
@@ -5723,8 +5723,6 @@
   },
   "t_a1d2c920462d": {
     "news": [
-      "fh-144743674",
-      "t-3aiinfrastructurestocksinvestorsarewatchingafternvidiastockf",
       "fh-144743828",
       "t-a12billionfundboughtthese3stockslastquarter",
       "fh-144746924",
@@ -6222,7 +6220,9 @@
       "fh-144984327",
       "t-intelisdown61fromitsjunehighwhatwillittaketogetbackto140",
       "fh-144984337",
-      "t-taiwansemiconductorsceodismissedrivalfabswiththerearenoshort"
+      "t-taiwansemiconductorsceodismissedrivalfabswiththerearenoshort",
+      "fh-144987347",
+      "t-amdwasan11stock10yearsagohereswhata1000investmentbecame"
     ],
     "insider": [],
     "last_spike_bar": "2026-12-30 15:12:00-05:00",
