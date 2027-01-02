@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_insider_check": 1798848308.828322,
+    "last_insider_check": 1798851976.1504452,
     "initialized": true,
     "last_status_at": 1796900395.2711444,
     "tg_offset": 538023502,
-    "last_volume_at": 1798849391.0694094,
+    "last_volume_at": 1798852430.3271205,
     "topbuys_raw": {
       "ts": 1796901751.5281377,
       "days": 7,
@@ -3587,7 +3587,7 @@
         }
       ]
     },
-    "last_movers_at": 1798848006.6609588
+    "last_movers_at": 1798851600.5468178
   },
   "t_c27c6260da38": {
     "news": [
@@ -4221,20 +4221,6 @@
   },
   "t_c8cda4296ffb": {
     "news": [
-      "fh-144689716",
-      "t-openaihasapproachedbanksinrecentweeksforbiggerlineofcreditan",
-      "fh-144689679",
-      "t-jabilpostsstrongq1resultsjoinsmicronworthingtonenterprisesan",
-      "fh-144690508",
-      "t-coreweavestockissurgingwednesdaywhatsgoingon",
-      "fh-144690709",
-      "t-microntechnologyamdcoreweavelennarandbroadcomwhythese5stocks",
-      "fh-144690604",
-      "t-nebiuswillbeasurvivorup15inayearbutdownsharplyfromitsjunehig",
-      "fh-144690351",
-      "t-holdcoreweavenear47whymondays96mshareindexdumpmatterslesstha",
-      "fh-144690605",
-      "t-whatmattersnowforcoreweavestockafterthejump",
       "fh-144690996",
       "t-mizuhomaintainsneutraloncoreweavelowerspricetargetto50",
       "fh-144691597",
@@ -4720,7 +4706,21 @@
       "fh-144972568",
       "t-coreweavecrwvstocklookslikeabargaindespiteits32slump",
       "fh-144980808",
-      "t-oraclehasfallen43inayearwhatwillittaketogetbackto195"
+      "t-oraclehasfallen43inayearwhatwillittaketogetbackto195",
+      "fh-144984357",
+      "t-cerebrasisdown71fromitsmayhighwhatwillittaketogetbackto380",
+      "fh-144983630",
+      "t-thenasdaq100justdumpedcoreweaveandsmartmoneyquietlyrotatedin",
+      "fh-144984300",
+      "t-onestocksurged464onaimemorywhilecoreweavebled28retailboughtt",
+      "fh-144984292",
+      "t-aicomputedemandoutpacessupplybyabout50annuallythatsgreatnews",
+      "fh-144984287",
+      "t-grok5feelsunderappreciatedbythemarketpergavinbakerthatsgreat",
+      "fh-144984284",
+      "t-bigshortsteveeismanwarnedcoreweavecouldgobankruptbradgerstne",
+      "fh-144987829",
+      "t-applieddigitalisdown23inamonthwhatwillittaketogetapldstockba"
     ],
     "insider": [
       "Jain Sachin|2026-11-10|2026-11-09|-13611|46.23|S",
